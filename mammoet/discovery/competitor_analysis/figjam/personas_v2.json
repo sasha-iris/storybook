@@ -1,0 +1,727 @@
+{
+  "sources": {
+    "docs": [
+      {
+        "t": "Website brief questionnaire, filled in by Justin",
+        "url": "https://docs.google.com/document/d/1aOMZ-6qANyp_mKuU7v6dSP2gjxLNHdZ6frV9k9YcWyw"
+      },
+      {
+        "t": "Patricia's deck: Mammoet.com website update 2025/26 (PDF)",
+        "url": ""
+      },
+      {
+        "t": "Kickoff, 19 Oct 2026: recording and transcript",
+        "url": "https://app.bluedothq.com/preview/6ad606464190888b2319de9d"
+      },
+      {
+        "t": "Working session 1, 26 Oct: recording and transcript",
+        "url": "https://app.bluedothq.com/preview/6adf6bcf0c1a92d3007e19f3"
+      },
+      {
+        "t": "Used Equipment session, 28 Oct: recording and transcript",
+        "url": "https://app.bluedothq.com/preview/6ae1f2a08b651a75fb0c2470"
+      },
+      {
+        "t": "Marketing team feedback, v2 with Academy (XLSX)",
+        "url": ""
+      },
+      {
+        "t": "Competitors and inspirational websites (PDF)",
+        "url": ""
+      },
+      {
+        "t": "Our checks of mammoet.com and five competitor sites, 9 to 22 Oct",
+        "url": ""
+      }
+    ],
+    "stats": [
+      {
+        "text": "Crane rental grew in revenue and profit in 2025.",
+        "src": "SHV annual report 2025",
+        "url": "https://annualreport.shv.nl/2025/care-for-performance/business-review/mammoet"
+      },
+      {
+        "text": "Mammoet is moving from oil and gas into renewables, civil, nuclear and power.",
+        "src": "SHV annual report 2025",
+        "url": "https://annualreport.shv.nl/2025/care-for-performance/business-review/mammoet"
+      },
+      {
+        "text": "B2B buyers now start research with AI tools, then check with peers, experts and providers. About 13 internal and 9 external people shape a purchase.",
+        "src": "Forrester 2026, via Digital Commerce 360",
+        "url": "https://digitalcommerce360.com/2026/01/22/forrester-b2b-buying-ai-2026/"
+      },
+      {
+        "text": "Data centres turn transformers of 50 to over 200 tonnes into project cargo.",
+        "src": "Breakbulk, 22 Sep 2026",
+        "url": "https://breakbulk.news/in-depth-data-center-boom-turns-transformers-into-a-heavy-cargo-race-on-both-sides-of-atlantic/"
+      },
+      {
+        "text": "Benelux is 10 to 15 percent of Mammoet's business. Sustainability sells in Europe, not in Texas.",
+        "src": "Kickoff, 19 Oct 2026",
+        "url": ""
+      },
+      {
+        "text": "Mammoet and Sarens are less than 1% apart on the IC100 2026 crane ranking.",
+        "src": "IC100 2026 table",
+        "url": "https://tokyojuki.com/wp/wp-content/uploads/2026/06/20260605-111057-IC100.pdf"
+      }
+    ]
+  },
+  "personas": [
+    {
+      "key": "pieter",
+      "label": "Project buyer",
+      "name": "Pieter",
+      "priority": "Primary",
+      "fields": [
+        [
+          "Role",
+          "Lead project engineer at an EPC contractor, yard, equipment maker or grid operator. Staff from many other departments on the project also get in touch.",
+          "CLIENT · Patricia, 26 Oct"
+        ],
+        [
+          "Buys",
+          "Engineered heavy lifting and transport for one project: modules, reactors, transformers, bridges."
+        ],
+        [
+          "Path",
+          "Months to a year. Some projects are planned for 2030 or 2032."
+        ],
+        [
+          "Markets",
+          "North America and Canada, South America, Middle East, Europe, Japan, Singapore, Australia. Growth sectors: power, nuclear, wind, civil.",
+          "CLIENT · Justin, 26 Oct"
+        ],
+        [
+          "Decides with",
+          "A buying group: procurement, the safety team, project management, the asset owner."
+        ],
+        [
+          "Entry points",
+          "Often worked with Mammoet before, but buyer teams change and get younger. Some only want information, or click through from LinkedIn. Mammoet has to be easy to find, also through AI tools.",
+          "CLIENT · Justin, 26 Oct"
+        ],
+        [
+          "Needs",
+          "Proof of a similar job near him, the method and equipment behind it, and early contact with the local expert."
+        ],
+        [
+          "Desired action",
+          "Send a project brief or call a local project engineer, so Mammoet can analyse the request and reply."
+        ],
+        [
+          "Risk",
+          "Sales colleagues expect clients to call and invest little in new relationships. Local visitors find the site too big and call a local rival instead.",
+          "CLIENT · Patricia and Justin, 26 Oct"
+        ]
+      ],
+      "value": "Brings the big projects that are Mammoet's main business. Wind, civil, nuclear and power projects are growing.",
+      "value_src": "SHV annual report 2025; Justin at kickoff 42:39",
+      "quote": "Show me you've done this before, near here, and tell me who I'd be talking to.",
+      "about": [
+        "Pieter plans a heavy lift or move long before it happens. He has to defend the choice of contractor to a group of colleagues who never visit the website themselves.",
+        "He wants proof of a similar job in his sector and his country, the method and equipment behind it, and early contact with the local expert while the plan can still change.",
+        "Variant: a power or data centre developer who needs to move a 200 t transformer. He describes the problem, not the service, and does not know Mammoet's terms such as jacking or skidding."
+      ],
+      "devices": "Not measured yet: analytics from 3 Nov. Our estimate: leans desktop. He researches at work and forwards material to colleagues.",
+      "priority_goals": [
+        {
+          "title": "Proof near me",
+          "text": "Find a similar project in my sector and my country."
+        },
+        {
+          "title": "The right person, early",
+          "text": "Reach the local specialist while the plan can still change."
+        },
+        {
+          "title": "Proof I can forward",
+          "text": "Send method, equipment and safety facts to procurement and the safety team."
+        },
+        {
+          "title": "Search in plain words",
+          "text": "Describe my problem, such as move a transformer, and get to the right service."
+        }
+      ],
+      "priority_pains": [
+        {
+          "title": "Empty filters",
+          "text": "The case filter lists every country in the world. Netherlands plus onshore wind returns zero cases.",
+          "src": "mammoet.com/cases, checked 22 Oct"
+        },
+        {
+          "title": "Long way, in Mammoet's words",
+          "text": "Reaching a person takes 6 clicks, and you must first pick Mammoet's own service and sector names.",
+          "src": "mammoet.com/contact, checked 22 Oct; Jana, marketing feedback"
+        },
+        {
+          "title": "Dead end on cases",
+          "text": "Case pages end without a next step.",
+          "src": "mammoet.com case pages, checked 22 Oct"
+        },
+        {
+          "title": "Facts buried in text",
+          "text": "Strong cases are long blocks of text. Tonnage, place and equipment sit in the middle.",
+          "src": "mammoet.com Aramco case, checked 21 Oct"
+        },
+        {
+          "title": "No door for new sectors",
+          "text": "Data centres are not in the menu or on the first step of the contact form.",
+          "src": "mammoet.com, checked 22 Oct"
+        },
+        {
+          "title": "Enquiries land in info@",
+          "text": "The contact form is generic, and the email goes to info@ instead of the right country and department.",
+          "src": "Patricia's deck, p. 9; kickoff, 19 Oct"
+        },
+        {
+          "title": "Equipment pages are a brochure",
+          "text": "Equipment pages are outdated and not linked to cases or industries.",
+          "src": "Patricia's deck, p. 21; Wesley, marketing feedback"
+        },
+        {
+          "title": "The menu confuses",
+          "text": "Core services sit under About us, and the top menu behaves differently depending on where you click.",
+          "src": "mammoet.com menu, checked 22 Oct; Damira and David, marketing feedback"
+        }
+      ],
+      "goals": [
+        {
+          "title": "Understand the method",
+          "text": "See how the lift was engineered and which equipment was used.",
+          "src": "Damira: more technical depth"
+        },
+        {
+          "title": "Judge the fit fast",
+          "text": "Scan tonnage, place, sector and result before reading the story.",
+          "src": "Our hypothesis"
+        },
+        {
+          "title": "Trust the safety record",
+          "text": "Find certifications and safety approach to pass prequalification.",
+          "src": "Industry research; profile evidence 9 Oct"
+        }
+      ],
+      "pains": [
+        {
+          "title": "Services hidden",
+          "text": "Core services sit under About us. The menu is built on sectors.",
+          "src": "mammoet.com menu; Damira"
+        },
+        {
+          "title": "Facts buried in text",
+          "text": "Strong cases, such as Aramco with 109 lifts in 40 days, are long blocks with the facts in the middle.",
+          "src": "mammoet.com Aramco case, checked 21 Oct"
+        },
+        {
+          "title": "Search works, the menu does not",
+          "text": "Site search finds Data centers and transformer cases. The menu and the contact form offer neither.",
+          "src": "mammoet.com search and menu, checked 21 Oct"
+        },
+        {
+          "title": "Enquiry goes nowhere visible",
+          "text": "Enquiries often land in info@ and nobody knows what happens next.",
+          "src": "Patricia at kickoff 18:26"
+        }
+      ],
+      "problems": [
+        {
+          "problem": "The case filter lists every country, so most choices show nothing.",
+          "psrc": "mammoet.com/cases, checked 22 Oct",
+          "improve": "Show only countries with cases. If there are none, fall back to the region, then global.",
+          "isrc": "Gap: no competitor filters by country",
+          "value": "Pieter finds proof near him in one step. Measure: share of case visits that reach a contact."
+        },
+        {
+          "problem": "Reaching a person takes 6 clicks, and you must first pick Mammoet's own service and sector names.",
+          "psrc": "mammoet.com/contact, checked 22 Oct; Jana, marketing feedback",
+          "improve": "Show the local expert for this service and country on every case and service page, and let visitors describe the job in their own words.",
+          "isrc": "Pattern: Barnhart branch in the form; Jana: guided search",
+          "value": "Shorter path to a qualified enquiry. Measure: qualified enquiries per region."
+        },
+        {
+          "problem": "Case pages end without a next step.",
+          "psrc": "mammoet.com case pages, checked 22 Oct",
+          "improve": "End each case with the team that did it and Plan a similar project.",
+          "isrc": "Gap: no competitor joins proof and person",
+          "value": "Cases start conversations. Measure: case to contact clicks."
+        },
+        {
+          "problem": "Strong cases are long blocks of text. Tonnage, place and equipment sit in the middle.",
+          "psrc": "mammoet.com Aramco case, checked 21 Oct",
+          "improve": "A fact header on every case: sector, place, tonnage, equipment, result.",
+          "isrc": "Pattern: DENZAI case header",
+          "value": "Procurement and the safety team get the facts at a glance. Measure: shares and downloads."
+        },
+        {
+          "problem": "Data centres are not in the menu or on the first step of the contact form.",
+          "psrc": "mammoet.com, checked 22 Oct; Jana, marketing feedback",
+          "improve": "A What do you need moved? entry on the home page and in the contact flow, and data centres as their own entry.",
+          "isrc": "Client: Patricia and Jana on guided search; Jana on growth markets",
+          "value": "Power and data centre developers find Mammoet. Measure: enquiries from new sectors."
+        },
+        {
+          "problem": "The contact form is generic, and the email goes to info@ instead of the right country and department.",
+          "psrc": "Patricia's deck, p. 9; kickoff",
+          "improve": "A project form that routes to the right country and department, with a copy to the sender and a reply within 24 hours.",
+          "isrc": "Client target, Patricia's deck p. 10",
+          "value": "Enquiries reach the right team. Measure: share of enquiries routed outside info@."
+        },
+        {
+          "problem": "Equipment pages are outdated and not linked to cases or industries.",
+          "psrc": "Patricia's deck, p. 21; Wesley, marketing feedback",
+          "improve": "Equipment pages with key facts, linked to the cases and industries where each machine worked.",
+          "isrc": "Client target, Patricia's deck p. 21",
+          "value": "Proof that the equipment fits the job. Measure: clicks from equipment to cases and contact."
+        },
+        {
+          "problem": "Core services sit under About us, and the top menu behaves differently depending on where you click.",
+          "psrc": "mammoet.com menu, checked 22 Oct; Damira and David, marketing feedback",
+          "improve": "Services first in the menu, sectors as proof, and one menu that behaves the same everywhere.",
+          "isrc": "Pattern: Guay, Maersk; IA hypothesis H1",
+          "value": "A user never gets lost, as Justin asked. Measure: menu use and back and forth visits before contact."
+        }
+      ],
+      "tagline": "Plans the lift a year ahead and has to defend the choice.",
+      "evidence": [
+        {
+          "text": "B2B buyers start research with AI tools, then check with experts. About 13 internal and 9 external people shape a purchase.",
+          "src": "Forrester 2026, via Digital Commerce 360"
+        },
+        {
+          "text": "Growth segments for Mammoet: renewables, civil, nuclear and power. Transformers of 50 to over 200 t are now project cargo.",
+          "src": "SHV annual report 2025; Breakbulk, Sep 2026"
+        }
+      ],
+      "chg2_fields": [
+        "Role",
+        "Markets",
+        "Entry points",
+        "Risk"
+      ]
+    },
+    {
+      "key": "dana",
+      "label": "Crane rental customer",
+      "name": "Dana",
+      "priority": "Primary",
+      "tagline": "Needs a crane with an operator, fast, from the nearest branch.",
+      "fields": [
+        [
+          "Role",
+          "Site or maintenance manager, for example at a refinery that needs cranes on site every day.",
+          "CLIENT · Justin, 26 Oct"
+        ],
+        [
+          "Buys",
+          "A crane with operator for hours to weeks; also planned maintenance and shutdown work."
+        ],
+        [
+          "Path",
+          "Two groups. Short hires from hours to weeks, often repeated. And big energy clients, such as Shell at a refinery, on 3 to 5 year contracts with 20 to 30 cranes and an on-site office, with a longer lead time.",
+          "CLIENT · Justin, 26 Oct"
+        ],
+        [
+          "Markets",
+          "Only where Mammoet rents cranes: Canada West, Canada Eastern, Netherlands, Belgium, Germany, Saudi Arabia, Denmark, Australia. No crane rental in the USA, only projects.",
+          "CLIENT · Justin, 26 Oct"
+        ],
+        [
+          "Decides with",
+          "In a team, not alone.",
+          "CLIENT · Patricia, 26 Oct"
+        ],
+        [
+          "Entry points",
+          "Most customers phone a contact they know. New customers should find Mammoet online and call.",
+          "CLIENT · Session 1, 26 Oct"
+        ],
+        [
+          "Needs",
+          "A crane of the right class near her, a branch phone number and a quick quote."
+        ],
+        [
+          "Desired action",
+          "Call the nearest branch or request a quote, so the branch can check which crane fits and send a price."
+        ]
+      ],
+      "value": "Brings crane rental work, a growing part of Mammoet. Rental revenue and profit both went up in 2025. Priority rental markets are Canada West and East, and the Netherlands and Belgium, where refineries now need fewer cranes.",
+      "value_src": "SHV annual report 2025; mammoet.com/crane-rental, checked 22 Oct; Session 1, 26 Oct",
+      "evidence": [
+        {
+          "text": "Crane rental grew in revenue and profit in 2025.",
+          "src": "SHV annual report 2025"
+        },
+        {
+          "text": "Rivals make renting quick: Wagenborg links from its main menu to an online tool for crane requests, Barnhart puts a quote link on every branch.",
+          "src": "wagenborgnedlift.nl/wagenborgonline, checked 23 Oct; barnhartcrane.com, checked 20 Oct",
+          "chg2": true
+        }
+      ],
+      "quote": "I need a 200 tonne crane on site next Tuesday. Who do I call?",
+      "about": [
+        "Dana runs a site where the crane is on the critical path. If it is late, the whole site waits.",
+        "She wants a phone number for the nearest branch, proof that the right crane class is available near her, and a quote without explaining the job twice.",
+        "Many rental customers come back: Mammoet's Canada West pages sell service agreements and planned maintenance, not only urgent hires. Rental exists in eight markets only, so her path has to start from where she is."
+      ],
+      "devices": "Not measured yet: analytics from 3 Nov. Our estimate: leans mobile. She is on site and in a hurry. Your team agrees the site should be mobile first (David, marketing feedback).",
+      "priority_goals": [
+        {
+          "title": "Nearest branch",
+          "text": "Find the nearest branch and its phone number."
+        },
+        {
+          "title": "Right crane near me",
+          "text": "Check that the crane class she needs is available in her market."
+        },
+        {
+          "title": "One quick quote",
+          "text": "Ask for a quote without explaining the job twice."
+        },
+        {
+          "title": "Know when they answer",
+          "text": "See when the branch will get back to her."
+        }
+      ],
+      "priority_pains": [
+        {
+          "title": "Rental is hidden",
+          "text": "Crane rental sits under About us, then Core services.",
+          "src": "mammoet.com menu, checked 22 Oct"
+        },
+        {
+          "title": "No rental option",
+          "text": "The contact form starts with four choices. Crane rental is not one of them.",
+          "src": "mammoet.com/contact, checked 22 Oct"
+        },
+        {
+          "title": "Phones far down",
+          "text": "Branch phone numbers start halfway down the crane rental page.",
+          "src": "mammoet.com/crane-rental, checked 22 Oct"
+        },
+        {
+          "title": "No capacity filter",
+          "text": "The fleet filters by type only, not by capacity.",
+          "src": "mammoet.com/equipment, checked 22 Oct"
+        },
+        {
+          "title": "Nothing local on rental",
+          "text": "No location filter, no clear call to action, no regional language, no cranes shown per location.",
+          "src": "Patricia's deck, p. 5"
+        },
+        {
+          "title": "Not mobile first",
+          "text": "The site is not built for phones.",
+          "src": "David, marketing feedback"
+        },
+        {
+          "title": "Equipment pages are a brochure",
+          "text": "Equipment pages are outdated and not linked to cases or industries.",
+          "src": "Patricia's deck, p. 21; Wesley, marketing feedback"
+        }
+      ],
+      "problems": [
+        {
+          "problem": "Crane rental sits under About us, then Core services.",
+          "psrc": "mammoet.com menu, checked 22 Oct",
+          "improve": "Rent a crane as a first-level path in the menu and on the home page.",
+          "isrc": "Pattern: Wagenborg Kraan huren? on the home page",
+          "value": "Dana reaches rental in one click. Measure: rental enquiries per market."
+        },
+        {
+          "problem": "The contact form starts with four choices. Crane rental is not one of them.",
+          "psrc": "mammoet.com/contact, checked 22 Oct",
+          "improve": "A short rental form with one guided question: do you know which crane you need, or do you want advice? It goes to the nearest branch.",
+          "isrc": "Pattern: Barnhart passes the branch into the form; Sarens rental form",
+          "value": "Rental enquiries reach the branch directly. Measure: share of rental enquiries routed to a branch."
+        },
+        {
+          "problem": "Branch phone numbers start halfway down the crane rental page.",
+          "psrc": "mammoet.com/crane-rental, checked 22 Oct",
+          "improve": "The nearest branch phone at the top, tap to call on mobile.",
+          "isrc": "Pattern: Wagenborg Bel ons button in the hero",
+          "value": "Faster calls from site. Measure: taps on call per market."
+        },
+        {
+          "problem": "The fleet filters by type only, not by capacity.",
+          "psrc": "mammoet.com/equipment, checked 22 Oct",
+          "improve": "Filter cranes by capacity and show which markets offer them.",
+          "isrc": "Pattern: Sarens groups datasheets by capacity",
+          "value": "Dana checks the right class fast. Measure: equipment page to quote clicks."
+        },
+        {
+          "problem": "No location filter, no clear call to action, no regional language, no cranes shown per location.",
+          "psrc": "Patricia's deck, p. 5",
+          "improve": "One crane rental page where she picks her market, or we suggest it from her location. It shows the nearest branch, a phone she can tap and a short quote request that goes straight to that branch.",
+          "isrc": "Client target, Patricia's deck p. 6",
+          "value": "Dana sees her market at once. Measure: rental enquiries per market.",
+          "chg2": true
+        },
+        {
+          "problem": "The site is not built for phones.",
+          "psrc": "David, marketing feedback",
+          "improve": "The rental page designed for the phone first: tap to call and a short form.",
+          "isrc": "Our proposal; pattern: Wagenborg call button in every hero",
+          "value": "Dana can act from the site. Measure: enquiries and calls from mobile.",
+          "chg2": true
+        },
+        {
+          "problem": "Equipment pages are outdated and not linked to cases or industries.",
+          "psrc": "Patricia's deck, p. 21; Wesley, marketing feedback",
+          "improve": "Equipment pages with key facts, linked to the cases and industries where each machine worked.",
+          "isrc": "Client target, Patricia's deck p. 21",
+          "value": "Proof that the equipment fits the job. Measure: clicks from equipment to cases and contact."
+        }
+      ],
+      "chg2_fields": [
+        "Role",
+        "Path",
+        "Markets",
+        "Decides with",
+        "Entry points",
+        "Value for Mammoet"
+      ]
+    },
+    {
+      "key": "omar",
+      "label": "Used equipment buyer",
+      "name": "Omar",
+      "priority": "Secondary",
+      "tagline": "Buys the machines Mammoet retires. Where they stand decides the deal.",
+      "fields": [
+        [
+          "Role",
+          "Owner or buyer at a smaller crane company, or a trader or dealer who buys to resell. Mostly in Europe: Poland, Spain, Greece.",
+          "CLIENT · Patricia, 26 Oct; Bram, 28 Oct"
+        ],
+        [
+          "Buys",
+          "Cranes, trucks and trailers from Mammoet's fleet, mostly 8 to 16 years old.",
+          "CLIENT · Bram, 28 Oct"
+        ],
+        [
+          "Path",
+          "Gets stock alerts 48 hours before the website, then comes back for weeks while he hunts for a machine.",
+          "CLIENT · Bram, 28 Oct"
+        ],
+        [
+          "Markets",
+          "Buys worldwide. Machines stand in 80 locations in 40 countries, such as Canada, the Netherlands, Belgium, Germany, Saudi Arabia and Australia. Price requests come from India, Canada, the USA, Australia, the UK and more. Used equipment is little known in Canada, the USA and Australia.",
+          "CLIENT · Justin, 26 Oct; Bram, 28 Oct; CHECKED · form exports, 27 Oct"
+        ],
+        [
+          "Decides with",
+          "Himself or a small team."
+        ],
+        [
+          "Entry points",
+          "Stock alerts, the used equipment website, and ads by product and region. A marketplace brings many leads. Search is mostly Google, about 35%, and much of the rest Bing. Few come from mammoet.com.",
+          "CLIENT · Bram, 28 Oct"
+        ],
+        [
+          "Needs",
+          "Machines by category and capacity range, not by brand. Then location, condition and a price before he calls. Location decides: shipping can cost as much as the machine, and some machines cannot be sold to some countries.",
+          "CLIENT · Patricia, 26 Oct; Bram, 28 Oct"
+        ],
+        [
+          "Desired action",
+          "Request a price or an inspection of a specific machine, so the used equipment team can make an offer.",
+          "CLIENT · Bram, 28 Oct"
+        ]
+      ],
+      "value": "Buys the machines Mammoet stops using after more than 10 years. This keeps Mammoet's own fleet new. Crane rental and project clients buy used equipment too.",
+      "value_src": "Justin at kickoff, 42:39; Bram, 28 Oct",
+      "evidence": [
+        {
+          "text": "Barnhart lists 85 used units with city and state; 65 show a price.",
+          "src": "barnhartcrane.com/surplus, checked 20 Oct"
+        }
+      ],
+      "quote": "Is it still for sale, where is it, and what's the real price with transport?",
+      "about": [
+        "Omar looks by category and capacity: a 150 t crane means anything from 130 to 200 t. He wants to know where the machine stands, its condition and a price before he calls, because shipping can cost as much as the machine. Older buyers often click the phone number."
+      ],
+      "devices": "Not measured yet: analytics from 3 Nov. Our estimate: mixed, with repeat visits while he hunts for a machine.",
+      "priority_goals": [
+        {
+          "title": "Near me first",
+          "text": "See units in his region first."
+        },
+        {
+          "title": "Full specs",
+          "text": "Get specs and a tech sheet."
+        },
+        {
+          "title": "A price, fast",
+          "text": "Ask for a price in one step."
+        },
+        {
+          "title": "Trust the listing",
+          "text": "Know the unit is still for sale."
+        }
+      ],
+      "priority_pains": [
+        {
+          "title": "Hard to find from mammoet.com",
+          "text": "The link to used equipment sits under About us and far down the Equipment page. Nothing says it is a separate site.",
+          "src": "mammoet.com, checked 23 Oct"
+        },
+        {
+          "title": "Location too late",
+          "text": "Location shows only inside a listing.",
+          "src": "Patricia's deck"
+        },
+        {
+          "title": "Quote button missed",
+          "text": "Many visitors miss the quote button.",
+          "src": "Patricia's deck"
+        },
+        {
+          "title": "Data he cannot trust",
+          "text": "Sold units are still listed, and price formats are mixed, such as $132.500,00 USD next to $105,000.00 USD.",
+          "src": "usedequipment.mammoet.com, checked 22 Oct"
+        }
+      ],
+      "problems": [
+        {
+          "problem": "The link to used equipment is hidden on mammoet.com, and nothing says it is a separate site.",
+          "psrc": "mammoet.com, checked 23 Oct",
+          "improve": "Used equipment in the Equipment menu and the top bar, marked as a separate site. The used equipment block on the Equipment page moves higher.",
+          "isrc": "Patricia's deck, p. 23; IA hypothesis H6; CLIENT: Bram and Patricia, 28 Oct",
+          "value": "Omar finds the used equipment site from mammoet.com. Measure: clicks from mammoet.com to used equipment.",
+          "chg2": true
+        },
+        {
+          "problem": "Location shows only inside the listing.",
+          "psrc": "Patricia's deck",
+          "improve": "Region first, by the big Mammoet regions: about 3 machines from his region, then the rest, so no lead is missed. Location on every card.",
+          "isrc": "CLIENT: Bram, 28 Oct; Patricia's deck",
+          "value": "Omar sees what is near him. Measure: listing views per region.",
+          "chg2": true
+        },
+        {
+          "problem": "Many miss the quote button.",
+          "psrc": "Patricia's deck",
+          "improve": "A short price request, filled in with the machine. He adds his company name and an email or phone. One clear button on every card and machine page.",
+          "isrc": "CLIENT: Bram, 28 Oct",
+          "value": "More price requests. Measure: requests per unit view.",
+          "chg2": true
+        },
+        {
+          "problem": "Sold units and mixed price formats.",
+          "psrc": "usedequipment.mammoet.com, checked 22 Oct",
+          "improve": "Location and price on the card, details behind a click. A clear status on every machine and one price format.",
+          "isrc": "CLIENT: Bram, 28 Oct; pattern: Barnhart shows prices on 65 of 85 units",
+          "value": "Omar trusts the list. Measure: return visits and stock alert sign-ups.",
+          "chg2": true
+        }
+      ],
+      "note": "Updated with the Used Equipment team (Bram, Patricia) on 28 Oct.",
+      "chg2_fields": [
+        "Role",
+        "Buys",
+        "Path",
+        "Markets",
+        "Entry points",
+        "Needs",
+        "Desired action",
+        "Value for Mammoet"
+      ]
+    },
+    {
+      "key": "claire",
+      "label": "Investor or analyst",
+      "name": "Claire",
+      "priority": "Secondary",
+      "tagline": "Needs Mammoet's facts in one place.",
+      "fields": [
+        [
+          "Role",
+          "Credit or ESG analyst, or a partner checking Mammoet."
+        ],
+        [
+          "Looks for",
+          "Ownership, governance, ESG and safety figures, reports."
+        ],
+        [
+          "Path",
+          "One focused visit."
+        ],
+        [
+          "Entry points",
+          "Search for Mammoet results or SHV."
+        ],
+        [
+          "Needs",
+          "Dated facts she can cite: ownership, governance, safety and ESG figures, and sustainability (called Environment on the site today).",
+          "CLIENT · Session 1, 26 Oct"
+        ],
+        [
+          "Desired action",
+          "Find dated facts and download a report without contacting Mammoet. For a question, a simple investor relations email address.",
+          "CLIENT · Session 1, 26 Oct"
+        ]
+      ],
+      "value": "Checks Mammoet's facts before investing, lending or partnering. Investors know Mammoet from headline projects and see it as hit or miss. The site should show a stable company: steady crane rental income, long contracts, project work in many sectors and regions. Today nothing online is for investors.",
+      "value_src": "Patricia's deck; Patricia at kickoff 41:46; Justin and Patricia, 26 Oct",
+      "evidence": [
+        {
+          "text": "Sarens and Sanghvi both run full investor sections; Sanghvi's is the strongest of the five.",
+          "src": "sarens.com and sanghvicranes.com, checked 20 Oct"
+        }
+      ],
+      "quote": "Where are the numbers, and who owns this company?",
+      "about": [
+        "Claire needs a short, factual page she can cite: who owns Mammoet, how it is governed, and its safety and ESG figures."
+      ],
+      "devices": "Not measured yet: analytics from 3 Nov. Our estimate: leans desktop. One focused visit to read and download reports.",
+      "priority_goals": [
+        {
+          "title": "Facts in one place",
+          "text": "Ownership, governance and the link to SHV."
+        },
+        {
+          "title": "ESG and safety figures",
+          "text": "Dated figures she can cite."
+        },
+        {
+          "title": "Reports",
+          "text": "A report to download."
+        }
+      ],
+      "priority_pains": [
+        {
+          "title": "Search lands on About us",
+          "text": "A search for Mammoet investor relations lands on About us.",
+          "src": "Patricia's deck, p. 13"
+        },
+        {
+          "title": "Nothing for investors",
+          "text": "About us has nothing for investors and a lot of irrelevant information. There is no financial page.",
+          "src": "Patricia's deck, p. 13 and 15; Patricia at the kickoff, 41:46"
+        }
+      ],
+      "problems": [
+        {
+          "problem": "A search for Mammoet investor relations lands on About us.",
+          "psrc": "Patricia's deck, p. 13",
+          "improve": "A Financial information page that search lands on directly.",
+          "isrc": "Client target, Patricia's deck p. 14",
+          "value": "Claire reaches the right page with her first click. Measure: visits to the page from search."
+        },
+        {
+          "problem": "About us has nothing for investors and a lot of irrelevant information. There is no financial page.",
+          "psrc": "Patricia's deck, p. 13 and 15; Patricia at the kickoff, 41:46",
+          "improve": "A light Financial information page: ownership, governance, ESG and safety facts, links to SHV reports.",
+          "isrc": "Pattern: Sanghvi and Sarens investor sections",
+          "value": "Claire finds the facts in one visit. Measure: page visits and report downloads."
+        }
+      ],
+      "note": "Updated with Justin and Patricia on 26 Oct.",
+      "chg2_fields": [
+        "Needs",
+        "Desired action",
+        "Value for Mammoet"
+      ]
+    }
+  ]
+}

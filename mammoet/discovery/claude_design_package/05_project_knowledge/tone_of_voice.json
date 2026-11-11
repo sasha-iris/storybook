@@ -1,0 +1,375 @@
+{
+ "axes": [
+  "Serious to playful",
+  "Formal to conversational",
+  "Marketing to technical",
+  "About us to about you"
+ ],
+ "map": [
+  {
+   "name": "Mammoet website today",
+   "v": [
+    2,
+    2,
+    2,
+    1
+   ]
+  },
+  {
+   "name": "Mammoet case studies",
+   "v": [
+    1,
+    1,
+    4,
+    1
+   ]
+  },
+  {
+   "name": "Sarens",
+   "v": [
+    2,
+    2,
+    2,
+    1
+   ]
+  },
+  {
+   "name": "Wagenborg Nedlift",
+   "v": [
+    2,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Barnhart",
+   "v": [
+    2,
+    3,
+    3,
+    2
+   ]
+  },
+  {
+   "name": "CEVA Fagioli",
+   "v": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "name": "Sanghvi Movers",
+   "v": [
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "map_note": "Our reading on a 1 to 5 scale, from the texts quoted on this tab. Left word = 1, right word = 5.",
+ "blocks": [
+  {
+   "block": "1. Why tone of voice",
+   "rows": [
+    {
+     "row": "What the client asked for",
+     "stickies": [
+      {
+       "title": "Younger, bolder",
+       "text": "Patricia wants Mammoet to look a bit younger and bolder, and to change the mindset people may have about Mammoet.",
+       "colour": "yellow",
+       "support": "",
+       "source": "Kickoff 19 Oct, 57:06"
+      },
+      {
+       "title": "Make it cool",
+       "text": "Justin: Make it cool!!! and Don't make it boring! He wants content first and relevant content that is fresh and new.",
+       "colour": "yellow",
+       "support": "",
+       "source": "Marketing feedback form, Justin"
+      },
+      {
+       "title": "Less jargon, more depth",
+       "text": "Damira: our content uses too much marketing jargon and lacks technical depth. She wants real project challenges and practical solutions.",
+       "colour": "yellow",
+       "support": "",
+       "source": "Marketing feedback form, Damira"
+      },
+      {
+       "title": "Shorter",
+       "text": "Justin: the copy is long but usable. Wesley: people want the information quickly, not to read the entire thing.",
+       "colour": "yellow",
+       "support": "",
+       "source": "Kickoff 56:46; feedback form, Wesley"
+      },
+      {
+       "title": "So what",
+       "text": "The client wants three things that pull in different directions: bolder and cooler, more technical, and shorter. The voice has to hold all three.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "2. Mammoet today",
+   "rows": [
+    {
+     "row": "Website: homepage and About",
+     "stickies": [
+      {
+       "title": "Big promise, no picture",
+       "text": "Homepage headline: SOLUTIONS For ANY HEAVY LIFTING OR TRANSPORT CHALLENGE. Line under it: We help the world to grow safely and efficiently, moving towards a sustainable future.",
+       "colour": "yellow",
+       "support": "",
+       "source": "mammoet.com, checked 21 Oct"
+      },
+      {
+       "title": "Abstract and grand",
+       "text": "To build a better future, trailblazing engineers will travel to uncharted locations, raising giant structures in unprecedented timescales.",
+       "colour": "yellow",
+       "support": "",
+       "source": "mammoet.com, checked 21 Oct"
+      },
+      {
+       "title": "Stacked superlatives",
+       "text": "About us: unique global network, unparalleled fleet, unmatched fleet, unwavering commitment, the trusted choice. It is the World of Mammoet.",
+       "colour": "yellow",
+       "support": "",
+       "source": "mammoet.com/about-us, checked 21 Oct"
+      },
+      {
+       "title": "So what",
+       "text": "The site talks about Mammoet, in big words that any company could use. It rarely says what was lifted, where, or for whom.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Website: service pages",
+     "stickies": [
+      {
+       "title": "Benefit, but generic",
+       "text": "Heavy lifting: Wherever large and heavy components need to be lifted, Mammoet can supply the equipment, expertise and experience to do the job safely and efficiently.",
+       "colour": "yellow",
+       "support": "",
+       "source": "mammoet.com/heavy-lifting, checked 21 Oct"
+      },
+      {
+       "title": "Good buyer logic inside",
+       "text": "Same page: the right lifting approach brings facilities online sooner and shortens the critical path. This speaks the buyer's language, but sits in long paragraphs.",
+       "colour": "yellow",
+       "support": "",
+       "source": "mammoet.com/heavy-lifting, checked 21 Oct"
+      },
+      {
+       "title": "Strong lines exist",
+       "text": "Offshore wind: Keeping the installation vessel waiting is never an option. Short, concrete and true to the buyer's problem.",
+       "colour": "yellow",
+       "support": "",
+       "source": "mammoet.com/offshore-wind, checked 21 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Website: cases and news",
+     "stickies": [
+      {
+       "title": "Technical and precise",
+       "text": "Aramco case: 109 lifts, eight 450 t hydrocracker reactors, a 40-day turnaround window, two-point lifting trunnions designed with the finite element method.",
+       "colour": "yellow",
+       "support": "",
+       "source": "mammoet.com Saudi Aramco Riyadh case, checked 21 Oct"
+      },
+      {
+       "title": "Written like a press release",
+       "text": "Kiruna: Mammoet has completed the safe and successful relocation of the iconic Kiruna Church. Third person, long sentences, the best facts in the middle.",
+       "colour": "yellow",
+       "support": "",
+       "source": "mammoet.com/news Kiruna, checked 21 Oct"
+      },
+      {
+       "title": "So what",
+       "text": "Cases have the depth Damira asks for. The problem is the form: long blocks, facts buried, no headline that tells the story.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "3. Competitors",
+   "rows": [
+    {
+     "row": "Sarens",
+     "stickies": [
+      {
+       "title": "Slogan",
+       "text": "Nothing too heavy, nothing too high.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens.com, checked 20 Oct"
+      },
+      {
+       "title": "Claims",
+       "text": "The global leader and reference in crane rental, heavy lifting and engineered transport. The biggest fleet in the market.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens.com, checked 20 Oct"
+      },
+      {
+       "title": "Our reading",
+       "text": "Confident, about us, close to Mammoet's own site. A memorable slogan, then the same kind of superlatives.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Wagenborg Nedlift",
+     "stickies": [
+      {
+       "title": "Slogan",
+       "text": "Wagenborg. For sure.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborgnedlift.nl, checked 20 Oct"
+      },
+      {
+       "title": "Talks to you",
+       "text": "Kraan huren? Regel het handig met WagenborgOnline! (Rent a crane? Arrange it easily with WagenborgOnline.) English home: What can we do for you?",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborgnedlift.nl and .com, checked 20 Oct"
+      },
+      {
+       "title": "Plain buttons",
+       "text": "Bel ons (Call us), Stuur een email (Send an email), Ga naar WagenborgOnline (Go to WagenborgOnline).",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborgnedlift.nl, checked 20 Oct"
+      },
+      {
+       "title": "Our reading",
+       "text": "The most customer-facing voice in the set: questions, plain verbs, a customer quote. Not playful, but easy.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Barnhart",
+     "stickies": [
+      {
+       "title": "Claim",
+       "text": "We operate the strongest network of rigging experts and equipment in the country.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhartcrane.com, checked 20 Oct"
+      },
+      {
+       "title": "Our reading",
+       "text": "Direct and practical. Safety explained in plain language, project stories in three short numbered steps.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "CEVA Fagioli",
+     "stickies": [
+      {
+       "title": "Promise",
+       "text": "From first move to final positioning. One execution chain, from origin to final positioning.",
+       "colour": "yellow",
+       "support": "",
+       "source": "CEVA Site Operations page, checked 20 Oct"
+      },
+      {
+       "title": "Our reading",
+       "text": "Logistics language: end to end, execution, continuity. Clear promise, but formal and impersonal.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Sanghvi Movers",
+     "stickies": [
+      {
+       "title": "Claim",
+       "text": "Asia's Largest Crane Rental Company, Now Leading the Middle East.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvicranes.com/middle-east, checked 20 Oct"
+      },
+      {
+       "title": "Our reading",
+       "text": "Speaks like an investor deck: rank, counters, growth figures. The first screen does not say what they do for a customer.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Across the set",
+     "stickies": [
+      {
+       "title": "Everyone says biggest",
+       "text": "Sarens, Sanghvi and Mammoet all lead with size and leadership claims. With Mammoet only about 1% ahead of Sarens, size alone does not set anyone apart.",
+       "colour": "white",
+       "support": "",
+       "source": "IC100 2026, see industry report"
+      },
+      {
+       "title": "Nobody sounds human",
+       "text": "No competitor website sounds curious or concrete. Every one of them talks about itself. That space is open.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "4. Open points",
+   "rows": [
+    {
+     "row": "To check",
+     "stickies": [
+      {
+       "title": "Brand book",
+       "text": "We have not read the 2026 brand guidelines yet. If they define a tone of voice, this proposal must follow it.",
+       "colour": "white",
+       "support": "",
+       "source": "Not checked"
+      },
+      {
+       "title": "Copy is the client team's work",
+       "text": "We do not write content. This analysis tells design how long headlines can be, how buttons are worded and where facts sit on a page. The client's marketing team writes the copy.",
+       "colour": "white",
+       "support": "",
+       "source": "Kickoff 15:49"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

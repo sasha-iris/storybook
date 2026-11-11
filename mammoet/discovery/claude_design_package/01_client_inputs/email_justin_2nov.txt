@@ -1,0 +1,106 @@
+-------- Переслане повідомлення -------
+Від: Justin Vreugdenhil  
+Дата: пн, 2 лист. 2026 р. о 22:27
+Тема: Feedback design
+Кому: Anna Volodko  
+Копія: Patricia Alonso  
+
+
+Hi Anna,
+I’ve had another think after running through the feedback today, and I
+think we have a clearer direction now. We discussed Patricia's feedback and
+Patricia's favorites today. Sasha also pointed me into / challenged me into
+a direction, which I appreciate because that made me sit down tonight and
+think it over again.
+I’ve thought again about why we were so drawn to the large hero image. It’s
+not just because it looks good. One of the main goals of this new
+mammoet.com is that we need to better use all the content we produce.
+(hence also the social media integration) We have tons of fantastic videos,
+photos, etc. I want this website to be using that WAY, WAY more. If we make
+this area dynamic, update it regularly and potentially use different
+imagery per country/region, it can become a really strong differentiator.
+It immediately sets the mood and helps us feel different from a more
+traditional crane company. It would also directly give you a local feeling,
+if in this case we would for instance have something in France, have the
+hero a French video clip with a strong French title over it. The user - if
+French - directly feels  spoken to because of the content. So I’d really
+like to see if we can integrate that immersive hero feeling in an elegant
+way. See below the example of how Audi does it that I really like. They
+change this every week, and sometimes multiple times per week. (and menu
+option B would look really nice here):
+
+
+The following is from our brandbook. Don't take this literally, because we
+see a large title here that should not go on the homepage, but I mean to
+explain to bring a moving hero content (video clip) in it:
+
+In this example the video is in a different format than normal 16x9 like we
+have here and limit the amount of space it gets. Just an idea.
+
+Now on the other side of the argument, why do we want the moving
+elements/blocks as in v1 / v2? Because we want to help the visitor find
+their way easiest. That is also what we tried to do with the overlay over
+the hero in v3 and the black bar in v4. But I was thinking (see below on
+more of this), if we cleverly use the grid system right below the hero, we
+can still do that. See this example of the Audi one:
+
+
+Are you a race fan and want to know more or do you want to know more about
+the road car? (projects vs crane rental)
+
+
+Do you want to know more about the partner network or Revolut (are you a
+mammoet investor or looking for used equipment?)
+
+So in short, clean menu bar, elegant use of hero, clear choices below
+without being to direct as in the I NEED example. A combination of best of
+all basically.
+
+Detail: as example for everywhere, but in this case for the large photo
+block currently in V2, I don’t think we need the overlay. I mean this:
+Let's keep it clean
+
+I like this better:
+
+Then I’d like us to push the bento-box principle (or the grid as we call
+it) further. It gives us a way to bring more content and variety onto the
+homepage without making it feel busy or cluttered. I think there is an
+opportunity to make the page richer while still keeping it very elegant.
+Look here for what I really like as example on how that could look
+like: Official
+Team Site | Audi Revolut F1® Team   And with that
+I’d like to see *our grid system* from the brand book come through more
+strongly in the design instead of Audi's rounded corner ones, but similar
+principle. It could become another recognisable graphic element that ties
+the website more closely to the broader Mammoet identity.
+
+It's too busy now, too much different style elements, let's try to simplify
+it even more and get closer to the broader brand book. No arrows over the
+photo, no additional lines or unnecessary overlays etc.
+
+I have second thoughts on the bar with the I NEED. If we opt for a clean
+lay-out and menu structure like you proposed, maybe we achieve what we mean
+to do with that anyhow?
+
+Menu option B is my preference.
+
+I like the home page structure if we take into account my feedback above
+(you already have most of it there actually including the part where we
+want to take the visitor in step / block nr2).
+Thanks and keep up the good work!
+Justin
+
+
+Public
+
+------------------------------
+
+CONFIDENTIALITY NOTICE
+This communication and the information it contains is intended for the
+person(s) or organization(s) named above and for no other person(s) or
+organization(s). It is confidential and may be legally privileged and
+protected in law. Unauthorized use, copying or disclosure of any of it may
+be unlawful. If you have received this communication in error, please
+contact the sender immediately.
+
+For more information, visit our corporate website at www.mammoet.com

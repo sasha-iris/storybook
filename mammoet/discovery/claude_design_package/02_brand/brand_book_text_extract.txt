@@ -1,0 +1,1681 @@
+
+--- pdf page 1
+MAMMOET
+BRANDGUIDE
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+
+--- pdf page 2
+Receiving this guide 
+means you’re now part 
+of the Mammoet family. 
+This guide provides the 
+insights and identity 
+assets you need to 
+maximize your  
+creative output.
+MAMMOET
+BRANDGUIDE 2026
+WELCOME
+VERSION
+2026.02
+
+--- pdf page 3
+TABLE OF CONTENTS
+05		 	 Logo
+12 	 	 Typography
+16		 	 Colors
+29 	 	 Layouts
+38 	 	 Photography
+44		 	 Icons & illustrations
+48 	 	 Design examples
+71		 	 Equipment branding
+76		 	 Workwear
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+TABLE OF CONTENTS
+P. 3
+
+--- pdf page 4
+Mammoet is an
+industry icon.
+P. 4
+
+--- pdf page 5
+MAMMOET  
+LOGO
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+LOGO
+P. 5
+
+--- pdf page 6
+The primary
+logomark
+Our brandmark.
+Built to last.
+P. 6
+
+--- pdf page 7
+ON RED: GREY MAMMOET, WHITE TEXT
+This version is used on a red background.
+ON BLACK: GREY MAMMOET, WHITE TEXT
+This version is used on a black background.
+ON WHITE: GREY MAMMOET, RED TEXT
+This version is used on a white background.
+P. 7
+
+--- pdf page 8
+ON BLACK: GREY MAMMOET, WHITE WORDMARK
+ON RED: GREY MAMMOET, WHITE WORDMARK
+R: 207  G: 207  B: 207
+C:0  M:0  Y:0  K:25
+R: 177  G: 177  B: 177
+C:0  M:0  Y:0  K:40
+The grey color on a red 
+background is different 
+than the logo for a black 
+background
+The grey color on a black 
+background is different 
+that the logo for a red 
+background
+Note: The colors mentioned on this 
+page are only used for the logotypes. 
+They are not part of the color palette
+P. 8
+
+--- pdf page 9
+The square logo is 
+restricted to narrow 
+or confined spaces.
+P. 9
+
+--- pdf page 10
+The stacked logomark can be used in situations where 
+the space is too limited to use the primary logo in 
+an optimal way. The stacked logo is mostly used for 
+equipment branding purposes.
+The semi transparent “M” shapes signify the minimum 
+clearing distance around the logo.
+STACKED LOGO: 
+GREY MAMMOET, WHITE WORDMARK, NO SQUARE BACKGROUND
+The 
+stacked
+logomark
+P. 10
+
+--- pdf page 11
+RED SQUARE: 
+GREY MAMMOET, WHITE WORDMARK, RED SQUARE
+In addition to the primary horizontal logo, Mammoet uses a 
+square logo for very specific applications. This compact variant 
+is designed for situations where horizontal space is limited,  
+and where the full horizontal logo would compromise legibility, 
+clarity, or layout balance.
+Use of the square logo is restricted to  
+narrow or confined spaces such as:
+•	 Equipment or stickers with space constraints
+•	 Co-branding or grid-based layouts with limited horizontal room
+The square logo is not a replacement for the main logo, and 
+should never be used when there is sufficient space. Always 
+follow the guidelines on background color and contrast to  
+ensure visibility and brand consistency.
+RED SQUARE: 
+GREY MAMMOET, WHITE WORDMARK, RED SQUARE
+WHITE SQUARE: 
+GREY MAMMOET, RED WORDMARK, WHITE SQUARE
+The 
+secondary
+logomark
+
+--- pdf page 12
+MAMMOET 
+TYPOGRAPHY
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+TYPOGRAPHY
+P. 12
+
+--- pdf page 13
+HELVETICA NEUE 
+LT PRO  
+BASIC FAMILY
+WEIGHTS
+H1 (Header)
+H2 (Subtitle)
+Intro text
+Bodytext
+Caption text
+Call to Action 
+Quote / Highlight
+Helvetica
+Aa
+
+--- pdf page 14
+SOLUTIONS FOR 
+ANY HEAVY LIFTING 
+OR TRANSPORT 
+CHALLENGE
+MAMMOET’S SOFTWARE DELIVERS A SMALL 
+CHANGE IN SCOPE WITH LARGE BENEFITS
+FIRST SIGHT
+HS2 (High Speed Two) is seen as the 
+UK’s flagship transportation project, 
+connecting the West Midlands and 
+London and through 140 miles (225km) 
+of high-speed rail line. The underground 
+section of the route is created using 
+tunnel boring machines (TBMs), which 
+can measure 170 meters in length and 
+weigh 2,000 tonnes.  
+Digging through the earth like massive 
+mechanical earthworms, they excavate 
+the spoil and erect the segments that 
+form the tunnel walls.  
+TBMs are made up of thousands 
+of parts, including many very heavy 
+components that require careful 
+handling when the TBMs are 
+assembled and then again dismantling 
+after their drives are complete.  
+Align JV – a joint venture between 
+infrastructure companies Bouygues 
+Travaux Publics, VolkerFitzpatrick 
+and Sir Robert McAlpine, is delivering 
+the Central 1 section of HS2 Phase 1 
+that includes a twin-bore 16km tunnel 
+through the Chiltern Hills. 
+KG
+Hours
+Expertise
+Client
+Location
+25.3m
+12,5
+Marine transport
+Carver marine
+United states
+TITLE
+95 Black - All caps
+Kerning: Optical
+Tracking: -25
+Leading: 85%
+* DON’T ADD A PERIOD AT THE END OF A TITLE
+* DON’T BREAK WORDS IN TITLES
+SUB-HEADER
+75 Bold - All caps
+75 Bold - Lowercase
+Kerning: Optical
+Tracking: -25
+Leading: 100%
+* DON’T BREAK WORDS IN SUB-HEADERS
+PARAGRAPH
+HEADER
+75 Bold - All Caps
+Kerning: Optical
+Tracking: -25
+Leading: Same as body copy
+BODY COPY
+55 Roman - Lowercase
+Kerning: Metrics
+Tracking: -10
+Leading options*: 125%(AUTO), 140%, 150%
+* APPLY CONSISTENT LEADING ACROSS ALL BODY COPY
+SMALL 
+CAPTION TEXT
+75 Bold - lowercase &
+55 Roman - lowercase
+Kerning: Optical
+Tracking: -10
+Leading: Same as body copy
+NEUE HELVETICA PRO
+P. 14
+
+--- pdf page 15
+WELCOME 
+TO THE 
+WORLD OF 
+MAMMOET
+AT BREAKBULK 
+EUROPE 2025
+FIND US AT 
+STAND 1D20-E21
+EFFICIENT 
+METHOD 
+BRIDGE 
+BUILDING
+AT BREAKBULK 
+EUROPE 2025
+FIND US AT 
+STAND 1D20-E21
+COME AND 
+SEE US AT 
+BREAKBULK 
+2026
+AT BREAKBULK 
+EUROPE 2025
+FIND US AT 
+STAND 1D20-E21
+MOVING 
+FORWARD 
+SMARTER
+AT BREAKBULK 
+EUROPE 2025
+FIND US AT 
+STAND 1D20-E21
+BIG TYPE DRAWS ATTENTION.
+SMALL TYPE DELIVERS DETAIL.
+USE CONTRAST IN SCALE TO REFLECT 
+MAMMOET’S STRENGTH AND PRECISION.
+BIG TYPE
+SMALL TYPE
+* Don’t use periods at the end of titles. Never hyphenate words (especially in titles).
+P. 15
+
+--- pdf page 16
+MAMMOET 
+COLORS
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+COLORS
+P. 16
+
+--- pdf page 17
+Mammoet
+iconic red
+Mammoet
+iconic black
+HEX
+#000000
+HEX
+#FFFFFF
+HEX
+#F0EFEE
+HEX
+#8C8C8C
+HEX
+#F7FF00
+HEX
+#FF0000
+RGB
+0–0–0
+RGB
+255–255–255
+RGB
+240–239–238
+RGB
+140–140–140
+RGB
+247–255–0
+RGB
+255–0–0
+CMYK
+0–0–0–100
+CMYK
+0–0–0–0
+CMYK
+4–3–4–0
+CMYK
+43–34–34–18
+CMYK
+15–0–95–0
+PMS
+809
+PMS
+877
+CMYK
+0–100–100–0
+PMS
+Process Black
+RAL
+9010
+RAL
+9006
+RAL
+1026
+PMS
+485
+RAL
+9005
+RAL
+3002
+Note: RAL3002 is not intended for equipment 
+applications, refer to equipment branding manual 
+for equipment related paint and foil specifications.
+Functional  
+white
+Off-white
+Mammoet
+Silver
+Signal Yellow
+
+--- pdf page 18
+PRIMARY
+COLORS
+We use a clear 
+color palette
+Red on black.
+Red on white.
+Black on red.
+Black on white.
+White on red.
+White on black.
+P. 18
+
+--- pdf page 19
+RED ON 
+WHITE
+WHITE ON 
+BLACK
+RED ON 
+BLACK
+BLACK 
+ON RED
+WHITE 
+ON RED
+BLACK ON 
+WHITE
+P. 19
+
+--- pdf page 20
+MOVING 
+DEADLINES
+FORWARD 
+SINCE 1807
+Lorem ipsum dolor sit amet, diam quis 
+consectetuer adipiscing elit, sed magna 
+nonummy nibh euismod tincidunt nulla 
+ut laoreet dolore magna aliquam aliquip 
+erat volutpat. Ut wisi enim ad minim quis 
+veniam, quis nostrud exerci tation iriure 
+ullamcorper suscipit lobortis nisl ut qui 
+aliquip ex ea commodo consequat. Duis 
+autem vel eum iriure dolor in hendrerit in 
+vulputate velit esse molestie consequat, 
+PROJECT
+2500322
+MAMMOET 
+11 JULY 2025
+MOVING 
+DEADLINES
+FORWARD 
+SINCE 1807
+Lorem ipsum dolor sit amet, diam quis 
+consectetuer adipiscing elit, sed magna 
+nonummy nibh euismod tincidunt nulla 
+ut laoreet dolore magna aliquam aliquip 
+erat volutpat. Ut wisi enim ad minim quis 
+veniam, quis nostrud exerci tation iriure 
+ullamcorper suscipit lobortis nisl ut qui 
+aliquip ex ea commodo consequat. Duis 
+autem vel eum iriure dolor in hendrerit in 
+vulputate velit esse molestie consequat, 
+PROJECT
+2500322
+MAMMOET 
+11 JULY 2025
+MOVING 
+DEADLINES
+FORWARD 
+SINCE 1807
+Lorem ipsum dolor sit amet, diam quis 
+consectetuer adipiscing elit, sed magna 
+nonummy nibh euismod tincidunt nulla 
+ut laoreet dolore magna aliquam aliquip 
+erat volutpat. Ut wisi enim ad minim quis 
+veniam, quis nostrud exerci tation iriure 
+ullamcorper suscipit lobortis nisl ut qui 
+aliquip ex ea commodo consequat. Duis 
+autem vel eum iriure dolor in hendrerit in 
+vulputate velit esse molestie consequat, 
+PROJECT
+2500322
+MAMMOET 
+11 JULY 2025
+MOVING 
+DEADLINES
+FORWARD 
+SINCE 1807
+Lorem ipsum dolor sit amet, diam quis 
+consectetuer adipiscing elit, sed magna 
+nonummy nibh euismod tincidunt nulla 
+ut laoreet dolore magna aliquam aliquip 
+erat volutpat. Ut wisi enim ad minim quis 
+veniam, quis nostrud exerci tation iriure 
+ullamcorper suscipit lobortis nisl ut qui 
+aliquip ex ea commodo consequat. Duis 
+autem vel eum iriure dolor in hendrerit in 
+vulputate velit esse molestie consequat, 
+PROJECT
+2500322
+MAMMOET 
+11 JULY 2025
+MOVING 
+DEADLINES
+FORWARD 
+SINCE 1807
+Lorem ipsum dolor sit amet, diam quis 
+consectetuer adipiscing elit, sed magna 
+nonummy nibh euismod tincidunt nulla 
+ut laoreet dolore magna aliquam aliquip 
+erat volutpat. Ut wisi enim ad minim quis 
+veniam, quis nostrud exerci tation iriure 
+ullamcorper suscipit lobortis nisl ut qui 
+aliquip ex ea commodo consequat. Duis 
+autem vel eum iriure dolor in hendrerit in 
+vulputate velit esse molestie consequat, 
+PROJECT
+2500322
+MAMMOET 
+11 JULY 2025
+MOVING 
+DEADLINES
+FORWARD 
+SINCE 1807
+Lorem ipsum dolor sit amet, diam quis 
+consectetuer adipiscing elit, sed magna 
+nonummy nibh euismod tincidunt nulla 
+ut laoreet dolore magna aliquam aliquip 
+erat volutpat. Ut wisi enim ad minim quis 
+veniam, quis nostrud exerci tation iriure 
+ullamcorper suscipit lobortis nisl ut qui 
+aliquip ex ea commodo consequat. Duis 
+autem vel eum iriure dolor in hendrerit in 
+vulputate velit esse molestie consequat, 
+PROJECT
+2500322
+MAMMOET 
+11 JULY 2025
+Mammoet’s color combinations are based on 
+a limited, high-contrast system. Each pairing 
+is tested for readability and consistency 
+across print and digital applications.
+The restricted set keeps communication 
+clear and the brand recognisable in all 
+conditions. Every approved combination 
+supports a strong visual hierarchy between 
+background, typography, and image.
+Primary  
+colors  
+in use
+P. 20
+
+--- pdf page 21
+SECONDARY 
+COLORS
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+COLORS
+For highlights, 
+call-to-actions, 
+data & illustration
+P. 21
+
+--- pdf page 22
+SILVER ON 
+OFF-WHITE
+YELLOW 
+ON BLACK
+RED
+ON YELLOW
+YELLOW 
+ON RED
+OFF-WHITE
+ON SILVER
+BLACK 
+ON YELLOW
+P. 22
+
+--- pdf page 23
+P. 23
+
+--- pdf page 24
+18%
+23%
+21%
+38%
+Secondary
+colors in use
+DATA VISUALISATION
+CALL 2 ACTIONS
+SAFETY & HIGH VISIBILITY 
+HIGHLIGHTS
+P. 24
+
+--- pdf page 25
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Between Newark, New 
+Jersey, and New York City
+QUARTERLY PROJECT 
+EFFICIENCY FIGURE
+Series 1
+Series 2
+Series 3
+Series 4
+5
+0
+1.3
+2.5
+3.8
+Category 1
+Category 2
+Category 3
+Category 4
+Category 5
+Growth per category
+Series 1
+Series 2
+Series 3
+Series 4
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Between Newark, New 
+Jersey, and New York City
+QUARTERLY PROJECT 
+EFFICIENCY FIGURE
+2024
+8%
+18%
+23%
+21%
+38%
+Numbers Q1
+Numbers Q2
+53%
+34%
+5%
+2025
+8%
+18%
+23%
+21%
+38%
+Numbers Q1
+Numbers Q2
+53%
+34%
+5%
+Ports and Shipyards
+Power Grids
+Oil and gas
+Off-shore
+2025 FINANCIAL 
+OVERVIEW PER 
+SECTOR.
+25%
+IN ANNUAL TRANSACTIONS 
+FOR OFFSHORE PROJECTS.
+17%
+IN ANNUAL TRANSACTIONS 
+FOR OIL AND GAS PROJECTS.
+23%
+IN ANNUAL TRANSACTIONS 
+FOR POWER GRID PROJECTS.
+35%
+IN ANNUAL TRANSACTIONS 
+FOR PORTS AND SHIPYARDS 
+PROJECTS.
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Our income overview 
+per sector in 2025.
+Growth per category
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Between Newark, New 
+Jersey, and New York City
+QUARTERLY PROJECT 
+EFFICIENCY FIGURE
+Series 1
+Series 2
+Series 3
+Series 4
+8%
+Revenue Q1 per category
+53%
+24%
+15%
+2024
+DATA VISUALISATION 1/1
+P. 25
+
+--- pdf page 26
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Between Newark, New 
+Jersey, and New York City
+QUARTERLY PROJECT 
+EFFICIENCY FIGURE
+Series 1
+Series 2
+Series 3
+Series 4
+5
+0
+1.3
+2.5
+3.8
+Category 1
+Category 2
+Category 3
+Category 4
+Category 5
+Growth per category
+Series 1
+Series 2
+Series 3
+Series 4
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Between Newark, New 
+Jersey, and New York City
+QUARTERLY PROJECT 
+EFFICIENCY FIGURE
+2024
+8%
+18%
+23%
+21%
+38%
+Numbers Q1
+Numbers Q2
+53%
+34%
+5%
+2025
+8%
+18%
+23%
+21%
+38%
+Numbers Q1
+Numbers Q2
+53%
+34%
+5%
+Ports and Shipyards
+Power Grids
+Oil and gas
+Off-shore
+2025 FINANCIAL 
+OVERVIEW PER 
+SECTOR.
+25%
+IN ANNUAL TRANSACTIONS 
+FOR OFFSHORE PROJECTS.
+17%
+IN ANNUAL TRANSACTIONS 
+FOR OIL AND GAS PROJECTS.
+23%
+IN ANNUAL TRANSACTIONS 
+FOR POWER GRID PROJECTS.
+35%
+IN ANNUAL TRANSACTIONS 
+FOR PORTS AND SHIPYARDS 
+PROJECTS.
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Our income overview 
+per sector in 2025.
+Growth per category
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Between Newark, New 
+Jersey, and New York City
+QUARTERLY PROJECT 
+EFFICIENCY FIGURE
+Series 1
+Series 2
+Series 3
+Series 4
+8%
+Revenue Q1 per category
+53%
+24%
+15%
+2024
+DATA VISUALISATION 1/1
+P. 26
+
+--- pdf page 27
+Signal yellow is our 
+highlight color. 
+P. 27
+
+--- pdf page 28
+Celebrate the huge
+and the tiny to 
+emphasize scale.
+P. 28
+
+--- pdf page 29
+MAMMOET 
+LAYOUT
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+LAYOUT
+P. 29
+
+--- pdf page 30
+Our grid system 
+makes sure everybody 
+and everything is aligned.
+P. 30
+
+--- pdf page 31
+THE 
+GRID
+MARGIN = 
+DIAGONAL LINE 
+FROM BOTTOM LEFT
+TO UPPER RIGHT
+DIVIDED BY: 48
+GUTTER = 
+75% OF MARGIN SIZE
+EXAMPLE: 1920 x 1080 px
+2203 / 48 = 46px
+46 * 0,75 = 35px
+Diagonal line
+Diagonal line
+46px
+46px
+46px
+46px
+P. 31
+
+--- pdf page 32
+Mammoet  
+grid 
+system
+OUR 
+LATEST 
+PROJECT
+WE HELP THE WORLD TO GROW 
+SAFELY AND EFFICIENTLY, MOVING 
+TOWARDS A SUSTAINABLE FUTURE.
+OUR 
+LATEST 
+PROJECT
+WE HELP THE WORLD TO GROW 
+SAFELY AND EFFICIENTLY, MOVING 
+TOWARDS A SUSTAINABLE FUTURE.
+OUR 
+LATEST 
+PROJECT
+WE HELP THE WORLD TO GROW 
+SAFELY AND EFFICIENTLY, MOVING 
+TOWARDS A SUSTAINABLE FUTURE.
+The grid system is based on clear, mathematical 
+rules. It brings structure and consistency  
+across formats, while staying flexible  
+enough for practical use. 
+RESPONSIVE BY DESIGN:
+Margins are calculated using the page diagonal ÷ 
+48, so the margin adapts proportionally across sizes.
+RESPONSIVE SPACING:
+Gutter size = 75% of the margin, this keeps  
+spacing balanced and in proportion to the margin.
+FITS ANY FORMAT:
+Whether tall, wide, or square, the grid 12x12 scales  
+with the layout while keeping structure intact.  
+When a layout becomes very narrow it’s possible  
+to decrease the amount the columns or rows to 
+better fit the content (e.g. 12x6, 6x12, 12x4, etc.). 
+VISUAL DISCIPLINE:
+Stick to the grid. Align type, images, and elements  
+to maintain clarity, consistency, and visual precision.
+P. 32
+
+--- pdf page 33
+Grid 
+system 
+examples
+OUR 
+LATEST 
+PROJECT
+WE HELP THE WORLD TO GROW 
+SAFELY AND EFFICIENTLY, MOVING 
+TOWARDS A SUSTAINABLE FUTURE.
+OUR 
+LATEST 
+PROJECT
+WE HELP THE WORLD TO GROW 
+SAFELY AND EFFICIENTLY, MOVING 
+TOWARDS A SUSTAINABLE FUTURE.
+OUR 
+LATEST 
+PROJECT
+WE HELP THE WORLD TO GROW 
+SAFELY AND EFFICIENTLY, MOVING 
+TOWARDS A SUSTAINABLE FUTURE.
+These examples show how the grid holds 
+up once real content is applied. Images, 
+color, and typography fit within the same 
+structure. The result is consistent, clear, 
+and recognisable across formats.
+P. 33
+
+--- pdf page 34
+WELCOME 
+TO THE 
+WORLD OF 
+MAMMOET
+EFFICIENT 
+METHOD 
+BRIDGE 
+BUILDING
+COME AND SEE US 
+AT BREAKBULK 
+2026
+MAKING 
+THE HEAVY 
+LIGHT AS 
+A FEATHER
+AT BREAKBULK 
+EUROPE 2026
+FIND US AT STAND 
+1D20-E21
+WE USE A CLEAR LAYOUT THAT IS 
+BASED ON A 12X12 GRID
+1/3
+2/3
+3/4
+1/4
+3/12
+3/12
+5/12
+1/2
+1/2
+5/12
+7/12
+AT BREAKBULK 
+EUROPE 2026
+FIND US AT STAND 
+1D20-E21
+AT BREAKBULK 
+EUROPE 2026
+FIND US AT STAND 
+1D20-E21
+AT BREAKBULK 
+EUROPE 2026
+FIND US AT STAND 
+1D20-E21
+P. 34
+
+--- pdf page 35
+P. 35
+
+--- pdf page 36
+1/2
+1/2
+Liquefaction facility construction project.
+TO BUILD A BETTER FUTURE, 
+TRAILBLAZING ENGINEERS 
+WILL TRAVEL TO UNCHARTED 
+LOCATIONS, RAISING GIANT 
+STRUCTURES IN UNPRECEDENTED 
+TIMESCALES. WITH OVER 200 YEARS 
+OF EXPERIENCE IN THE WORLD OF 
+BIG, WE’LL BE THERE TO SUPPORT 
+EACH STEP INTO 
+THE UNKNOWN.  
+TO BUILD A BETTER FUTURE, 
+TRAILBLAZING ENGINEERS 
+WILL TRAVEL TO UNCHARTED 
+LOCATIONS, RAISING GIANT 
+STRUCTURES IN UNPRECEDENTED 
+TIMESCALES. WITH OVER 200 YEARS 
+OF EXPERIENCE IN THE WORLD OF 
+BIG, WE’LL BE THERE TO SUPPORT 
+EACH STEP INTO 
+THE UNKNOWN.  
+Ringcrane heavy lifting project.
+TO BUILD A BETTER FUTURE, 
+TRAILBLAZING ENGINEERS 
+WILL TRAVEL TO UNCHARTED 
+LOCATIONS, RAISING GIANT 
+STRUCTURES IN UNPRECEDENTED 
+TIMESCALES.
+TO BUILD A BETTER FUTURE, 
+TRAILBLAZING ENGINEERS 
+WILL TRAVEL TO UNCHARTED 
+LOCATIONS, RAISING GIANT 
+STRUCTURES IN UNPRECEDENTED 
+TIMESCALES. WITH OVER 200 YEARS 
+OF EXPERIENCE IN THE WORLD OF 
+BIG, WE’LL BE THERE TO SUPPORT 
+EACH STEP INTO 
+THE UNKNOWN.  
+LNG Construction — Dubai 2025
+Liquefaction facility construction project.
+Liquefaction facility construction project.
+1/3
+2/3
+3/4
+1/4
+WE USE A CLEAR LAYOUT THAT IS 
+BASED ON A 12X12 GRID
+5/12
+7/12
+P. 36
+
+--- pdf page 37
+1/2
+1/4
+BY CHOICE
+BY CHOICE
+1/2
+100%
+1/2
+1/2
+5/12
+7/12
+100%
+KG
+Hours
+Expertise
+Client
+Location
+25.3m
+12,5
+Marine transport
+Carver marine
+United states
+MAMMOET SUCCESSFULLY 
+EXECUTED THE TRANSPORT 
+OF THREE BRIDGE SECTIONS, 
+EACH MEASURING OVER 120 
+METERS. FROM THE ASSEMBLY 
+SITE AT PORT OF COEYMANS 
+TO THE ROLL-ON LOCATION, 
+WHERE THEY WERE THEN 
+LOADED ONTO A BARGE FOR 
+FURTHER TRANSIT DOWN 
+THE HUDSON RIVER.
+Client
+Carver marine
+Location
+United states
+Three new bridge sections will
+eventually replace the century-old
+Portal Bridge, a key link between
+Newark, New Jersey, and New York
+City. The current bridge is centuries
+old and is a notorious bottleneck
+that has long caused delays for
+Amtrak and New Jersey Transit
+trains due to its outdated swing
+mechanism and frequent
+malfunctions.
+OUR
+LATEST
+PROJECT
+WE USE A CLEAR LAYOUT THAT IS 
+BASED ON A 12X12 GRID
+P. 37
+
+--- pdf page 38
+MAMMOET 
+PHOTOGRAPHY
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+PHOTOGRAPHY
+P. 38
+
+--- pdf page 39
+THE
+WORLD
+OF BIG
+When we show our projects, we show a world of scale.
+Great challenges. Massive equipment. We emphasize 
+size through contrast and negative space. Showing the 
+small makes the great feel even greater.
+Little people next to towering ring cranes.  
+Landscapes interrupted by red equipment.
+No dramatic angles - Emphasize the red - use negative space - take your distance 
+- show big and small - natural colors (no HDR) - show the big versus the small - 
+blue sky - Drone overhead.
+P. 39
+
+--- pdf page 40
+P. 40
+
+--- pdf page 41
+When we show our projects, we show the 
+challenge. The weight. The responsibility. 
+Millimeter precision. Every move is a gig  
+with consequences.
+Nothing is decorative, everything is functional.
+We capture moments of tension and control.
+Focused people. Total precision.
+ON THE
+MOVE
+In-situation - Keep it real - Something being moved - No dramatic 
+angles - Emphasize the red - use negative space - take your  
+distance - show big and small - natural colors (no HDR) - blue sky.
+P. 41
+
+--- pdf page 42
+OUR
+PEOPLE
+When we show our people, we show the people behind 
+the move. Engineers, planners, operators, riggers.
+No models. No actors. No dramatic styling or forced 
+angles or visual effects. Just professionals doing what 
+they do best. Eyes on the load. Hands on the task.
+We are specialists. Not performers.
+In-situation - Keep it real - No models - No dramatic angles - Emphasize 
+the red - Use negative space - Natural (no HDR) - On the job.
+P. 42
+
+--- pdf page 43
+P. 43
+
+--- pdf page 44
+P. 44
+
+--- pdf page 45
+MAMMOET 
+ICONS & 
+ILLUSTRATIONS
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+ICONS & ILLUSTRATIONS
+P. 45
+P. 45
+
+--- pdf page 46
+SAFETY 
+COMES
+STANDARD
+Safety imagery and striping follow strict 
+industry standards.
+• Icons comply with ISO 7010.
+• Striping aligns with Aboma regulations.
+P. 46
+
+--- pdf page 47
+We use Google’s open-source icon 
+library: fonts.google.com/icons
+It’s clear, consistent, and accessible — 
+making it easy to communicate across 
+tools, teams, and territories.
+These icons are free to use under the 
+Apache 2.0 license, which allows for 
+global, commercial use — including 
+digital platforms, internal systems, and 
+printed materials.
+Icons
+fonts.google.com/icons
+Download here:
+P. 47
+
+--- pdf page 48
+A set of Mammoet-specific icons was 
+created to be used across presentations 
+and communication materials.
+The icons are available in multiple sizes, 
+with the level of detail adjusted per  
+size to ensure clarity, consistency,  
+and legibility in every application.
+Custom 
+icons
+P. 48
+
+--- pdf page 49
+DESIGN 
+EXAMPLES
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+DESIGN EXAMPLES
+P. 49
+
+--- pdf page 50
+BROCHURE COVERS A4
+P. 50
+
+--- pdf page 51
+SOCIAL AD EXAMPLES — 16X9
+Social 16x9 ‘boxed’ imagery
+Full bleed image with title and logo
+Social 16x9 ‘unboxed’ imagery
+Full bleed image with caption only
+P. 51
+
+--- pdf page 52
+BROCHURE LAYOUT EXAMPLES
+P. 52
+
+--- pdf page 53
+SOCIAL AD EXAMPLE — 9X16 (STORIES)
+Story 1/4
+Story 2/4
+Story 3/4
+Story 4/4
+P. 53
+
+--- pdf page 54
+SOCIAL AD EXAMPLE — 9X16 (STORIES)
+Story 1/4
+Story 2/4
+Story 3/4
+Story 4/4
+P. 54
+
+--- pdf page 55
+SOCIAL AD EXAMPLE — 4X5 (CARROUSEL)
+P. 55
+
+--- pdf page 56
+SOCIAL AD EXAMPLE — 4X5
+P. 56
+
+--- pdf page 57
+INSTALLATION 
+DRILLING RIG
+REDUCING
+DOWNTIME
+DRILLING RIG
+Presentation by
+Justin Vreugdenhil
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+BRINGING PRODUCTION 
+DATES FORWARD BY USING 
+SMART ENGINEERING.
+BRINGING PRODUCTION 
+DATES FORWARD BY USING 
+SMART ENGINEERING.
+DRILLING RIG 
+DOWNTIME REDUCED 
+USING MEGA JACK 5200
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Presentation by
+Justin Vreugdenhil
+CRAWLER CRANE TRANSFER METHOD 
+FOR AN OFFSHORE WIND FARM.
+REDUCING 
+DOWNTIME 
+DRILLING RIG
+Crawler crane transfer method 
+for an offshore wind farm.
+Presentation by
+Justin Vreugdenhil
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+PRESENTATION COVERS
+P. 57
+
+--- pdf page 58
+LNG CONSTRUCTION
+Civil engineering
+Services
+Industry
+LNG liquefaction facility construction projects 
+use modular build techniques to achieve 
+maximum cost-efﬁciency and fastest time to 
+market. Discover how Mammoet overcomes 
+long distances, extreme conditions and complex 
+logistics to bring the date of ﬁrst production 
+forward.
+Location
+Dubai
+LNG CONSTRUCTION
+ENABLING THE 
+ENERGY TRANSITION
+Industry
+Civil engineering
+Services
+LNG liquefaction facility construction projects 
+use modular build techniques to achieve 
+maximum cost-efﬁciency and fastest time to 
+market. Discover how Mammoet overcomes 
+long distances, extreme conditions and 
+complex logistics to bring the date of ﬁrst 
+production forward.
+Location
+Dubai
+WE HELP THE WORLD TO GROW 
+SAFELY AND EFFICIENTLY, MOVING 
+TOWARDS A SUSTAINABLE FUTURE
+SOLUTIONS FOR 
+ANY HEAVY LIFTING 
+OR TRANSPORT 
+CHALLENGE
+In collaboration with Skanska-Traylor Joint 
+Venture and Carver Marine, Mammoet helped 
+to achieve a signiﬁcant milestone in the Portal 
+North Bridge project, an essential infrastructure 
+development designed to enhance the rail 
+network in the New York metropolitan area.
+• Three new bridge sections
+• The century-old Portal Bridge
+• A notorious bottleneck
+To build a better future, trailblazing engineers 
+will travel to uncharted locations, raising giant 
+structures in unprecedented timescales. With over 
+200 years of experience in the world of big, we’ll 
+be there to support each step into the unknown.
+• Three new bridge sections
+• The century-old Portal Bridge
+• A notorious bottleneck
+PORTAL 
+NORTH 
+BRIDGE 
+PROJECT
+In collaboration with Skanska-Traylor Joint Venture and 
+Carver Marine, Mammoet helped to achieve a signiﬁcant 
+milestone in the Portal North Bridge project, an essential 
+infrastructure development designed to enhance the rail 
+network in the New York metropolitan area.
+WE HELP THE WORLD TO GROW 
+SAFELY AND EFFICIENTLY, MOVING 
+TOWARDS A SUSTAINABLE FUTURE
+SOLUTIONS FOR 
+ANY HEAVY LIFTING 
+OR TRANSPORT 
+CHALLENGE
+Three new bridge sections will eventually replace the century-old 
+Portal Bridge, a key link between Newark, New Jersey, and New 
+York City. The current bridge is centuries old and is a notorious 
+bottleneck that has long caused delays for Amtrak and New Jersey 
+Transit trains due to its outdated swing mechanism and frequent 
+malfunctions.
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+SOLUTIONS FOR 
+ANY HEAVY LIFTING 
+OR TRANSPORT 
+CHALLENGE
+We help the world to grow 
+safely and efﬁciently, moving 
+towards a sustainable future.
+Ports and Shipyards
+Power Grids
+Oil and gas
+Off-shore
+2025 FINANCIAL 
+OVERVIEW PER 
+SECTOR
+25%
+IN ANNUAL TRANSACTIONS 
+FOR OFFSHORE PROJECTS.
+17%
+IN ANNUAL TRANSACTIONS 
+FOR OIL AND GAS PROJECTS.
+23%
+IN ANNUAL TRANSACTIONS 
+FOR POWER GRID PROJECTS.
+35%
+IN ANNUAL TRANSACTIONS 
+FOR PORTS AND SHIPYARDS 
+PROJECTS.
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+Our income overview 
+per sector in 2025.
+Growth per category
+PRESENTATION CONTENT
+P. 58
+
+--- pdf page 59
+WEBSITE INSPIRATION
+P. 59
+
+--- pdf page 60
+VIDEO TITLES
+Video title is all caps - white
+Video title is all caps - red
+P. 60
+
+--- pdf page 61
+VIDEO SUBTITLES IN SIGNAL YELLOW
+P. 61
+
+--- pdf page 62
+BUSINESS CARDS
+P. 62
+
+--- pdf page 63
+E-MAIL SIGNATURE
+P. 63
+
+--- pdf page 64
+EVENT BOOTH LARGE
+P. 64
+
+--- pdf page 65
+EVENT BOOTH LARGE
+P. 65
+
+--- pdf page 66
+EVENT BOOTH COMPACT
+P. 66
+
+--- pdf page 67
+EVENT BOOTH COMPACT
+P. 67
+
+--- pdf page 68
+OOH BRANDING
+P. 68
+
+--- pdf page 69
+P. 69
+
+--- pdf page 70
+TIMELINE
+DESIGN
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+TIMELINE DESIGN
+P. 70
+
+--- pdf page 71
+OUR 
+WORLD
+IS BUILT 
+ON TIME
+When we talk about time, we prefer 
+the use of timelines. We keep things  
+clear, structured, and simple.
+2014–2016
+CONSTRUCTING THE AIN 
+DUBAI OBSERVATION WHEEL
+We installed the 890t legs and 1.805t spindle 
+directly from barge to foundation, working up 
+to 137m high. Our PTC200-DS ring crane and 
+3.000t crawler crane set a world record for 
+heaviest and highest tandem lift—proving 
+precision, scale and ingenuity on one of the 
+world’s largest observation wheelsefﬁciently 
+through a tightly controlled schedule.
+2001
+RAISING THE KURSK SUBMARINE
+We recovered the sunken Russian submarine 
+Kursk from the Barents Sea at a depth of over 100 
+meters. A custom lifting frame and offshore barge 
+system allowed us to complete one of the most 
+complex salvage operations ever attempted, 
+safely and with full control.
+2012
+MOVING THE SPACE 
+SHUTTLE ENDEAVOUR
+In Los Angeles, we transported the retired space 
+shuttle Endeavour from LAX to its new home at the 
+California Science Center. The 19 kilometer route 
+required precision navigation through city streets, 
+using SPMTs to carry this iconic piece of 
+aerospace history.
+2016
+SLIDING THE CHERNOBYL 
+ARCH INTO PLACE
+We helped position the New Safe Conﬁnement 
+over reactor 4 at Chernobyl. At 36,000 tons, it 
+remains the largest movable land structure ever 
+built. Our team executed the slide with millimeter 
+accuracy, a project that combined scale, safety, 
+and responsibility like no other.
+MILESTONES IN 
+HEAVY LIFTING
+PROJECT TIMELINE
+PREPARING THE LOCATION 
+AND PEOPLE.
+DAY TWO
+12 JUNE 2025
+Though swift and decisive action is needed, we are not 
+starting from scratch. Tried-and-tested techniques from 
+across heavy industries can be redeployed to 
+accelerate our journey towards a greener world. 
+DAY ONE
+11 JUNE 2025
+TRANSPORTING THE 
+EQUIPMENT.
+Though swift and decisive action is needed, we are not 
+starting from scratch. Tried-and-tested techniques from 
+across heavy industries can be redeployed to accelerate 
+our journey towards a greener world.
+DAY THREE
+13 JUNE 2025
+TRANSPORTING THE 
+EQUIPMENT.
+Our investment in super heavy lift cranes makes more 
+projects viable, allowing components to grow and deliver 
+greater yields. Our experience allows lifting facilities and 
+ports to be built on a temporary basis, broadening 
+access to renewable power sources. Meanwhile, 
+modularized construction techniques allow facilities to 
+be built most efﬁciently and delivered precisely on time,  
+lowering the cost of energy. 
+PREPARING THE LOCATION 
+AND PEOPLE.
+DAY FOUR
+14 JUNE 2025
+Though swift and decisive action is needed, we are not 
+starting from scratch. Tried-and-tested techniques from 
+across heavy industries can be redeployed to accelerate 
+our journey towards a greener world.
+FINAL TOPSIDE LOAD-IN 
+COMPLETED FOR BRENT FIELD 
+DECOMMISSIONING PROJECT
+PROJECT TIMELINE
+MAMMOET
+11 JULY 2025
+PROJECT
+2500322
+PAGE 28
+CHERNOBYL NEW SAFE 
+CONFINEMENT ARCH
+In November 2016, we skidded the 36.000t New Safe 
+Conﬁnement arch 330m over Reactor 4. Using 116 
+synchronized skid shoes and strand jacks, we executed 
+the move remotely in stages—prioritizing crew safety, 
+cost-efﬁciency and microscale precision.
+PRECISION SHIP SALVAGE, 
+STRAITS OF MALACCA
+On 29 July 2011, we salvaged a 230m bulk carrier that sank in 
+the Straits of Malacca. We engineered a submerged 
+directional drilling system to position cutting chains precisely 
+beneath the wreck. Our solution enabled controlled cutting 
+into manageable sections and safe removal. 
+the side of the reactor, we lifted them directly through the 
+roof using our 1.600t ringer crane and a 500t hydraulic 
+crane—saving around 10 days of downtime and reducing 
+exposure for our crew.
+HAARBACHTAL BRIDGE LAUNCH 
+In January 2024, the existing bridge was demolished. By 
+December, we transported and installed newly fabricated 
+bridge substructures using skidding over jacks—replacing 
+a key piece of infrastructure with minimal disruption.
+HEAVY LIFTING
+MAMMOET
+11 JULY 2025
+PROJECTS
+1990
+2011
+2016
+2024
+when we talk about time, we  keep 
+things clear, structured, and simple.
+P. 71
+
+--- pdf page 72
+EQUIPMENT
+BRANDING
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+EQUIPMENT BRANDING
+P. 72
+
+--- pdf page 73
+Equipment
+branding
+The equipment branding is built on a clear and 
+powerful brand architecture – a future-proof 
+design solution for Mammoet’s equipment fleet 
+worldwide.
+This architecture ensures our visual identity 
+is applied consistently across all equipment 
+worldwide. Together with the other design 
+principles provided in the equipment guideline, 
+it balances branding with operational needs and 
+local adaptations, creating a unified image that 
+reinforces our industry leadership.
+P. 73
+
+--- pdf page 74
+The connector points of Mammoet cranes are 
+always black. This ensures that the cranes can 
+be recognized as Mammoet equipment from a 
+distance.
+The logo on the beam is sized using “Fallback 2” 
+(Minimal margins) for maximum impact.
+Only a single Mammoet logo is used, meaning 
+there is no reversed version of the logo.
+Adjust the red strapline’s thickness based on 
+the available space and ensure consistent 
+vertical positioning.
+The logo on the back is sized 
+using the minimal margins.
+The Mammoet logo on the front 
+of cranes is placed on the cabin.
+P. 74
+
+--- pdf page 75
+EQUIPMENT BRANDING GUIDELINES
+Follow this link to download the  
+Equipment branding guidelines.      
+brand.mammoet.com/equipment
+The strapline ends at the hood 
+around the headlights area.
+The logo on the hood is sized using the minimal 
+distances and the top of the logo should roughly 
+align with the top of the red strapline.
+The logo towards the back is preferably 
+placed towards the backside of the vehicle.
+The logo on the back does not inculde 
+striping, as it would make the logo too small.
+The Mammoet icon is not ﬂipped on the right side of 
+the vehicle. Only one logo should be used.
+P. 75
+
+--- pdf page 76
+EQUIPMENT BRANDING GUIDELINES
+Follow this link to download the  
+Equipment branding guidelines.      
+brand.mammoet.com/equipment
+P. 76
+
+--- pdf page 77
+MAMMOET 
+WORKWEAR
+MAMMOET
+BRANDGUIDE 2026
+VERSION
+2026.02
+WORKWEAR
+P. 77
+
+--- pdf page 78
+ 
+WW
+MAMMOETWORKWEAR
+Our high
+visibility
+workwear
+Our workwear is red. With integrated yellow and reflective striping to 
+ensure maximum visibility and compliance with international safety 
+standards. Do not touch the signal yellow or reflecting materials, 
+these element are fully certified in accordance with:
+EN ISO 13688:2013 + A1:2021
+EN ISO 20471:2013 + A1:2016 Class 2 
+High Visibility Clothing
+EN 1149-5:2018  
+Electrostatic properties
+EN ISO 11612:2015  
+A1 B1 C1 D0 E1 F1 Protection against Heat and Flame
+EN ISO 11611:2015  
+Protection against Flame
+EN ISO 14116:2015 Index 3  
+Protection against Flame – Limited Flame spread
+EN 61482-2:2020 – APC 1  
+Thermal hazards of an electric arc
+EN 13034:2005 + A1:2009  
+Protective clothing against liquid chemicals
+P. 78
+
+--- pdf page 79
+Mammoet  
+workwear  
+shop
+Order your workwear at our  
+official Mammoet Workwear shop:
+store.mammoet.com
+P. 79
+
+--- pdf page 80
+P. 80
+
+--- pdf page 81
+MAMMOET
+BRANDGUIDE 2026
+For any questions regarding  
+this guideline please contact 
+your local brand champion

@@ -1,0 +1,1362 @@
+{
+ "company": "Wagenborg Nedlift",
+ "url": "https://www.wagenborgnedlift.nl/ (English: https://www.wagenborgnedlift.com/)",
+ "type": "Direct, Netherlands",
+ "why_chosen": "Mammoet's home-market rival. Both rent cranes in the Netherlands and both sell heavy transport, jacking and skidding. Benelux is 10 to 15 percent of Mammoet's business.",
+ "scores": {
+  "D1 IA": 2,
+  "D3 Locale": 1,
+  "D4 Geo content": 1,
+  "D5 Local routing": 1,
+  "D6 Content": 2,
+  "D7 Fresh": 1,
+  "D8 Social": 1,
+  "D10 Projects": 2,
+  "D12 Equipment": 1,
+  "D13 Proof": 2,
+  "D15 Satellites": 2,
+  "Search": 1,
+  "Filters": 1
+ },
+ "checked": "20 Oct 2026, raw HTML with curl, logged out, request location not recorded; screenshots from 20 Oct",
+ "blocks": [
+  {
+   "block": "1. Value proposition",
+   "rows": [
+    {
+     "row": "Who is the site for?",
+     "stickies": [
+      {
+       "title": "Dutch rental and transport buyers",
+       "text": "The Dutch site leads with Expertise and \"Verhuur\" (Rental), then ESG, WagenborgOnline and Careers. Copy addresses builders and industry in the Netherlands.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "Pieter, project buyer",
+       "text": "Find a similar project near me: poorly supported; Understand the service and engineering: well supported; Reach the right local person: poorly supported; Search the site for my problem: poorly supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Dana, crane rental",
+       "text": "Find the nearest branch and a phone: well supported; Check crane specs: poorly supported; Ask for a quote: well supported; Filter cranes by capacity near me: not supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Omar, used equipment",
+       "text": "Find a unit near me with specs: not supported; Ask for a price: not supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Claire, investor",
+       "text": "Find results, reports, governance: poorly supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Three editions, three hosts",
+       "text": "Dutch on wagenborgnedlift.nl, English on wagenborgnedlift.com, German on wagenborg.com/de, linked by hreflang and a language select.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "The Dutch edition is the main product. The English home has no WagenborgOnline link at all, so foreign visitors get a smaller site.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What job does it solve?",
+     "stickies": [
+      {
+       "title": "Horizontal, vertical, heavy",
+       "text": "H2 \"Jouw specialist in horizontaal, verticaal en zwaar transport\" (your specialist in horizontal, vertical and heavy transport).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "Rental menu",
+       "text": "Rental covers cranes, heavy transport, jacking and skidding, lifting (gantry) systems, a modular support system and road plates. Expertise covers sectors, engineering, load testing and machine relocation.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Pieter (project buyer)",
+     "stickies": [
+      {
+       "title": "Big moves as proof",
+       "text": "12 cases, e.g. six 312 t transformers from Veendam to Ter Apelkanaal, and a 1,080 t rail bridge placed with four SPMT sets in Wesel, Germany.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/cases, checked 23 Oct",
+       "chgr": true
+      },
+      {
+       "title": "Sector brochure",
+       "text": "The sectors page has a long section per sector and a downloadable Infra Services brochure (PDF).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/expertise/branches, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "Request a crane online",
+       "text": "WagenborgOnline: enter the basics of the lift, pick from suggested cranes, set date and time, confirm, and the crane is planned.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/wagenborgonline, checked 20 Oct",
+       "chgr": true
+      },
+      {
+       "title": "Answers in place",
+       "text": "Crane rental FAQ: operator included as standard, price by tailored quote, availability by phone with account managers, hybrid cranes lift 6 to 8 hours on batteries.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/verhuur/kraanverhuur, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "Not offered",
+       "text": "No used equipment section in the menu or on the equipment page.",
+       "colour": "white",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/materieel, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Claire (investor)",
+     "stickies": [
+      {
+       "title": "ESG, no financials",
+       "text": "ESG section with strategy, HSEQ and a 2023 sustainability report. No financial results on this site; the parent group site was not checked.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/esg-duurzaamheid, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Main advantage, as the site tells it",
+     "stickies": [
+      {
+       "title": "Group size and age",
+       "text": "Home: \"Ruim 125 jaar\" (over 125 years) worldwide, 3,000 professionals, a fleet on land and sea, own engineering department. Tagline \"Wagenborg. For sure.\"",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "Three different ages",
+       "text": "The Expertise menu says over 150 years, the home says over 125 years, the ESG page says over 126 years.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/esg-duurzaamheid, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "What it tries to do better than alternatives",
+     "stickies": [
+      {
+       "title": "Self-service rental",
+       "text": "Banner \"Kraan huren? Regel het handig met WagenborgOnline!\" (Rent a crane? Arrange it easily with WagenborgOnline!) on home, equipment and crane pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "Customer voice",
+       "text": "A builder using the app since its 2021 launch says he gets a confirmation within ten minutes without waiting for a planner.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/wagenborgonline, checked 20 Oct"
+      },
+      {
+       "title": "Low-emission fleet",
+       "text": "A case presents the world's first 60 t hybrid mobile telescopic crane. Electric compact cranes and grid-powered tower cranes are offered.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/cases, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Mammoet's home rival rents standard cranes through an online request tool. Mammoet's contact flow has no crane rental option at all.",
+       "colour": "white",
+       "support": "",
+       "source": "",
+       "chgr": true
+      }
+     ]
+    },
+    {
+     "row": "Segments it pushes",
+     "stickies": [
+      {
+       "title": "8 sectors",
+       "text": "Infrastructure, Energy and Wind, Shipbuilding, Industry and Petrochemicals, Construction, Oil and Gas, Food industry, Telecom. All 8 home tiles link to the same page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "Grid and energy",
+       "text": "Energy section names wind farms, high-voltage substations, transformers, nuclear decommissioning and solar parks. Cases include Meeden substation and the Ter Apelkanaal transformers.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/expertise/branches, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "No data centre content found on the pages checked.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "2. User jobs and needs",
+   "rows": [
+    {
+     "row": "Pieter (project)",
+     "stickies": [
+      {
+       "title": "1. Find a similar project near me",
+       "text": "12 cases, tag filter and name search. Tags mix service, sector and topic. No country filter, no dates on cards. A transformer buyer (1b) does meet the Veendam case first on the home.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.wagenborgnedlift.nl/cases, checked 23 Oct",
+       "chgr": true
+      },
+      {
+       "title": "2. Understand the service and engineering",
+       "text": "Expertise menu with Engineering, Load testing and Machine relocation pages, plus a long sectors page with a brochure.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.wagenborgnedlift.nl/expertise/branches, checked 20 Oct"
+      },
+      {
+       "title": "3. Reach the right local person",
+       "text": "Crane rental page names account managers for North and East, but all link to the central number. Branch list has no names. Form has no topic or branch field.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.wagenborgnedlift.nl/verhuur/kraanverhuur, checked 20 Oct"
+      },
+      {
+       "title": "4. Search the site for my problem",
+       "text": "Keyword search. Rupskraan (crawler crane) returns 16 results, most of them town pages.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.wagenborgnedlift.nl/zoeken?search=rupskraan, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "1. Find the nearest branch and a phone",
+       "text": "\"Bel ons\" (Call us) button in the hero of every main page. Contact lists 9 locations with addresses and a phone per region. No map.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.wagenborgnedlift.nl/contact, checked 20 Oct"
+      },
+      {
+       "title": "2. Check crane specs",
+       "text": "12 equipment class tiles. Telescopic crane page gives only a 50 to 700 t range in text and FAQ. No model list, load charts or PDFs.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.wagenborgnedlift.nl/materieel/mobiele-telescoopkraan, checked 20 Oct"
+      },
+      {
+       "title": "3. Ask for a quote",
+       "text": "Phone, email, WagenborgOnline request, or a general contact form. FAQ says price comes as a tailored quote.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.wagenborgnedlift.nl/verhuur/kraanverhuur, checked 20 Oct"
+      },
+      {
+       "title": "4. Filter cranes by capacity near me",
+       "text": "12 equipment class tiles. The telescopic crane page gives only a 50 to 700 t range. No filter.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.wagenborgnedlift.nl/materieel, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "1. Find a unit near me with specs",
+       "text": "No used equipment section in the menu or on the equipment page.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.wagenborgnedlift.nl/materieel, checked 20 Oct"
+      },
+      {
+       "title": "2. Ask for a price",
+       "text": "No used equipment offer found, so no price path.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.wagenborgnedlift.nl/materieel, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Claire (investor)",
+     "stickies": [
+      {
+       "title": "1. Find results, reports, governance",
+       "text": "ESG section with strategy, HSEQ and a 2023 sustainability report PDF. No financial results or annual report on this site. Parent Royal Wagenborg site not checked.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.wagenborgnedlift.nl/esg-duurzaamheid, checked 20 Oct"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "3. Journey: from the first screen to the enquiry",
+   "rows": [
+    {
+     "row": "First screen",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "The home page above the fold does not show what we do well enough at a glance. I am missing the wow factor.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: David, Ilse"
+      },
+      {
+       "title": "Hero with two actions",
+       "text": "Photo or video hero, white H2, red \"Bel ons +31 88 050 5100\" button, and a red WagenborgOnline card at bottom right.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_01_home_desktop.png",
+       "for": "Dana"
+      },
+      {
+       "title": "Cookie dialog first",
+       "text": "A cookie dialog covers the middle of the first screen on desktop and mobile.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_01_home_desktop.png"
+      },
+      {
+       "title": "English home differs",
+       "text": "English hero asks \"What can we do for you?\" with Call us and email, plus \"Safety first, Skilled and experienced, 24/7 available\". No WagenborgOnline.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.com/, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "wagenborg_nedlift_01_home_desktop.png",
+      "wagenborg_nedlift_01_home_mobile.png"
+     ]
+    },
+    {
+     "row": "Menu and wayfinding",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Core services sit under About us. A user should never get lost.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira; Justin at kickoff 58:09"
+      },
+      {
+       "title": "Services first",
+       "text": "Main menu: Expertise, Verhuur (Rental), ESG and sustainability, WagenborgOnline, Careers. Utility bar: Contact, Materieel (Equipment), About us, News, Cases.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "Sector tiles go nowhere specific",
+       "text": "\"Oplossingen in jouw branche\" (Solutions in your sector): 8 tiles, all linking to /expertise/branches with no anchor.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Two levels, services first, matches what Mammoet's brief asks for. Mammoet today is sector-first with core services under About us.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "wagenborg_nedlift_01_home_desktop.png",
+      "wagenborg_nedlift_02_project_desktop.png"
+     ]
+    },
+    {
+     "row": "Search",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Search treats the search bar too literally. It needs filters for projects, services, equipment, industries and locations.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia, Damira, Jana"
+      },
+      {
+       "title": "Keyword search",
+       "text": "Search for \"rupskraan\" (crawler crane) returns 16 results, most of them town pages such as Enschede, Zwolle, Hengelo, Emmen.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/zoeken?search=rupskraan, checked 20 Oct"
+      },
+      {
+       "title": "No chat or AI",
+       "text": "No chat widget or AI assistant found in the homepage HTML.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "WagenborgOnline works as a guided crane selector, but it was not tested.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "wagenborg_nedlift_s1_search_towns.png"
+     ]
+    },
+    {
+     "row": "Filter projects",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Select your industry for relevant case studies, filtered to the visitor's country. Case studies need better structure and filtering.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "12 cases, 12 tags",
+       "text": "Tags plus All and a name search. Tags mix service, sector and topic, and include \"Werken bij\" (careers). No country filter, no dates on cards.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/cases, checked 20 Oct",
+       "chgr": true
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Cases filter by sector, expertise, benefit and country, but the country list shows every country in the world, so most choices return nothing.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/cases, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "wagenborg_nedlift_f1_cases_filter.png"
+     ]
+    },
+    {
+     "row": "Filter equipment",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Better categorisation and filtering by equipment type, capacity and application. Equipment pages are outdated.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira, Wesley"
+      },
+      {
+       "title": "Tiles and a tonnage range",
+       "text": "12 equipment class tiles. Telescopic crane page gives only a 50 to 700 t range in text and FAQ. No model list, load charts or PDFs.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/materieel/mobiele-telescoopkraan, checked 20 Oct"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Fleet filters by Cranes, Transport and Special equipment with sub-types. No capacity filter, no link from a machine to its projects.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/equipment, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "wagenborg_nedlift_f2_equipment_tiles.png"
+     ]
+    },
+    {
+     "row": "Compare and choose",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Link equipment to cases and industries. More technical depth, real project challenges and solutions.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "Case pages without date or place",
+       "text": "12 cases, tag filter and name search. Tags mix service, sector and topic. No country filter, no dates on cards. A transformer buyer (1b) does meet the Veendam case first on the home.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/cases, checked 23 Oct",
+       "chgr": true
+      }
+     ],
+     "screenshots": []
+    },
+    {
+     "row": "Contact and quote",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "You get to the contact section but still need a lot of clicking to fill out the form. Enquiries end up in info@.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia; kickoff 18:26"
+      },
+      {
+       "title": "Phone in 0 clicks",
+       "text": "Hero call button on home, rental, equipment, sectors and ESG pages. Contact band with email and phone before the footer.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "Form",
+       "text": "Contact page form: name, phone, email, message, reCAPTCHA, consent. No topic, service or location field.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/contact, checked 20 Oct"
+      },
+      {
+       "title": "English contact screenshot is a 404",
+       "text": "The English contact capture shows \"Oops, something went wrong\" with breadcrumb Home / 404 and a floating \"Please contact us!\" box.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_03_contact_desktop.png"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Wagenborg reaches a phone number in 0 clicks. Mammoet reaches named local people only after 5 to 6 steps.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "Mammoet today",
+       "text": "5 to 6 steps to named local people; no crane rental option in the service list.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/contact, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "wagenborg_nedlift_03_contact_desktop.png",
+      "wagenborg_nedlift_03_contact_mobile.png"
+     ]
+    },
+    {
+     "row": "After enquiry",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Form to the right team, reply in 24 hours. Today nobody knows what happens after a form is sent.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; kickoff 18:26"
+      },
+      {
+       "title": "Ten minutes, by a customer",
+       "text": "Only visible reply-time claim: an app user quoted as getting confirmation within ten minutes.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/wagenborgonline, checked 20 Oct"
+      },
+      {
+       "title": "Not checked",
+       "text": "Form not submitted and the WagenborgOnline flow not walked.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": []
+    }
+   ]
+  },
+  {
+   "block": "4. Local first",
+   "rows": [
+    {
+     "row": "Languages",
+     "stickies": [
+      {
+       "title": "NL, EN, DE",
+       "text": "Language select with English, Nederlands, Deutsch. Each language is a separate host.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "Different content per language",
+       "text": "English news has items missing from Dutch news, e.g. bridge relocation in Berlin and a CO2 capture plant milestone (June 2025).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.com/news, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Country or region pages",
+     "stickies": [
+      {
+       "title": "No country pages",
+       "text": "Regions appear only as contact entries: North, East, West, South (NL) and Wagenborg GmbH in Germany.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/contact, checked 20 Oct"
+      },
+      {
+       "title": "Hidden town pages",
+       "text": "Pages such as crane rental Enschede and Zwolle and machine relocation Hengelo, Twente, Emmen exist but are reached only via site search.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/zoeken?search=rupskraan, checked 20 Oct"
+      },
+      {
+       "title": "Broken sector links",
+       "text": "Sector links on the Enschede page (/markten/infra) redirect to a 404.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/diensten/kraanverhuur/kraanverhuur-enschede, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Local pages built for Google, not for visitors. Mammoet should link local pages from navigation and keep them maintained.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Location suggestion",
+     "stickies": [
+      {
+       "title": "Not present",
+       "text": "No location suggestion found in the homepage HTML. Request location not recorded.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Office finder",
+     "stickies": [
+      {
+       "title": "List, no map",
+       "text": "9 locations: Groningen, Delfzijl, Eemshaven, Schoonebeek, Meppel, Hengelo, Capelle aan den IJssel, Geleen, Horstel-Dreierwalde (DE). No map in the page HTML.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/contact, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Named local people",
+     "stickies": [
+      {
+       "title": "Named account managers",
+       "text": "Crane rental and Enschede pages name two account managers for North and one for East. All three link to +31 88 050 5100, not East's +31 88 050 5150.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/verhuur/kraanverhuur, checked 20 Oct"
+      },
+      {
+       "title": "Mismatched contact details",
+       "text": "South shows +31 88 050 51 80 but the link dials +31 46 702 2420. The German entry shows info@wagenborg.de but opens info@wagenborg.com.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/contact, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Where the enquiry goes",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "All Dutch entries share one email. The form has no branch field. Routing is not visible on the page or in its HTML.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "5. Content and proof",
+   "rows": [
+    {
+     "row": "Project library and filters",
+     "stickies": [
+      {
+       "title": "12 cases, 12 tags",
+       "text": "Tags plus All and a name search. Tags mix service, sector and topic, and include \"Werken bij\" (careers). No country filter, no dates on cards.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/cases, checked 20 Oct",
+       "chgr": true
+      },
+      {
+       "title": "Mixed content",
+       "text": "Sustainability articles and an interview sit among projects, e.g. \"Wagenborg Nedlift kleurt groen\" (goes green).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/cases, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Mammoet's filter lists every country; Wagenborg lists none. A country facet that shows only countries with cases sits between.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Video on site",
+     "stickies": [
+      {
+       "title": "Video hero",
+       "text": "The homepage hero source is a 1080p Vimeo MP4 file.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "Embedded, cookie-gated",
+       "text": "WagenborgOnline page embeds Vimeo and YouTube. YouTube asks to accept marketing cookies before playing.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/wagenborgonline, checked 20 Oct"
+      },
+      {
+       "title": "Film on YouTube",
+       "text": "The ESTA news item links out to a project film on YouTube.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/nieuws/wagenborg-wint-twee-esta-awards, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Social on site",
+     "stickies": [
+      {
+       "title": "Footer icons and share buttons",
+       "text": "Footer: LinkedIn, Instagram, Facebook, YouTube. News articles: share to WhatsApp, Facebook, X, LinkedIn, mail.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/nieuws/wagenborg-wint-twee-esta-awards, checked 20 Oct"
+      },
+      {
+       "title": "Generic LinkedIn link",
+       "text": "English home \"Follow us on LinkedIn!\" links to linkedin.com, not the company page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Project videos are posted as news, e.g. \"Projectvideo trafotransport\" (project video transformer transport), 19 June 2026. No feeds embedded.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Freshness and dates",
+     "stickies": [
+      {
+       "title": "4 months quiet",
+       "text": "Newest Dutch news is dated 19 June 2026. Five items so far in 2026. News shows dates; cases do not.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/nieuws, checked 20 Oct"
+      },
+      {
+       "title": "Old report",
+       "text": "The newest sustainability report linked on the ESG page is 2023.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/esg-duurzaamheid, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Safety and sustainability",
+     "stickies": [
+      {
+       "title": "Safety Culture Ladder step 4",
+       "text": "News 27 Mar 2026 \"Trede 4 Safety Culture Ladder\". About page states a \"Zero accidents\" goal.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/nieuws, checked 20 Oct"
+      },
+      {
+       "title": "Two ESTA 2026 awards",
+       "text": "Won Abnormal Transport total mass over 120 t and Combined Techniques (news 17 Apr 2026).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/nieuws/wagenborg-wint-twee-esta-awards, checked 20 Oct"
+      },
+      {
+       "title": "Context",
+       "text": "Mammoet Netherlands was a finalist in Combined Techniques, the category Wagenborg won.",
+       "colour": "white",
+       "support": "",
+       "source": "reports/Heavy lift industry and competitors.md (ESTA 2026 shortlist, https://estaeurope.eu/awards/2026-awards-shortlist/)"
+      },
+      {
+       "title": "ESG section",
+       "text": "ESG menu: approach, strategy and priorities, HSEQ, solutions, sustainable equipment, publications.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/esg-duurzaamheid, checked 20 Oct"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "6. Enquiry and CTA",
+   "rows": [
+    {
+     "row": "Label",
+     "stickies": [
+      {
+       "title": "Plain verbs",
+       "text": "\"Bel ons\" (Call us) with the number, \"Ga naar WagenborgOnline\" (Go to WagenborgOnline), \"Stuur een email\" (Send an email), \"Neem vrijblijvend contact op\" (Contact us, no obligation).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/verhuur/kraanverhuur, checked 20 Oct",
+       "for": "Dana"
+      }
+     ]
+    },
+    {
+     "row": "Placement",
+     "stickies": [
+      {
+       "title": "Hero and closing band",
+       "text": "Call button in the hero, WagenborgOnline card overlapping the hero, contact band with email and phone before the footer.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "Floating box on English site",
+       "text": "A \"Please contact us!\" box floats at bottom right on the English pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_03_contact_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Paths (rental vs project)",
+     "stickies": [
+      {
+       "title": "Rental has its own path",
+       "text": "Rental: WagenborgOnline or account managers by phone. Projects: general phone, email or form only. No project enquiry form.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/wagenborgonline, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Form",
+     "stickies": [
+      {
+       "title": "Short, untyped",
+       "text": "Name, phone, email, message, reCAPTCHA and consent, all required. No service, location, date or load fields.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/contact, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Routing",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Routing is not visible on the page or in its HTML.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Alternatives (phone, WhatsApp, chat, app)",
+     "stickies": [
+      {
+       "title": "Phone, email, app",
+       "text": "WagenborgOnline is installed by QR code or link. No chat. WhatsApp appears only as a share button on news.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/wagenborgonline, checked 20 Oct",
+       "for": "Dana"
+      }
+     ]
+    },
+    {
+     "row": "After submit",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Form not submitted.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "7. Patterns for Mammoet",
+   "rows": [
+    {
+     "row": "Online crane requests in the main menu",
+     "stickies": [
+      {
+       "title": "",
+       "text": "WagenborgOnline is a main menu item with its own page, a hero card and banners on equipment pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/wagenborgonline, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adapt the visibility, not the ordering: a clear rental entry in the menu, the nearest branch and a short quote request. Mammoet does not sell rental online. Feeds the crane rental page and a rental option in Contact (Dana).",
+       "colour": "white",
+       "support": "",
+       "source": "",
+       "chg2": true
+      }
+     ]
+    },
+    {
+     "row": "Call button in every hero",
+     "stickies": [
+      {
+       "title": "",
+       "text": "\"Bel ons +31 88 050 5100\" sits in the hero of home, rental, equipment, sectors and ESG pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adopt: a local phone on the first screen of rental and branch pages. Feeds crane rental and country pages (Dana).",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "FAQ on rental and equipment pages",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Crane rental and telescopic crane pages answer operator, lead time, price, ground conditions and hybrid questions.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/materieel/mobiele-telescoopkraan, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adopt, with specs added: FAQ plus load charts and models. Feeds Mammoet equipment pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Named regional account managers",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Rental pages name account managers for North and East, linked to the central number.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/verhuur/kraanverhuur, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adapt: give each person a direct line and link them from the office list. Feeds country pages and the contact flow (Pieter).",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Sector tiles that all open one page",
+     "stickies": [
+      {
+       "title": "",
+       "text": "8 sector tiles on the home link to the same /expertise/branches page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Avoid: each Mammoet sector tile should open its own page with matching cases. Feeds sector pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Local SEO pages hidden from visitors",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Town pages exist only via search, and their sector links lead to a 404.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/diensten/kraanverhuur/kraanverhuur-enschede, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Avoid: link local pages from navigation and check links. Feeds country and branch pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Case tags mixing service, sector and topic",
+     "stickies": [
+      {
+       "title": "",
+       "text": "12 tags include Engineering, Bouw (construction) and Werken bij (careers); no country, no dates.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.nl/cases, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adapt: separate service, sector and country facets and show dates. Feeds the Mammoet case library.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Language editions with different content",
+     "stickies": [
+      {
+       "title": "",
+       "text": "English has no WagenborgOnline and different news.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.wagenborgnedlift.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Avoid: keep core tools and proof the same in English and local languages. Feeds the localisation model.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "8. Visual quality",
+   "rows": [
+    {
+     "row": "Visual hierarchy",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Desktop home: large white H2 over the hero photo, red call pill below, red WagenborgOnline card at bottom right. Sector grid and three image tiles follow.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_01_home_desktop.png"
+      },
+      {
+       "title": "",
+       "text": "Clear first screen with two obvious actions.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Typography",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Heavy bold geometric face for headings and uppercase menu. Body text is light and small; home intro paragraphs are centred across the full width.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_01_home_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Content design",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Case cards show long intros, up to about nine lines, with no date, place or tag. Each ends in a red underlined \"Lees verder\" (Read more).",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_02_project_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Brand expression",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Saturated red header band, red trucks and cranes in photos, a thin diagonal white line across hero and footer.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_01_home_desktop.png"
+      },
+      {
+       "title": "",
+       "text": "Brand colour and fleet livery match, so the site feels like the company on the road.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "UI consistency",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Case filter uses outlined red chips with the selected \"All\" filled red.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_02_project_desktop.png"
+      },
+      {
+       "title": "",
+       "text": "The floating \"Please contact us!\" box is teal, the only non-red accent seen.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_03_contact_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Interaction details",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Cookie dialog covers the centre on first load. Desktop shows Deny and Allow all side by side; mobile lists Allow all first.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_01_home_mobile.png"
+      },
+      {
+       "title": "",
+       "text": "Breadcrumbs on the cases and 404 pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_02_project_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Motion and micro-interactions",
+     "stickies": [
+      {
+       "title": "",
+       "text": "A scroll-hint mouse icon sits in the hero. Motion itself cannot be judged from static screenshots.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_01_home_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Imagery and video",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Real project photography: own red trucks, SPMTs, crawler cranes on bridges, crew in red overalls.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_02_project_desktop.png"
+      },
+      {
+       "title": "",
+       "text": "The 404 page uses a crowd photo on a dyke that does not match the rest of the imagery.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_03_contact_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Mobile",
+     "stickies": [
+      {
+       "title": "",
+       "text": "At phone width the pages fit the screen, with a red header and a menu button. The Dutch cookie dialog covers most of the first screen.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_01_home_mobile.png"
+      },
+      {
+       "title": "",
+       "text": "Sector tiles become tall grey blocks, about one per screen.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborg_nedlift_01_home_mobile.png"
+      },
+      {
+       "title": "",
+       "text": "Mobile works, but Dana scrolls past a long intro and one sector tile per screen before reaching a task.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Overall perceived quality",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Strong brand and real imagery. A 404 behind the English contact capture and dense case cards pull quality down.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "9. Questions after the analysis",
+   "rows": [
+    {
+     "row": "What does everyone already have, without which Mammoet would not be competitive?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Services before sectors, a phone number on the first screen, an office list with phones, and a case library with some filter.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What does this competitor do especially well?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Online crane requests in the main menu, a call button on every hero, FAQs on rental pages, and real fleet photography.",
+       "colour": "white",
+       "support": "",
+       "source": "",
+       "chgr": true
+      }
+     ]
+    },
+    {
+     "row": "What does the market solve poorly?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Specs on equipment pages, routing to a local person with a direct line, sector pages that are real pages, and visible freshness.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Where can Mammoet create a better experience?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Rental that pairs an online request with real specs and a named regional person with a direct line.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "A case library with service, sector and country facets and dates, and the same tools in English as in Dutch.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

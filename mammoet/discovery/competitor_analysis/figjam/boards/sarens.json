@@ -1,0 +1,1585 @@
+{
+ "company": "Sarens",
+ "url": "https://www.sarens.com/",
+ "type": "Direct, global",
+ "why_chosen": "The client calls Sarens its biggest global competitor. It sells the same services in almost every Mammoet market and is about 1% behind Mammoet in the IC100 2026 crane-owner ranking.",
+ "scores": {
+  "D1 IA": 2,
+  "D3 Locale": 1,
+  "D4 Geo content": 2,
+  "D5 Local routing": 2,
+  "D6 Content": 1,
+  "D7 Fresh": 3,
+  "D8 Social": 1,
+  "D10 Projects": 1,
+  "D12 Equipment": 2,
+  "D13 Proof": 2,
+  "D15 Satellites": 2,
+  "Search": 1,
+  "Filters": 1
+ },
+ "checked": "20 Oct 2026, from Ukraine, logged out",
+ "blocks": [
+  {
+   "block": "1. Value proposition",
+   "rows": [
+    {
+     "row": "Who is the site for?",
+     "stickies": [
+      {
+       "title": "Industrial clients worldwide",
+       "text": "One English corporate site for clients who need cranes, heavy lifting or engineered transport. The homepage lists 58 countries under Global Office Locations.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Pieter, project buyer",
+       "text": "Find a similar project near me: poorly supported; Understand the service and engineering: well supported; Reach the right local person: poorly supported; Search the site for my problem: poorly supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Dana, crane rental",
+       "text": "Find the nearest branch and a phone: well supported; Check crane specs: poorly supported; Ask for a quote: well supported; Filter cranes by capacity near me: poorly supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Omar, used equipment",
+       "text": "Find a unit near me with specs: poorly supported; Ask for a price: well supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Claire, investor",
+       "text": "Find results, reports, governance: well supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Side audiences in the main menu",
+       "text": "Jobs, Equipment For Sale, Shop and Get Your Brochures sit in the main menu next to Services and Markets.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Sarens talks to the same buyers on one site. Mammoet can match the reach, but should keep jobs and shop out of the core menu.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What job does it solve?",
+     "stickies": [
+      {
+       "title": "Rent or hand over the whole job",
+       "text": "Services page lists Project Solutions, Equipment Rental & Transport, Wind Transport Crane & Installation, Industrial Services & Construction, Equipment Trading and Training Centres.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services.htm, checked 20 Oct"
+      },
+      {
+       "title": "Rental with or without operator",
+       "text": "Rental page: rent a crane, trailer or other equipment, with or without operator, short or long term. Sarens handles maintenance and certificates.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Pieter (project buyer)",
+     "stickies": [
+      {
+       "title": "A lot of proof",
+       "text": "79 news items dated 2026 on the news listing. Site search for SPMT finds 195 projects.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/news.htm, checked 20 Oct"
+      },
+      {
+       "title": "Proof is hard to filter",
+       "text": "The projects listing filters by month and year only. No sector, service or country filter.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects.htm, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "The volume of proof is there, but a buyer cannot find a similar project near him. Mammoet can win on findability, not on volume.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Value for Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "Rent button on the homepage",
+       "text": "The hero has two image buttons, RENT EQUIPMENT and BUY EQUIPMENT. Rent leads to the rental service page with a request form.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Guided rental form",
+       "text": "The form asks: do you know what equipment you need? Yes, let me choose / No, please advise. Then: do you know when you need it?",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "Units, but no location or price",
+       "text": "Equipment For Sale has 6 categories. Units show brand, model, fleet number, photo and brochure, with no location or price. One order form per category.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/equipment-for-sale.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Claire (investor)",
+     "stickies": [
+      {
+       "title": "Full investor section",
+       "text": "2024 results in plain text, annual reports 2013 to 2025, debt instruments, ratings and an IR mailbox.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/investors/financial-information.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Main advantage, as the site tells it",
+     "stickies": [
+      {
+       "title": "Global leader",
+       "text": "Homepage text calls Sarens the global leader and reference in crane rental, heavy lifting and engineered transport. Claim: Nothing too heavy, nothing too high.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Biggest fleet",
+       "text": "Rental page says Sarens has the biggest fleet of cranes, transport trailers and other equipment in the market, all available for rent.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 20 Oct"
+      },
+      {
+       "title": "Ranking context",
+       "text": "IC100 2026: Sarens No.2, about 1% behind Mammoet on crane capacity (3,682,095 vs 3,717,327).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://tokyojuki.com/wp/wp-content/uploads/2026/06/20260605-111057-IC100.pdf, via industry report 20 Oct (not reopened)"
+      },
+      {
+       "title": "Client's view",
+       "text": "The client calls Sarens its biggest global competitor.",
+       "colour": "yellow",
+       "support": "",
+       "source": "Client competitor list (Competitors, inspirational websites PDF), coordinator 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "With a 1% gap, size claims do not separate the two. Local people and findable proof will.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What it tries to do better than alternatives",
+     "stickies": [
+      {
+       "title": "Local first by IP",
+       "text": "On a first visit from Ukraine the homepage opened as a full Sarens in Ukraine panel: markets, services, local fleet, 13 key projects and a named director with phone and email.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_05_ukraine_panel.png"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "This is the client's own local-first idea, already live at its main rival. Mammoet should match it and go further: link the projects and cover every country.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "Innovation proof",
+       "text": "News, 22 Apr 2026: Sarens wins the ESTA Award for Innovation with the SGC-170.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/news.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Segments it pushes (e.g. wind, nuclear, power, oil and gas, data centres)",
+     "stickies": [
+      {
+       "title": "Nine markets on one page",
+       "text": "Markets: Civil Infrastructure, General Industry, Oil Gas & Petrochemical, Nuclear Energy, Power Thermal, Power Renewables, Mining & Metals, Onshore Wind, Offshore Wind. All are anchors on one page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/markets.htm, checked 20 Oct"
+      },
+      {
+       "title": "Data centres buried",
+       "text": "Data centres appear once, inside the General Industry text. Site search for data centre returns 0 results.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/markets.htm, checked 20 Oct"
+      },
+      {
+       "title": "Nuclear proof via search",
+       "text": "Search for Hinkley finds 76 results across news and other content.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/search.htm (POST keyword), checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Wind and nuclear are covered; data centres and grid power are not a segment. Mammoet can own the power developer story (Pieter 1b).",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "2. User jobs and needs",
+   "rows": [
+    {
+     "row": "Pieter (project)",
+     "stickies": [
+      {
+       "title": "1. Find a similar project near me",
+       "text": "Projects filter by month and year only. Cards show photo and title, dates are hidden. The Ukraine panel lists local projects as plain text, not links.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.sarens.com/about/projects.htm, checked 20 Oct"
+      },
+      {
+       "title": "2. Understand the service and engineering",
+       "text": "Service pages per line, a Markets page with 9 sections, and project stories with subheads and photos.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.sarens.com/services.htm, checked 20 Oct"
+      },
+      {
+       "title": "3. Reach the right local person",
+       "text": "Ukraine: a named director with phone and email on the homepage panel. Netherlands: 4 depots with phones and team mailboxes, no named person.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.sarens.com/contact/netherlands.htm, checked 20 Oct"
+      },
+      {
+       "title": "4. Search the site for my problem",
+       "text": "Single words work: crane rental gives 128 results, but old news comes first. Add a place or a problem, such as crane rental netherlands or data centre, and it gives 0.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.sarens.com/search.htm, checked 21 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "1. Find the nearest branch and a phone",
+       "text": "Homepage lists 58 countries; one click opens a country page with depot addresses and phones (Dordrecht marked 24/7). No search by location.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.sarens.com/contact/netherlands.htm, checked 20 Oct"
+      },
+      {
+       "title": "2. Check crane specs",
+       "text": "Category pages are prose plus one brochure PDF. Equipment Data lists 114 PDF datasheets for lattice boom cranes alone. No specs on the page.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.sarens.com/equipment/equipment-data/lattice-boom-cranes.htm, checked 20 Oct"
+      },
+      {
+       "title": "3. Ask for a quote",
+       "text": "RENT EQUIPMENT button on the homepage, then a guided form: equipment type or advice, site address, when and how long.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 20 Oct"
+      },
+      {
+       "title": "4. Filter cranes by capacity near me",
+       "text": "Lattice boom datasheets are grouped by capacity band, as PDFs. No capacity filter on the page and no location.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.sarens.com/equipment/equipment-data/lattice-boom-cranes.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "1. Find a unit near me with specs",
+       "text": "Equipment For Sale has 6 categories. Telescopic cranes lists units by brand and model with fleet number, photo and brochure. No location or price.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.sarens.com/equipment-for-sale/telescopic-cranes.htm, checked 20 Oct"
+      },
+      {
+       "title": "2. Ask for a price",
+       "text": "One mailbox per category page and an order form asking name, company, job title, when needed and a message.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.sarens.com/equipment-for-sale.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Claire (investor)",
+     "stickies": [
+      {
+       "title": "1. Find results, reports, governance",
+       "text": "Investors section: 2024 results in plain text (turnover 853.3 million EUR, EBITDA 153.2 million EUR), annual reports 2013 to 2025, debt instruments, ratings, IR mailbox.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.sarens.com/investors/financial-information.htm, checked 20 Oct"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "3. Journey: from the first screen to the enquiry",
+   "rows": [
+    {
+     "row": "First screen",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "The home page above the fold does not show what we do well enough at a glance. I am missing the wow factor.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: David, Ilse"
+      },
+      {
+       "title": "Slogan and two buttons",
+       "text": "A four-photo slider with the slogan Nothing too heavy, nothing too high and two image buttons, RENT EQUIPMENT and BUY EQUIPMENT. They fade in over the first few seconds.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "Nine menu items",
+       "text": "About, Services, Markets, Equipment, Jobs, Equipment For Sale, Shop, Get Your Brochures, Contact. No quote button in the menu.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Mission before proof",
+       "text": "Under the slider: a mission text and five values. News, office locations and projects come further down the page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Hidden from search and screen readers",
+       "text": "The page has no H1. None of the visible images has alt text, the RENT and BUY buttons included.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Sarens Ukraine bubble",
+       "text": "A yellow Click here Sarens Ukraine bubble sits in the corner and opens a full-page Sarens in Ukraine panel. On a first visit from Ukraine the panel opened by itself.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Not checked",
+       "text": "What visitors outside Ukraine see on arrival, and the mobile first screen.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "sarens_01_home_desktop.png",
+      "sarens_05_ukraine_panel.png"
+     ]
+    },
+    {
+     "row": "Menu and wayfinding",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Core services sit under About us. A user should never get lost.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira; Justin at kickoff 58:09"
+      },
+      {
+       "title": "Services before Markets",
+       "text": "Menu: About, Services, Markets, Equipment, Jobs, Equipment For Sale, Shop, Get Your Brochures, Contact, search.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Breadcrumbs",
+       "text": "Inner pages show breadcrumbs, e.g. Sarens Home > Equipment > Lattice boom cranes.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_04_equipment_desktop.png"
+      },
+      {
+       "title": "Not present",
+       "text": "No what-do-you-need entry point on the homepage. The hero offers only rent and buy.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Sarens is services first, which the client wants. Mammoet today hides core services under About us.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "sarens_02_project_desktop.png",
+      "sarens_04_equipment_desktop.png",
+      "sarens_04_equipment_mobile.png"
+     ]
+    },
+    {
+     "row": "Search",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Search treats the search bar too literally. It needs filters for projects, services, equipment, industries and locations.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia, Damira, Jana"
+      },
+      {
+       "title": "Grouped keyword search",
+       "text": "Search for SPMT: 548 results, grouped News 311, Projects 195, Sarens in the Media 32, Creators & Explorers 8, Equipment Data 2.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/search.htm (POST keyword), checked 20 Oct"
+      },
+      {
+       "title": "Works on words, fails on a place",
+       "text": "crane rental gives 128 results, but news from 2018 and 2019 come first and the rental page is not on top. Add a country, as in crane rental netherlands, and it gives 0. data centre gives 0.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/search.htm, checked 21 Oct"
+      },
+      {
+       "title": "Oldest first",
+       "text": "Results for Hinkley list 2019 and 2018 news first; 2025 and 2026 items appear further down.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/search.htm (POST keyword), checked 20 Oct"
+      },
+      {
+       "title": "Spanish error",
+       "text": "Opening the search page without a keyword shows Debes ampliar tu criterio de busqueda.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/search.htm, checked 20 Oct"
+      },
+      {
+       "title": "Not present",
+       "text": "No AI assistant or chat found in the homepage, rental or contact page HTML.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "sarens_s3_search_crane_rental.jpg",
+      "sarens_s4_search_with_country_zero.jpg",
+      "sarens_s1_search_zero.jpg"
+     ]
+    },
+    {
+     "row": "Filter projects",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Select your industry for relevant case studies, filtered to the visitor's country. Case studies need better structure and filtering.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "Month and year only",
+       "text": "Projects page has two filters, month and year (2011 to 2026). Default shows 2026 with 30 cards.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects.htm, checked 20 Oct"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Cases filter by sector, expertise, benefit and country, but the country list shows every country in the world, so most choices return nothing.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/cases, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "sarens_f1_projects_filter.png"
+     ]
+    },
+    {
+     "row": "Filter equipment",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Better categorisation and filtering by equipment type, capacity and application. Equipment pages are outdated.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira, Wesley"
+      },
+      {
+       "title": "Categories and PDF datasheets",
+       "text": "Category pages are prose plus one brochure PDF. Equipment Data lists 114 PDF datasheets for lattice boom cranes alone. No specs on the page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/equipment/equipment-data/lattice-boom-cranes.htm, checked 20 Oct"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Fleet filters by Cranes, Transport and Special equipment with sub-types. No capacity filter, no link from a machine to its projects.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/equipment, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "sarens_f2_datasheets_capacity.png"
+     ]
+    },
+    {
+     "row": "Compare and choose",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Link equipment to cases and industries. More technical depth, real project challenges and solutions.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "Project page errors",
+       "text": "The project page source holds a PHP warning with the server path (undefined variable year_filter). It sits inside the year dropdown, so visitors do not see it.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects/antwerp-bridge-installation-project.htm, checked 21 Oct"
+      },
+      {
+       "title": "Used units without place or price",
+       "text": "Equipment For Sale has 6 categories. Telescopic cranes lists units by brand and model with fleet number, photo and brochure. No location or price.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/equipment-for-sale/telescopic-cranes.htm, checked 20 Oct"
+      }
+     ],
+     "screenshots": []
+    },
+    {
+     "row": "Contact and quote",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "You get to the contact section but still need a lot of clicking to fill out the form. Enquiries end up in info@.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia; kickoff 18:26"
+      },
+      {
+       "title": "Country picker, map, form",
+       "text": "Contact page: a country dropdown shows that country's offices, a world map with one pin, then a Get In Touch form.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_03_contact_desktop.png"
+      },
+      {
+       "title": "Rental path in 1 click",
+       "text": "Homepage RENT EQUIPMENT opens the rental page; the Equipment for rent form sits there.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 21 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "Long general form",
+       "text": "Get In Touch requires name, address, ZIP, city, phone, email and message. The placeholder reads Email Adress.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact.htm, checked 20 Oct"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "5 to 6 steps to named local people; no crane rental option in the service list.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/contact, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "sarens_03_contact_desktop.png",
+      "sarens_03_contact_mobile.png"
+     ]
+    },
+    {
+     "row": "After enquiry",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Form to the right team, reply in 24 hours. Today nobody knows what happens after a form is sent.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; kickoff 18:26"
+      },
+      {
+       "title": "Vague promise",
+       "text": "Rental form heading: submit your form and we will get back to you as soon as possible. No reply time given.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "Not checked",
+       "text": "No form was submitted, so the confirmation step was not seen.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": []
+    }
+   ]
+  },
+  {
+   "block": "4. Local first",
+   "rows": [
+    {
+     "row": "Languages",
+     "stickies": [
+      {
+       "title": "English only, tagged Spanish",
+       "text": "sarens.com is English, but pages declare lang=es. No hreflang tags.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Ukrainian in the panel",
+       "text": "Only the Ukraine panel has an EN / UK toggle. The Ukraine contact page links to a separate domain, sarens.com.ua.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact/ukraine.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Country or region pages",
+     "stickies": [
+      {
+       "title": "58 country contact pages",
+       "text": "Each country in the homepage list links to its own contact page. Netherlands: 4 depots with addresses, phones and planning mailboxes.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact/netherlands.htm, checked 20 Oct"
+      },
+      {
+       "title": "No local proof",
+       "text": "The Netherlands page has no local projects, news or people.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact/netherlands.htm, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Country pages are contact cards only. Mammoet can win by putting local projects and people on the same page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Location suggestion",
+     "stickies": [
+      {
+       "title": "Geo-IP panel",
+       "text": "On a first visit from Ukraine the panel opened by itself. On a later visit the global homepage loads, and a Click here Sarens Ukraine bubble opens the panel.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Not checked",
+       "text": "Whether other countries get a panel. Only a Ukrainian IP was used.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Office finder",
+     "stickies": [
+      {
+       "title": "Dropdown and static map",
+       "text": "Contact page: a country dropdown and a world map image with one pin for the chosen country. The map is a GIF, not clickable or searchable.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact.htm, checked 20 Oct"
+      },
+      {
+       "title": "Text list on the homepage",
+       "text": "Global Office Locations: 58 countries as a text list.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Named local people",
+     "stickies": [
+      {
+       "title": "Ukraine: named director",
+       "text": "A named director with mobile and email, in the homepage panel and on the Ukraine contact page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact/ukraine.htm, checked 20 Oct"
+      },
+      {
+       "title": "Netherlands: no names",
+       "text": "Depots list phones and team mailboxes such as planning addresses, no person.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact/netherlands.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Where the enquiry goes",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Routing is not visible in the page HTML and no form was submitted. The rental form asks for a country from a list of all countries.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "5. Content and proof",
+   "rows": [
+    {
+     "row": "Project library and filters",
+     "stickies": [
+      {
+       "title": "Month and year only",
+       "text": "Projects page has two filters, month and year (2011 to 2026). Default shows 2026 with 30 cards.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects.htm, checked 20 Oct"
+      },
+      {
+       "title": "Hidden dates",
+       "text": "Card dates exist in the HTML but sit inside comments, so visitors see undated cards.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects.htm, checked 20 Oct"
+      },
+      {
+       "title": "PHP warning in the code",
+       "text": "The project page source holds a PHP warning with the server path (undefined variable year_filter). It sits inside the year dropdown, so visitors do not see it.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects/antwerp-bridge-installation-project.htm, checked 21 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Mammoet's filter lists every country; Sarens has none. A filter by country, sector and equipment beats both.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Video on site",
+     "stickies": [
+      {
+       "title": "Films link out",
+       "text": "Five brand-value films on the homepage are links to YouTube. Two short self-hosted video loops play on the page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Movies page",
+       "text": "The Movies page is one sentence pointing to the YouTube channel.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/media-center/movies.htm, checked 20 Oct"
+      },
+      {
+       "title": "Missing video",
+       "text": "The Antwerp bridge story ends with watch this video in Flemish, but the page has no video or link.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects/antwerp-bridge-installation-project.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Social on site",
+     "stickies": [
+      {
+       "title": "Links only",
+       "text": "Six channels (Facebook, X, YouTube, Instagram, LinkedIn, TikTok) in header and footer. No embedded feed found.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Share buttons",
+       "text": "Project and news pages have a Share me bar with Facebook, X and LinkedIn.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects/antwerp-bridge-installation-project.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Freshness and dates",
+     "stickies": [
+      {
+       "title": "High rhythm",
+       "text": "79 news items in 2026, latest 20 Oct 2026, 8 in October, 5 to 13 a month all year.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/news.htm, checked 20 Oct"
+      },
+      {
+       "title": "Dates hidden on listings",
+       "text": "The news listing hides dates in HTML comments. Article pages show the month, e.g. October 2026 on the Antwerp story.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/news.htm, checked 20 Oct"
+      },
+      {
+       "title": "Old footer year",
+       "text": "Footer copyright reads 2024.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Sarens publishes more but hides it. Visible dates and a steady rhythm would show Mammoet is active.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Safety and sustainability",
+     "stickies": [
+      {
+       "title": "Certificates and reports",
+       "text": "ISO 9001, 14001 and 45001 certificates as PDFs, plus annual SHEQ reports 2022 to 2025.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/safety-health-environment-quality.htm, checked 20 Oct"
+      },
+      {
+       "title": "ESG numbers",
+       "text": "EcoVadis 42 (2023), 56 (2024), 61 (2025), 62 (2026). Over 80 Stage V cranes. Over 3,000 solar panels at the Belgian HQ.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/environmental-social-corporate-governance.htm, checked 20 Oct"
+      },
+      {
+       "title": "Safety in news",
+       "text": "Homepage news card: 165.000 Incident-Free Hours Mark Major KPO Turnaround in Kazakhstan.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "6. Enquiry and CTA",
+   "rows": [
+    {
+     "row": "Label",
+     "stickies": [
+      {
+       "title": "Image labels",
+       "text": "RENT EQUIPMENT and BUY EQUIPMENT are images without alt text. Text CTAs: Get in Touch, Send Request, Send Message.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Placement",
+     "stickies": [
+      {
+       "title": "Hero and page level",
+       "text": "Rent and buy buttons sit in the homepage hero. Get in Touch follows the country list. The rental page repeats the rent button by its intro.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 21 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Paths (rental vs project)",
+     "stickies": [
+      {
+       "title": "Three forms",
+       "text": "A rental form, a used-equipment order form and a general Get In Touch form.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 20 Oct"
+      },
+      {
+       "title": "No project form",
+       "text": "The Project Solutions page carries the same Equipment for rent form. No project enquiry form found.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/project-solutions.htm, checked 20 Oct",
+       "for": "Pieter"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Sarens gives rental its own path, Mammoet does not. Neither gives project buyers their own path.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Form",
+     "stickies": [
+      {
+       "title": "Rental form",
+       "text": "Required: name, last name, phone, email, company, job title, country, site address. Then equipment type or advice, when and how long, message.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "General form",
+       "text": "Name, company, address, ZIP, city, country, phone, email, message, privacy checkbox and reCAPTCHA.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact.htm, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Routing",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Not visible on the page or in its HTML.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Alternatives (phone, WhatsApp, chat, app)",
+     "stickies": [
+      {
+       "title": "Phone per depot",
+       "text": "Country pages list a phone per depot; Dordrecht says 24/7 reachable.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact/netherlands.htm, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "Not present",
+       "text": "No WhatsApp, chat or app found in the homepage, rental or contact page HTML.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "After submit",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "No form submitted.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "7. Patterns for Mammoet",
+   "rows": [
+    {
+     "row": "Geo-IP local panel with local projects and a named lead",
+     "stickies": [
+      {
+       "title": "What they do",
+       "text": "On a first visit from Ukraine the homepage opened as a full local panel: markets, fleet, 13 projects as text, a named director with phone and email.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_05_ukraine_panel.png"
+      },
+      {
+       "title": "Adapt",
+       "text": "Adapt: make it a suggestion, not a takeover, link each project, and run it for every country. Feeds the homepage and country pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Guided rental form",
+     "stickies": [
+      {
+       "title": "What they do",
+       "text": "Rental form asks: do you know the equipment you need (choose, or ask for advice)? Do you know when? For how long?",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/services/equipment-rental-transport.htm, checked 20 Oct"
+      },
+      {
+       "title": "Adopt",
+       "text": "Adopt: Mammoet's contact flow has no crane rental option. Feeds a crane rental request for Dana.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Rent and buy buttons in the hero",
+     "stickies": [
+      {
+       "title": "What they do",
+       "text": "Two big hero buttons, RENT EQUIPMENT and BUY EQUIPMENT, as images.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/, checked 21 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Adapt: keep two clear entry points, but as real text buttons. Feeds the homepage first screen.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Search results grouped by type with counts",
+     "stickies": [
+      {
+       "title": "What they do",
+       "text": "Search for SPMT returns 548 results grouped by News, Projects, Media, Creators & Explorers, Equipment Data.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/search.htm (POST keyword), checked 20 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Adapt: keep the grouping, add phrase matching and newest first. Feeds site search.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Investor section in plain language",
+     "stickies": [
+      {
+       "title": "What they do",
+       "text": "Financial Information explains 2024 results in text; Reports lists annual reports 2013 to 2025; IR mailbox.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/investors/financial-information.htm, checked 20 Oct"
+      },
+      {
+       "title": "Adopt",
+       "text": "Adopt: Mammoet has no investor page and Claire has nowhere to go. Feeds a new investors page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Country contact pages with depots and phones",
+     "stickies": [
+      {
+       "title": "What they do",
+       "text": "Each of 58 countries has a page with depot addresses, phones and team mailboxes.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/contact/netherlands.htm, checked 20 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Adapt: add named people and local projects. Feeds an office finder that replaces the dropdown inside Contact.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Datasheet archive by capacity band",
+     "stickies": [
+      {
+       "title": "What they do",
+       "text": "Equipment Data lists 114 lattice boom crane PDFs grouped from 100 ton to over 600 ton.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/equipment/equipment-data/lattice-boom-cranes.htm, checked 20 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Adapt: keep the depth, but show specs on the page with photos, filters and project links. Feeds the equipment pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Client benchmark: the equipment page",
+     "stickies": [
+      {
+       "title": "What the client said",
+       "text": "On the Sarens equipment page the client said: we can do better than Sarens. It is their visual equipment reference.",
+       "colour": "yellow",
+       "support": "",
+       "source": "Client competitor list (Competitors, inspirational websites PDF), coordinator 20 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Adapt: keep the visual category grid, add photos, specs, filters, project links and a quote button. Feeds the equipment section.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Month and year only project filter, hidden dates",
+     "stickies": [
+      {
+       "title": "What they do",
+       "text": "Projects filter by month and year only; card dates sit in HTML comments.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects.htm, checked 20 Oct"
+      },
+      {
+       "title": "Avoid",
+       "text": "Avoid: visitors cannot find projects by country, sector or equipment. Feeds the project library.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Small production defects",
+     "stickies": [
+      {
+       "title": "What they do",
+       "text": "PHP warning in the project page code, lang=es on English pages, Spanish search message, 2024 footer, typos such as latice and Email Adress.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects/antwerp-bridge-installation-project.htm, checked 20 Oct"
+      },
+      {
+       "title": "Avoid",
+       "text": "Avoid: they undercut a quality message. Feeds QA before launch.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "8. Visual quality",
+   "rows": [
+    {
+     "row": "Visual hierarchy",
+     "stickies": [
+      {
+       "title": "Clear on equipment",
+       "text": "Big blue title with a yellow underline, a blue category panel, two text columns, a yellow Download Brochure button, then a full-width photo.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_04_equipment_desktop.png"
+      },
+      {
+       "title": "Story with a date block",
+       "text": "The project page shows a title, a big yellow date block, one wide photo and the story text. Content fades in as you scroll.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_02_project_desktop.png"
+      },
+      {
+       "title": "Note",
+       "text": "The empty project page may be a capture timing issue; the mobile capture of the same page shows the content.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Typography",
+     "stickies": [
+      {
+       "title": "Bold heads, thin body",
+       "text": "Bold geometric headings in blue; body text is thin and light grey on a light grey background.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_03_contact_desktop.png"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "The thin grey body text looks low in contrast. Mammoet can win on readability.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Content design",
+     "stickies": [
+      {
+       "title": "Menu repeated as content",
+       "text": "The lattice boom page opens with the full equipment menu as a blue panel before any content.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_04_equipment_desktop.png"
+      },
+      {
+       "title": "Projects as bullets",
+       "text": "The Ukraine panel lists 13 key projects as plain bullets, no images or links.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_05_ukraine_panel.png"
+      },
+      {
+       "title": "Sitemap footer",
+       "text": "The footer is a full sitemap in four columns plus Media Center, Investors and Equipment For Sale.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.sarens.com/about/projects/antwerp-bridge-installation-project.htm, checked 21 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Brand expression",
+     "stickies": [
+      {
+       "title": "Blue and yellow",
+       "text": "Strong blue and yellow palette, a three-circle mark, and a yellow RENT and a blue BUY button on the hero.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_01_home_desktop.png"
+      },
+      {
+       "title": "Line icons",
+       "text": "Equipment categories use thin white line icons on blue.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_04_equipment_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "UI consistency",
+     "stickies": [
+      {
+       "title": "Mixed controls",
+       "text": "Flat grey form fields with blue placeholders; buttons vary between dark blue, yellow and grey select boxes.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_03_contact_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Interaction details",
+     "stickies": [
+      {
+       "title": "Map with one pin",
+       "text": "The contact page map shows a single pin for the selected country.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_03_contact_desktop.png"
+      },
+      {
+       "title": "Sticky share bar",
+       "text": "A Share me bar with Facebook, X and LinkedIn sits on the right edge of the project page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_02_project_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Motion and micro-interactions",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Screenshots are static.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Imagery and video",
+     "stickies": [
+      {
+       "title": "Real site photo",
+       "text": "The equipment page ends with a full-width photo of a Sarens crawler crane at a wind site, a worker in front.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_04_equipment_desktop.png"
+      },
+      {
+       "title": "Project photo",
+       "text": "The Antwerp project page shows one wide photo of the bridge on a barge.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_02_project_mobile.png"
+      }
+     ]
+    },
+    {
+     "row": "Mobile",
+     "stickies": [
+      {
+       "title": "Fits the phone",
+       "text": "At phone width the project, contact and equipment pages fit the screen. Body text is light grey on a light grey background.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_02_project_mobile.png, sarens_03_contact_mobile.png"
+      },
+      {
+       "title": "Menu behind a button",
+       "text": "The mobile header shows only the logo and a menu button.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_02_project_mobile.png"
+      },
+      {
+       "title": "Cookie dialog",
+       "text": "On a first visit the cookie dialog covers the top half of every mobile screen, with Allow all as the main button.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sarens_03_contact_mobile.png"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Dana works on a phone. A mobile layout that holds together is an easy win against the main rival.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Overall perceived quality",
+     "stickies": [
+      {
+       "title": "Our view",
+       "text": "A strong brand palette and real photos, held back by thin grey text, a broken mobile layout and an empty desktop project page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "9. Questions after the analysis",
+   "rows": [
+    {
+     "row": "What does everyone already have, without which Mammoet would not be competitive?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Core services in the main menu, not under About us.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "A crane rental request form within one or two clicks from the homepage.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "A country list with offices and phone numbers.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What does this competitor do especially well?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "A local panel by IP with local projects and a named person.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "A guided rental form that helps when the visitor does not know the crane.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "A steady news rhythm and a full investor section.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What does the market solve poorly?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Finding a project by country, sector or equipment.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Equipment specs on the page, linked to the projects that used them.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Freshness that visitors can see: dates are hidden.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Where can Mammoet create a better experience?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Projects near you with your local person, both linked, for every country.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "An equipment page with photos, specs, filters, project links and a quote button.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "A mobile layout that works, for site managers like Dana.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Search that understands a phrase like crane rental Netherlands.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

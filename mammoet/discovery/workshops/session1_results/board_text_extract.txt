@@ -1,0 +1,460 @@
+##### Mammoet - Discovery1.pdf pages 1
+== page 1 Rect(0.0, 0.0, 6480.0, 6800.0)
+49 10 | Session 1, 26 Oct
+120 282 | Working session 1, 26 Oct
+200 592 | Start here
+240 691 | Agenda, 90 minutes
+240 756 | 1. What we learned about your market, 5 min
+240 794 | 2. Draft user profiles: not quite, missing, 18 min
+240 832 | 3. Priority goals and pains: 5 votes each, 20 min
+240 870 | Break, 5 min
+240 908 | 4. Journeys: what really happens, 33 min
+240 946 | 5. Next steps, 6 min
+1420 691 | Where each item comes from
+1434 762 | CLIENT You told us: the brief, Patricia’s deck, the kickoff on 19 Oct, the marketing team feedback.
+1434 821 | CHECKED We checked it ourselves on the live site. The date is on the card.
+1434 880 | RESEARCH Desk research: annual reports, industry rankings and trade news. The source is on the card.
+1434 939 | HYPOTHESIS Our guess or our proposal. It always sits in its own orange lane. Please confirm or correct it.
+200 1242 | 2. Draft user profiles
+240 1412 | Project buyer (Pieter) PRIMARY
+240 1458 | Plans a heavy lift or move months ahead and has to defend the choice of contractor to his team.
+240 1522 | Role Lead engineer at a contractor, yard, equipment maker or grid operator. HYPOTHESIS
+240 1570 | Buys Engineered lifting and transport for one project. CLIENT
+240 1618 | Path Months to a year or more. CLIENT
+240 1666 | Markets Benelux, North America, Middle East. HYPOTHESIS
+240 1714 | Sectors Power, nuclear, wind and civil are growing. RESEARCH
+240 1762 | Decides with A buying group: procurement, safety, project management, the owner. RESEARCH
+240 1810 | Finds us via Past work or a referral, then search, LinkedIn or AI tools. HYPOTHESIS
+240 1858 | Needs Proof of a similar job near him, the method and equipment behind it, and early  contact with the local expert.
+1114 1864 | HYPOTHESIS
+240 1930 | Wants to Send a project brief or call a local project engineer, so Mammoet can analyse the  request and reply.
+240 2002 | Why it matters The core of the project business. CLIENT
+240 2049 | Comes from: Justin at the kickoff, the brief, SHV annual report 2025, Forrester 2026, mammoet.com checked 19 to 22 Oct.
+1148 1936 | CLIENT
+232 2265 | Crane rental customer (Dana) PRIMARY
+232 2311 | Needs a crane with an operator, fast, from the nearest branch.
+232 2375 | Role Site or maintenance manager. HYPOTHESIS
+232 2423 | Buys A crane with an operator for hours to weeks. CLIENT
+232 2471 | Path Short. CLIENT   Often comes back. HYPOTHESIS
+232 2519 | Markets USA, Canada West, Canada Eastern, Netherlands, Belgium, Germany, Saudi  Arabia.
+1126 2524 | CHECKED
+232 2591 | Decides with Alone or with a site lead. HYPOTHESIS
+232 2639 | Finds us via Calls a branch she knows, or searches crane rental plus her city. HYPOTHESIS
+232 2687 | Needs A crane of the right class near her, a branch phone number and a quick quote. HYPOTHESIS
+232 2735 | Wants to Call the nearest branch or request a quote, so the branch can check which  crane fits and send a price.
+1106 2740 | HYPOTHESIS
+232 2807 | Why it matters Crane rental grew in revenue and profit in 2025. RESEARCH
+232 2854 | Comes from: Justin at the kickoff, SHV annual report 2025, mammoet.com/crane-rental checked 22 Oct.
+240 3070 | Used equipment buyer (Omar) SECONDARY
+240 3116 | Buys the cranes Mammoet retires, usually in his own region.
+240 3180 | Role Owner or buyer at a smaller crane company. HYPOTHESIS
+240 3228 | Buys Cranes, trucks and trailers Mammoet retires after 10 to 12 years. CLIENT
+240 3276 | Path Weeks, with repeat visits. HYPOTHESIS
+240 3324 | Markets His own region. Your deck names five regions. CLIENT
+240 3372 | Finds us via Stock alerts, marketplaces, search for a model. HYPOTHESIS
+240 3420 | Needs Location, condition and a price for a unit before he calls. CLIENT
+240 3468 | Wants to Request a price or an inspection of a specific unit, so the used equipment team  can make an offer.
+1148 3474 | CLIENT
+240 3540 | Why it matters Selling retired units keeps the fleet young. CLIENT
+240 3587 | Comes from: Justin at the kickoff, Patricia’s deck, usedequipment.mammoet.com checked 9 to 19 Oct. We go deeper with the Used Equipment  team on 28 Oct.
+240 3820 | Investor or analyst (Claire) SECONDARY
+240 3866 | Needs Mammoet’s facts in one place.
+240 3930 | Role Credit or ESG analyst, or a partner checking Mammoet. HYPOTHESIS
+240 3978 | Looks for Ownership, governance, safety and ESG figures, reports. CLIENT
+240 4026 | Path One focused visit. HYPOTHESIS
+240 4074 | Finds us via Search for Mammoet results or SHV. HYPOTHESIS
+240 4122 | Needs Dated facts she can cite: ownership, governance, safety and ESG figures. CLIENT
+240 4170 | Wants to Find dated facts and download a report, without having to contact Mammoet. CLIENT
+240 4218 | Why it matters Your deck names investors as a user type. There is no financial page today. CLIENT
+240 4265 | Comes from: Patricia’s deck, Patricia at the kickoff.
+1304 1392 | Not quite
+1868 1459 | The roles can vary a lot  from my experience  running campaigns, so it’s  not necessarily only  engineers but someone  can contact us from many  departments involved in  the project.
+1868 1665 | Patricia (Visitor)
+2156 1470 | At Mammoet it is though  that if someone needs us  they will call us because  we are known all around  the world. So I think sales  colleagues take for  granted we will be called  and don’t consider the  ‘local heroes’ as much as  they should. Not many  sales colleagues invest in  relationship making with  new businesses who have  never worked with us.
+2156 1820 | Patricia (Visitor)
+1304 2245 | Not quite
+1612 2318 | It’s not incorrect, but often  we also do this for  companies like Shell,  where they agree a long  term contract with us for 3  or 5 years to support their  refinery. Then it has a  longer lead time of course.  But what you wrote is also  true often.
+1612 2572 | Justin (Visitor)
+1916 2318 | I don’t think they choose  for us alone but in a team
+1916 2500 | Patricia (Visitor)
+2204 2574 | Not USA, USA is only  projects
+2204 2756 | Justin (Visitor)
+1304 3050 | Not quite
+1980 3118 | Role: dealers as well.
+1980 3166 | Sometimes depending on  where the equipment is  located, the sale cannot  happen to some specific  countries.
+1980 3300 | Patricia (Visitor)
+1304 3800 | Not quite
+2612 1392 | Missing
+2924 1470 | Sometimes these  companies worked with us  before but people change,  or they just want  information or click via  linkedin etc.
+2924 1652 | Justin (Visitor)
+2632 1736 | North America, Canada,  South America, Middle- east, Europe, Japan,  Singapore, Australia
+2632 1918 | Justin (Visitor)
+2612 2245 | Missing
+2972 2286 | Australia, Denmark
+2972 2468 | Justin (Visitor)
+2612 3050 | Missing
+2612 3800 | Missing
+2924 3838 | The positinion here should  be: Mammoet is not only  about landmark, special  projects like Kiruna  church, Chernobyl, etc. It  is a stable companie with  a large income from stable  crane rental, lots of  project work around the  world, mitigating risks  because it works in  several sectors and  geopgraphies. It is now  often mistaken to be a hit  or miss company relying  only on huge projects.
+2924 4236 | Justin (Visitor)
+3244 3822 | Hard to measure online as  we don’t really have  anything for investors  online! perhaps only the  about us page.
+3244 4004 | Patricia (Visitor)
+3942 1410 | HYPOTHESIS
+3928 1447 | Our open questions
+3948 1545 | Do project buyers visit the  site before or after they  talk to Mammoet?
+4220 1545 | Who else in the buying  group reads the site?
+3942 2263 | HYPOTHESIS
+3928 2300 | Our open questions
+3948 2398 | Is the site a real channel  for rental, or do most  customers phone?
+4220 2398 | Which rental markets  matter most this year?
+3942 3068 | HYPOTHESIS
+3928 3105 | Our open questions
+3948 3203 | Which regions sell the  most used units?
+3942 3818 | HYPOTHESIS
+3928 3855 | Our open questions
+3948 3953 | Who reads this page most:  analysts, banks or  partners?
+200 4697 | 3. Priority goals and pains
+200 4770 | Two rounds, 5 votes each. Round 1, goals: what matters most to your customers. Round 2, pains: what costs Mammoet most. Use your 5 votes. Vote on your own, without talking. You see the results when the round closes. The top three in each round become priority 0. Missing something? Add it before we  start.
+200 4950 | Project buyer (Pieter)
+200 5011 | Goals
+220 5072 | Proof near me Find a similar project in my  sector and my country.
+220 5149 | HYPOTHESIS
+484 5072 | The right person, early Reach the local specialist  while the plan can still  change.
+484 5168 | HYPOTHESIS
+220 5336 | Proof I can forward Send method, equipment and  safety facts to procurement  and the safety team.
+220 5432 | HYPOTHESIS
+484 5336 | Search in plain words Describe my problem, such as  move a transformer, and get  to the right service.
+484 5432 | HYPOTHESIS
+200 5603 | Pains
+220 5664 | Empty filters The case filter lists every  country in the world.  Netherlands plus onshore  wind returns zero cases.
+220 5779 | CHECKED  mammoet.com/cases,  22 Oct
+484 5664 | Long way, in Mammoet’s  words Reaching a person takes 6  clicks, and you must first pick  Mammoet’s own service and  sector names.
+484 5801 | CHECKED  mammoet.com/contact,  22 Oct; Jana
+220 5928 | Dead end on cases Case pages end without a  next step.
+220 6005 | CHECKED  mammoet.com case  pages, 22 Oct
+484 5928 | Facts buried in text Strong cases are long blocks  of text. Tonnage, place and  equipment sit in the middle.
+484 6024 | CHECKED  mammoet.com Aramco  case, 21 Oct
+220 6192 | No door for new sectors Data centres are not in the  menu or on the first step of  the contact form.
+220 6288 | CHECKED  mammoet.com, 22 Oct
+484 6192 | Enquiries land in info@ The contact form is generic,  and the email goes to info@  instead of the right country  and department.
+484 6307 | CLIENT  Patricia’s deck, p. 9;  kickoff
+220 6456 | Equipment pages are a  brochure Equipment pages are  outdated and not linked to  cases or industries.
+220 6574 | CLIENT  Patricia’s deck, p. 21;  Wesley
+484 6456 | The menu confuses Core services sit under About  us, and the top menu behaves  differently depending on  where you click.
+484 6571 | CLIENT  Damira and David;  checked 22 Oct
+840 4950 | Crane rental customer (Dana)
+840 5011 | Goals
+860 5072 | Nearest branch Find the nearest branch and  its phone number.
+860 5149 | HYPOTHESIS
+1124 5072 | Right crane near me Check that the crane class  she needs is available in her  market.
+1124 5168 | HYPOTHESIS
+860 5336 | One quick quote Ask for a quote without  explaining the job twice.
+860 5413 | HYPOTHESIS
+1124 5336 | Know when they answer See when the branch will get  back to her.
+1124 5413 | HYPOTHESIS
+840 5603 | Pains
+860 5664 | Rental is hidden Crane rental sits under About  us, then Core services.
+860 5741 | CHECKED  mammoet.com menu,  22 Oct
+1124 5664 | No rental option The contact form starts with  four choices. Crane rental is  not one of them.
+1124 5760 | CHECKED  mammoet.com/contact,  22 Oct
+860 5928 | Phones far down Branch phone numbers start  halfway down the crane rental  page.
+860 6024 | CHECKED  mammoet.com/crane- rental, 22 Oct
+1124 5928 | No capacity filter The fleet filters by type only,  not by capacity.
+1124 6005 | CHECKED  mammoet.com/ equipment, 22 Oct
+860 6192 | Nothing local on rental No location filter, no clear call  to action, no regional  language, no cranes shown  per location.
+860 6307 | CLIENT  Patricia’s deck, p. 5
+1124 6192 | Not mobile first The site is not built for  phones.
+1124 6269 | CLIENT  David, marketing feedback
+860 6456 | Equipment pages are a  brochure Equipment pages are  outdated and not linked to  cases or industries.
+860 6574 | CLIENT  Patricia’s deck, p. 21;  Wesley
+1480 4950 | Used equipment buyer (Omar)
+1480 5011 | Goals
+1500 5072 | Near me first See units in his region first.
+1500 5130 | HYPOTHESIS
+1764 5072 | Full specs Get specs and a tech sheet.
+1764 5130 | HYPOTHESIS
+1500 5336 | A price, fast Ask for a price in one step.
+1500 5394 | HYPOTHESIS
+1764 5336 | Trust the listing Know the unit is still for sale.
+1764 5394 | HYPOTHESIS
+1480 5603 | Pains
+1500 5664 | Location too late Location shows only inside a  listing.
+1500 5741 | CLIENT  Patricia’s deck
+1764 5664 | Quote button missed Many visitors miss the quote  button.
+1764 5741 | CLIENT  Patricia’s deck
+1500 5928 | Data he cannot trust Sold units are still listed, and  price formats are mixed, such  as $132.500,00 USD next to  $105,000.00 USD.
+1500 6043 | CHECKED   usedequipment.mammoet.com, 22  Oct
+1764 5928 | Hard to find from  mammoet.com The link to used equipment  sits under About us and far  down the Equipment page.  Nothing says it is a separate  site.
+1764 6084 | CHECKED  mammoet.com, 23 Oct
+2120 4950 | Investor or analyst (Claire)
+2120 5011 | Goals
+2140 5072 | Facts in one place Ownership, governance and  the link to SHV.
+2140 5149 | HYPOTHESIS
+2404 5072 | ESG and safety figures Dated figures she can cite.
+2404 5130 | HYPOTHESIS
+2140 5336 | Reports A report to download.
+2140 5394 | HYPOTHESIS
+2120 5603 | Pains
+2140 5664 | Search lands on About us A search for Mammoet  investor relations lands on  About us.
+2140 5760 | CLIENT  Patricia’s deck, p. 13
+2404 5664 | Nothing for investors About us has nothing for  investors and a lot of  irrelevant information. There is  no financial page.
+2404 5779 | CLIENT  Patricia’s deck, p. 13 and  15; kickoff
+2784 4971 | Everyone
+2804 5052 | Home page says too little The home page does not  show what Mammoet does at  a glance.
+2804 5148 | CLIENT  Marketing feedback:  David, Ilse
+2784 5853 | Missing goal? Add it here.
+2804 5935 | Localization is important CTAs
+132 479 | Start here
+132 1183 | 1. Profiles
+212 1380 | Project buyer (Pieter) Questions: Project buyer (Pieter)
+204 2233 | Crane rental customer (Dana) Questions: Crane rental customer (Dana)
+212 3038 | Used equipment buyer (Omar) Questions: Used equipment buyer (Omar)
+212 3788 | Investor or analyst (Claire) Questions: Investor or analyst (Claire)
+132 4529 | 2. Voting
+##### Mammoet - Discovery2.pdf pages 1
+== page 1 Rect(0.0, 0.0, 6480.0, 6800.0)
+49 10 | Session 1, 26 OctN
+120 282 | Working session 1, 26 Oct
+200 592 | Start here
+240 691 | Agenda, 90 minutes
+240 756 | 1. What we learned about your market, 5 min
+240 794 | 2. Draft user profiles: not quite, missing, 18 min
+240 832 | 3. Priority goals and pains: 5 votes each, 20 min
+240 870 | Break, 5 min
+240 908 | 4. Journeys: what really happens, 33 min
+240 946 | 5. Next steps, 6 min
+1420 691 | Where each item comes from
+1434 762 | CLIENT You told us: the brief, Patricia’s deck, the kickoff on 19 Oct, the marketing team feedback.
+1434 821 | CHECKED We checked it ourselves on the live site. The date is on the card.
+1434 880 | RESEARCH Desk research: annual reports, industry rankings and trade news. The source is on the card.
+1434 939 | HYPOTHESIS Our guess or our proposal. It always sits in its own orange lane. Please confirm or correct it.
+200 1242 | 4. Journeys: what really happens
+200 1315 | How each draft profile moves through mammoet.com today, and what we propose. Every card names its source. Please correct the steps, and add what happens off the site: calls, emails, visits.
+200 1455 | Project buyer (Pieter)
+200 1512 | Needs a partner for a heavy lift or move that happens next year or the year after.  (Justin at the kickoff)
+520 1562 | 1. Search Looks for a heavy lift contractor
+1483 1562 | 2. Navigate the site Looks for heavy lifting in the menu
+2446 1562 | 3. Check it is local Looks for a team in his country
+3409 1562 | 4. Evaluate Reads similar projects
+4372 1562 | 5. Contact Sends a brief or calls an engineer
+5335 1562 | 6. After contact Waits for a reply
+552 1636 | HYPOTHESIS
+540 1667 | Referral or past work, Google, AI tools like ChatGPT, LinkedIn or your films
+540 1699 | to check in analytics
+1515 1636 | CHECKED
+1503 1667 | The top menu of mammoet.com, the How we help section
+1503 1699 | 22 Oct
+2478 1636 | CHECKED
+2466 1667 | The language switch (English or German) and the contacts page by country
+2466 1699 | 22 Oct
+3441 1636 | CHECKED
+3429 1667 | Case studies, the case filter by country and sector, and equipment pages
+3429 1699 | 22 Oct
+4404 1636 | CHECKED
+4392 1667 | The contact form, then a call or email with a local engineer
+4392 1699 | 22 Oct
+5367 1636 | CLIENT
+5355 1667 | An email reply from Mammoet
+5355 1699 | kickoff
+200 1622 | Touchpoints
+552 1781 | CLIENT
+540 1812 | He googles, for example, heavy lifting Germany, and lands on the global Heavy lifting page.  Nothing on it is about Germany.
+540 1868 | Patricia’s deck, p. 9
+1515 1781 | CHECKED
+1503 1812 | The menu is built on 9 sectors, and data centres are not one of them. Core services sit under  About us, and the menu behaves differently depending on where you click.
+1503 1868 | 22 Oct; David
+2478 1781 | CHECKED
+2466 1812 | The site is in English and German only. Service pages are the same for every country.
+2466 1844 | 22 Oct; Patricia’s deck, p. 9
+3441 1781 | CHECKED
+3429 1812 | Filtering cases by Netherlands and onshore wind returns zero. Key facts sit deep in long text.  Equipment pages read like an old brochure.
+3429 1868 | 21 to 22 Oct; Patricia’s deck, p. 21
+4404 1781 | CHECKED
+4392 1812 | Case pages end without a next step. Reaching a person takes 6 clicks, and you must first pick  Mammoet's own service and sector names.
+4392 1868 | 22 Oct; Jana
+5367 1781 | CLIENT
+5355 1812 | The email goes to info@ instead of the right country and department. The site is not linked to  the CRM.
+5355 1868 | Patricia’s deck, p. 9; kickoff
+200 1767 | Today on the site
+228 1950 | HYPOTHESIS
+216 1970 | Our proposal The home page asks what you  need to move or lift. Home and  service pages show projects and  the team from the visitor's  country first: a visitor from  Germany sees German projects.
+1766 1970 | The menu starts with what you  do: lifting, transport, crane rental.  Sectors, with data centres as  their own entry, sit inside as  examples of your work. The menu  works the same on every page.
+2492 1998 | In the future we would like  to use ai for addiing  languages so more will  become available
+2492 2180 | Anonymous (Visitor)
+2730 1970 | We guess his country from his  location and show his local team  and projects. He can switch  country in one click.
+3484 2014 | maybe we should  consider regions in some  cases, for instance  Europe?
+3484 2196 | Anonymous (Visitor)
+3692 1970 | The case filter lists only countries  that have cases. Each case starts  with a short fact box: sector,  place, weight, equipment, result.  Each equipment page links to the  cases where that crane worked.
+4070 1969 | Prioritize cases where the  person is based, or the  country he selects as  soon as he lands on the  mammoet website
+4070 2151 | Patricia (Visitor)
+4428 2030 | I would like to also look  into a chatbot, whatsaspp  intergration, etc. Some  people like an easy way to  contact
+4428 2212 | Anonymous (Visitor)
+4656 1970 | Every case and service page  ends with the local expert's name  and a way to reach them. The  form asks what you need to  move, and he answers in his own  words.
+5618 1970 | Route to the right country and  department, send a copy to the  sender, and reply within 24 hours,  as in Patricia’s target flow.
+6060 1969 | I would like this person to  be added to the CRM as  coming from the website  or being a marketing lead
+6060 2151 | Patricia (Visitor)
+200 2236 | What really happens? Your  input
+232 2529 | HYPOTHESIS Moment that matters: The jump from a case like mine to the person who did it. The site has both pieces and does not connect them.e
+200 2717 | Crane rental customer (Dana)
+200 2774 | Needs a mobile crane for a few hours or weeks, in the region where her site is.  (Justin at the kickoff; Patricia’s deck, p. 4)
+520 2824 | 1. Search Searches crane rental near her site
+1483 2824 | 2. Navigate the site Looks for crane rental in the menu
+2446 2824 | 3. Check it is local Looks for the nearest branch
+3409 2824 | 4. Evaluate Checks the crane class
+4372 2824 | 5. Contact Calls the branch or asks for a quote
+5335 2824 | 6. After contact Waits for a call back
+552 2898 | CLIENT
+540 2929 | A Google search on her phone: crane rental plus her city
+540 2961 | Patricia’s deck, p. 5
+1515 2898 | CHECKED
+1503 2929 | The top menu of mammoet.com, looking for crane rental
+1503 2961 | 22 Oct
+2478 2898 | CHECKED
+2466 2929 | The crane rental page and its list of 7 markets, each with a phone and email
+2466 2961 | 22 Oct
+3441 2898 | CHECKED
+3429 2929 | Equipment pages and the fleet filter, which sorts cranes by type
+3429 2961 | 22 Oct
+4404 2898 | CHECKED
+4392 2929 | Branch phone, branch email, contact form
+4392 2961 | 22 Oct
+5367 2898 | HYPOTHESIS
+5355 2929 | A call or email back from the branch
+200 2884 | Touchpoints
+552 3043 | CLIENT
+540 3074 | She lands on the crane rental page, a long page, or on the home page.
+540 3106 | Patricia’s deck, p. 5 and 7
+1515 3043 | CHECKED
+1503 3074 | Crane rental is not in the top menu. It sits under About us, then Core services.
+1503 3106 | 22 Oct
+2478 3043 | CHECKED
+2466 3074 | Branch phones start halfway down. No location filter, no regional language, no cranes shown  per location.
+2466 3130 | 22 Oct; Patricia’s deck, p. 5
+3441 3043 | CHECKED
+3429 3074 | She can filter cranes only by type, not by capacity. Equipment pages are an outdated brochure.
+3429 3106 | 22 Oct; Patricia’s deck, p. 21
+4404 3043 | CHECKED
+4392 3074 | The contact form starts with four choices. Crane rental is not one of them. The site is not built  for phones.
+4392 3130 | 22 Oct; David
+5367 3043 | HYPOTHESIS
+5355 3074 | We do not know how fast branches reply.
+200 3029 | Today on the site
+228 3212 | HYPOTHESIS
+216 3248 | Our proposal
+524 3278 | yes, but only in the  countries where we can  offer that, see previous  step
+524 3460 | Anonymous (Visitor)
+804 3232 | A clear Crane rental entry on the  home page and in the top menu,  so she finds it in one click.
+1766 3232 | Rent a crane as its own item in  the main menu, not under About  us.
+2204 3230 | YES!
+2204 3412 | Patricia (Visitor)
+2730 3232 | A rental page for each market,  with its own address: the branch,  a phone she can tap and the  cranes available there.
+3587 3412 | Crane configurator - ?
+3587 3509 | Anya Volodko
+3692 3232 | A fleet filter by lifting capacity,  not only by type, that shows  which markets have that crane.
+4412 3246 | same as mentioned  above, maybe chatbot or  whatsapp
+4412 3428 | Anonymous (Visitor)
+4656 3232 | Tap to call, and a short rental  form that first asks one thing:  what do you need to lift, and  where? It goes straight to the  branch. Patricia (Visitor)
+5618 3232 | She gets a copy of her request,  and the branch follows up within  24 hours, as in Patricia's target  flow.
+200 3498 | What really happens? Your  input
+232 3791 | HYPOTHESIS Moment that matters: The first 30 seconds on a phone. If the number is not there, she may call someone else.
+200 3979 | Used equipment buyer (Omar)
+200 4036 | Looks for a 10 to 12 year old crane from Mammoet’s fleet, ideally in his own region.  (Justin at the kickoff)
+200 4070 | Draft. We go deeper with the Used Equipment team
+520 4114 | 1. Search Searches for a used crane
+1483 4114 | 2. Navigate the site Picks a category and model
+2446 4114 | 3. Check it is local Checks where the unit is
+3409 4114 | 4. Evaluate Checks the unit's specs and price
+4372 4114 | 5. Contact Asks for a price
+5335 4114 | 6. After contact Waits for an offer
+552 4188 | CLIENT
+540 4219 | A Google search for Mammoet used equipment. Marketplaces and stock alerts are our guess.
+540 4251 | Patricia’s deck, p. 17
+1515 4188 | CLIENT
+1503 4219 | Categories on the used equipment site, such as cranes, then crawlers
+1503 4251 | Patricia’s deck, p. 17
+2478 4188 | CHECKED
+2466 4219 | The unit cards that list each machine on a category page
+2466 4251 | 22 Oct
+3441 4188 | CLIENT
+3429 4219 | The unit page with its specs
+3429 4251 | Patricia’s deck, p. 17
+4404 4188 | CLIENT
+4392 4219 | The Request a Quote form for a unit
+4392 4251 | Patricia’s deck, p. 17
+5367 4188 | HYPOTHESIS
+5355 4219 | Not known yet: we ask the Used Equipment team on 28 Oct
+200 4174 | Touchpoints
+552 4333 | CLIENT
+540 4364 | He lands on the used equipment home page, a separate site from mammoet.com.
+540 4396 | Patricia’s deck, p. 17
+1515 4333 | CLIENT
+1503 4364 | Clicks a category, then a model. The site language is not set by his region.
+1503 4396 | Patricia’s deck, p. 17
+2478 4333 | CLIENT
+2466 4364 | No location on the cards. He learns where the unit is only after opening it, and leaves if it is on  another continent.
+2466 4420 | Patricia’s deck, p. 17; checked 22 Oct
+3441 4333 | CHECKED
+3429 4364 | Sold units are still listed, and prices come in mixed formats, such as $132.500,00 USD next to  $105,000.00 USD.
+3429 4420 | 22 Oct
+4404 4333 | CLIENT
+4392 4364 | The form is complicated, and many visitors miss the Request a Quote section.
+4392 4396 | Patricia’s deck, p. 17
+5367 4333 | HYPOTHESIS
+5355 4364 | We do not know yet what happens after he asks for a price.
+5355 4396 | to ask on 28 Oct
+200 4319 | Today on the site
+228 4502 | HYPOTHESIS
+216 4522 | Our proposal Show units in his region first, with  a map of the five regions, so he  sees what is near him before  anything else.
+1766 4522 | The site suggests language and  region from his location. He can  change both.
+2730 4522 | Show the unit's location on every  card, so he sees where it is  before he opens it.
+3692 4522 | A clear status on every unit, such  as available or sold, one price  format, and a tech sheet to  download.
+4656 4522 | A short form and one clear  Request a price button on every  card and unit page.
+5618 4522 | To define with the Used  Equipment team on 28 Oct.
+200 4788 | What really happens? Your  input
+232 5081 | HYPOTHESIS Moment that matters: The moment he sees the unit is on another continent. Today that happens too late.
+200 5269 | Investor or analyst (Claire)
+200 5326 | Needs Mammoet’s financial performance, ESG figures and governance in one place.  (Patricia’s deck, p. 4)
+520 5376 | 1. Search Searches for Mammoet's results
+1965 5376 | 2. Navigate the site Looks for investor information
+3410 5376 | 3. Evaluate Reads facts and reports
+4855 5376 | 4. After the visit Looks elsewhere (SHV report)
+552 5450 | CLIENT
+540 5481 | A Google search for Mammoet investor relations
+540 5513 | Patricia’s deck, p. 13
+1997 5450 | CHECKED
+1985 5481 | The top menu: About us, then About Mammoet
+1985 5513 | 22 Oct
+3442 5450 | CLIENT
+3430 5481 | The About Mammoet page
+3430 5513 | Patricia’s deck, p. 13 and 15
+4887 5450 | RESEARCH
+4875 5481 | SHV's website and annual report (SHV owns Mammoet)
+4875 5513 | annualreport.shv.nl
+200 5436 | Touchpoints
+552 5595 | CLIENT
+540 5626 | A search for Mammoet investor relations lands on the general About us page.
+540 5658 | Patricia’s deck, p. 13
+1997 5595 | CLIENT
+1985 5626 | Opens About us, then About Mammoet.
+1985 5658 | Patricia’s deck, p. 15
+3442 5595 | CLIENT
+3430 5626 | That page has nothing for investors: no financial page, and a lot of information she does not need.
+3430 5658 | Patricia’s deck, p. 13 and 15; kickoff
+4887 5595 | HYPOTHESIS
+4875 5626 | She has to dig Mammoet's figures out of SHV's annual report.
+200 5581 | Today on the site
+228 5740 | HYPOTHESIS
+216 5776 | Our proposal
+805 5759 | the ‘about us’ should also  be better in terms of  content on our side
+805 5941 | Anonymous (Visitor)
+1044 5760 | A search for Mammoet investor  relations lands straight on a  Financial information page.
+2490 5760 | Financial information as its own  item under About us, easy to find  from the menu.
+3934 5760 | One page with ownership,  governance, ESG and safety  figures, Mammoet and SHV  financials and reports, in English.
+4348 5758 | Sustainability as well?  (Called Environment in our  website nowadays)
+4348 5940 | Patricia (Visitor)
+5084 5790 | maybe a investor relations  email adres, nothing to  fancy
+5084 5972 | Anonymous (Visitor)
+5380 5760 | Link to the SHV reports from the  page, so she does not have to  look for them.
+200 6026 | What really happens? Your  input
+232 6319 | HYPOTHESIS Moment that matters: The first click from search. Today it lands on a page with nothing for her.
+132 479 | Start here
+132 1183 | 3. Journeys

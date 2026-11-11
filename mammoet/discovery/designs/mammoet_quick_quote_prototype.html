@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a quick quote</title>
+<style>
+:root{--ink:#000;--mid:#595959;--line:#BDBDBD;--bg:#F7F7F5;--white:#fff;--red:#D92E14;--error:#B3140A;--focus:#1F5FD0}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif}
+main{max-width:800px;margin:0 auto;padding:64px 35px}
+h1{font-size:34px;line-height:1.15;font-weight:500;margin:0 0 8px}
+.sub{margin:0 0 32px;font-size:15px}
+.field{border:0;margin:0;padding:0;min-width:0}
+.label,legend{display:block;padding:0;margin:0 0 8px;font-size:13px;font-weight:500}
+.opt{color:var(--mid);font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chip span{display:flex;align-items:center;min-height:44px;padding:0 20px;background:var(--white);border:1px solid var(--line);font-size:14px;font-weight:500}
+.chip input:hover+span{border-color:var(--ink)}
+.chip input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--white)}
+.chip input:focus-visible+span,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible,h1:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+input.t,select,textarea{display:block;width:100%;height:48px;padding:0 12px;background:var(--white);border:1px solid var(--line);border-radius:0;color:var(--ink);font:inherit;font-size:15px}
+textarea{height:76px;padding:12px;resize:none}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#000 50%),linear-gradient(135deg,#000 50%,transparent 50%);background-position:calc(100% - 19px) 21px,calc(100% - 14px) 21px;background-size:5px 5px;background-repeat:no-repeat;padding-right:36px}
+::placeholder{color:var(--mid);opacity:1}
+[aria-invalid="true"]{border-color:var(--error)}
+.msg{min-height:32px;padding-top:4px;font-size:13px;line-height:1.4;color:var(--error)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+button{appearance:none;border:0;border-radius:0;cursor:pointer;font:inherit}
+.send{min-height:48px;padding:0 32px;background:var(--red);color:var(--white);font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.send:hover{background:#B8240E}
+.again{padding:0;background:none;color:var(--ink);font-size:15px;text-decoration:underline;text-underline-offset:3px}
+[hidden]{display:none!important}
+@media(max-width:767px){main{padding:40px 20px}h1{font-size:28px}.row{grid-template-columns:1fr}.chip{flex:1 1 calc(50% - 4px)}.chip span{justify-content:center;padding:0 8px;text-align:center}.send{width:100%}}
+</style>
+</head>
+<body>
+<main>
+  <form id="form" novalidate>
+    <h1>Get a quick quote</h1>
+    <p class="sub" id="sub"></p>
+
+    <fieldset class="field" aria-describedby="needMsg">
+      <legend>What do you need?</legend>
+      <div class="chips">
+        <label class="chip"><input type="radio" name="need" value="rental"><span>Crane rental</span></label>
+        <label class="chip"><input type="radio" name="need" value="lifting"><span>Heavy lifting</span></label>
+        <label class="chip"><input type="radio" name="need" value="transport"><span>Heavy transport</span></label>
+        <label class="chip"><input type="radio" name="need" value="other"><span>Something else</span></label>
+      </div>
+      <div class="msg" id="needMsg" aria-live="polite"></div>
+    </fieldset>
+
+    <div class="field">
+      <label class="label" for="details">Details <span class="opt" id="detailsOpt">(optional)</span></label>
+      <textarea id="details" aria-describedby="detailsMsg"></textarea>
+      <div class="msg" id="detailsMsg" aria-live="polite"></div>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label class="label" for="where">Where?</label>
+        <select id="where">
+          <option value="Canada" selected>Canada</option>
+          <option value="the United States">United States</option>
+          <option value="the Netherlands">Netherlands</option>
+          <option value="Belgium">Belgium</option>
+          <option value="Germany">Germany</option>
+          <option value="Saudi Arabia">Saudi Arabia</option>
+          <option value="Denmark">Denmark</option>
+          <option value="Australia">Australia</option>
+          <option value="">Another country</option>
+        </select>
+        <div class="msg"></div>
+      </div>
+      <div class="field">
+        <label class="label" for="contact">Email or phone</label>
+        <input class="t" id="contact" type="text" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Enter your email or phone" aria-describedby="contactMsg" required>
+        <div class="msg" id="contactMsg" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <button class="send" type="submit">Send request</button>
+  </form>
+
+  <section id="done" hidden>
+    <h1 id="doneTitle" tabindex="-1">Thanks, we have your request</h1>
+    <p class="sub" id="doneText"></p>
+    <button class="again" id="again" type="button">Send another request</button>
+  </section>
+</main>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var form=$('form'),details=$('details'),where=$('where'),contact=$('contact');
+  var HINTS={rental:'For example: a 200 t crane, Fort McMurray, in March',lifting:'For example: a 300 t transformer, from the port to the site',transport:'For example: a 90 m module, Rotterdam to Antwerp',other:'Tell us what you need'};
+  var submitted=false;
+
+  function need(){var c=form.querySelector('input[name=need]:checked');return c?c.value:''}
+  function place(){return where.value?'A specialist in '+where.value:'A specialist'}
+  function noRental(){return need()==='rental'&&where.value==='the United States'}
+  function setMsg(id,text,field){$(id).textContent=text;if(field){if(text)field.setAttribute('aria-invalid','true');else field.removeAttribute('aria-invalid')}}
+
+  function isEmail(v){return /[@\p{L}]/u.test(v)}
+  function validEmail(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)}
+  function validPhone(v){var d=v.replace(/\D/g,'');return /^[+\d\s().-]+$/.test(v)&&d.length>=7&&d.length<=15}
+  function contactError(){var v=contact.value.trim();if(!v)return'Please enter your email or phone number.';if(isEmail(v))return validEmail(v)?'':'Please check your email address.';return validPhone(v)?'':'Please check your phone number.'}
+  function detailsError(){return need()==='other'&&!details.value.trim()?'Please tell us what you need.':''}
+  function needError(){return need()?'':'Please choose what you need.'}
+
+  function refresh(){
+    var n=need();
+    $('sub').textContent=noRental()?'We don’t rent cranes in the United States. Our projects team replies within 24 hours.':place()+' replies within 24 hours.';
+    details.placeholder=n?HINTS[n]:'Tell us about the job';
+    $('detailsOpt').hidden=n==='other';
+    if(n==='other')details.setAttribute('required','');else details.removeAttribute('required');
+  }
+
+  form.addEventListener('change',function(e){
+    if(e.target.name==='need'){
+      setMsg('needMsg','');
+      setMsg('detailsMsg',submitted?detailsError():'',details);
+    }
+    refresh();
+  });
+  contact.addEventListener('blur',function(){if(contact.value.trim()||submitted)setMsg('contactMsg',contactError(),contact)});
+  contact.addEventListener('input',function(){if(contact.getAttribute('aria-invalid')&&!contactError())setMsg('contactMsg','',contact)});
+  details.addEventListener('input',function(){if(details.getAttribute('aria-invalid')&&!detailsError())setMsg('detailsMsg','',details)});
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();submitted=true;
+    var a=needError(),b=detailsError(),c=contactError();
+    setMsg('needMsg',a);setMsg('detailsMsg',b,details);setMsg('contactMsg',c,contact);
+    if(a){form.querySelector('input[name=need]').focus();return}
+    if(b){details.focus();return}
+    if(c){contact.focus();return}
+    var who=noRental()?'Our projects team':place(),v=contact.value.trim();
+    $('doneText').textContent=isEmail(v)?who+' will reply within 24 hours. A copy is on its way to '+v+'.':who+' will contact you on '+v+' within 24 hours.';
+    form.hidden=true;$('done').hidden=false;$('doneTitle').focus();
+  });
+
+  $('again').addEventListener('click',function(){
+    form.reset();submitted=false;
+    $('needMsg').textContent='';
+    setMsg('detailsMsg','',details);setMsg('contactMsg','',contact);
+    refresh();$('done').hidden=true;form.hidden=false;form.querySelector('input[name=need]').focus();
+  });
+
+  refresh();
+})();
+</script>
+</body>
+</html>

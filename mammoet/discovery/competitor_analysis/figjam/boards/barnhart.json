@@ -1,0 +1,1321 @@
+{
+ "company": "Barnhart Crane and Rigging",
+ "url": "https://www.barnhartcrane.com/",
+ "type": "Direct, United States and Western Canada",
+ "why_chosen": "Covers both North American markets where Mammoet rents cranes: a Houston branch and 8 branches in Western Canada. Every branch passes itself into the quote form, which answers Mammoet's info@ problem.",
+ "scores": {
+  "D1 IA": 2,
+  "D3 Locale": 0,
+  "D4 Geo content": 1,
+  "D5 Local routing": 2,
+  "D6 Content": 2,
+  "D7 Fresh": 1,
+  "D8 Social": 1,
+  "D10 Projects": 1,
+  "D12 Equipment": 1,
+  "D13 Proof": 2,
+  "D15 Satellites": 1,
+  "Search": 0,
+  "Filters": 1
+ },
+ "checked": "20 Oct 2026, from Ukraine, logged out",
+ "blocks": [
+  {
+   "block": "1. Value proposition",
+   "rows": [
+    {
+     "row": "Who is the site for?",
+     "stickies": [
+      {
+       "title": "US and Western Canada",
+       "text": "Customers who need a crane, rigging or a heavy haul from a nearby branch. Home says Over 70 Branches Across North America. US English only.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      },
+      {
+       "title": "Pieter, project buyer",
+       "text": "Find a similar project near me: not supported; Understand the service and engineering: well supported; Reach the right local person: poorly supported; Search the site for my problem: not supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Dana, crane rental",
+       "text": "Find the nearest branch and a phone: well supported; Check crane specs: poorly supported; Ask for a quote: well supported; Filter cranes by capacity near me: poorly supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Omar, used equipment",
+       "text": "Find a unit near me with specs: well supported; Ask for a price: well supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Claire, investor",
+       "text": "Find results, reports, governance: not supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Also job seekers and data incident",
+       "text": "The utility row carries Blog, Careers, About and a Notice of Data Security Incident link above the main menu.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "What job does it solve?",
+     "stickies": [
+      {
+       "title": "Lift and move heavy things",
+       "text": "Lift lists Crane Service, Heavy Lift Cranes, Innovative Rigging and Machinery Moving. Transport is the second menu item.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/lift/, checked 20 Oct"
+      },
+      {
+       "title": "Also store cargo",
+       "text": "Home cards: Proof Load Testing, Remove and Replace Equipment, Storage Solutions (unload, store and reload heavy cargo at a branch).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Pieter (project buyer)",
+     "stickies": [
+      {
+       "title": "Major Project form",
+       "text": "Contact offers a separate Major Project Form next to Crane and Rigging and Heavy Transport forms.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/contact/, checked 20 Oct"
+      },
+      {
+       "title": "128 videos on site",
+       "text": "Video library on the site (Wistia), filterable by category and by industry, including Customer Success Stories.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/videos/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Project pages are short numbered text with photos, no date, client, crane or region filter. Proof sits in video, not in the case library.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Value for Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "Quote from the nearest branch",
+       "text": "71 branch cards, each with VIEW BRANCH INFO, GET DIRECTIONS and GET A QUOTE. The quote link names the branch.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/locations/, checked 20 Oct"
+      },
+      {
+       "title": "Local fleet on branch pages",
+       "text": "Decatur lists its yard: all terrain cranes up to 365 tons, 500-ton gantry, six-line Goldhofer PSTe, and 15 towns served.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/decatur-alabama/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "Used cranes with prices",
+       "text": "Surplus lists 85 units with make, model, year, capacity, city and state; 65 show an asking price. A request list collects units to ask about. Linked only from the footer.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/surplus/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Claire (investor)",
+     "stickies": [
+      {
+       "title": "Nothing for investors",
+       "text": "No investor, results or sustainability page. About says family-owned since 1969.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/about/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Main advantage, as the site tells it",
+     "stickies": [
+      {
+       "title": "Network plus cool tools",
+       "text": "We operate the strongest network of rigging experts and equipment in the country; cranes for hire from 18 to 1,800 tons.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      },
+      {
+       "title": "Awards page",
+       "text": "Lists SC&RA Job of the Year awards by year; latest entries are 2025, incl. Rigging Job of the Year over $3M.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/about/accolades/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "What it tries to do better than alternatives",
+     "stickies": [
+      {
+       "title": "Lead reaches the branch by itself",
+       "text": "The branch rides from the link into a hidden Branch field of the quote form. The visitor never picks an office.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://barnhart.formstack.com/forms/branch_quote_form, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "The cleanest local routing in our set. Mammoet asks the visitor to find the right office in 5 to 6 steps.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Segments it pushes",
+     "stickies": [
+      {
+       "title": "Six industry pages",
+       "text": "Industries: Chemical Process, Heavy Civil, Nuclear Market, Petroleum Refining, Power Generation, Renewables.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/industries/, checked 20 Oct"
+      },
+      {
+       "title": "Data centres only in video",
+       "text": "Data Centers appears as a video industry filter, not as an industry page or a form option.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/videos/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "No data centre or transformer page. Pieter 1b would find nothing written for him.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "2. User jobs and needs",
+   "rows": [
+    {
+     "row": "Pieter (project)",
+     "stickies": [
+      {
+       "title": "1. Find a similar project near me",
+       "text": "155 projects, A to Z by job type, no filter, no date, no region; Bridge Girder Set listed twice. Branch pages show no local projects.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.barnhartcrane.com/projects/, checked 20 Oct"
+      },
+      {
+       "title": "2. Understand the service and engineering",
+       "text": "Service pages under Lift and Transport; About claims one of the largest engineering teams with an R&D department. Videos filter by Engineering And Project Planning.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.barnhartcrane.com/about/, checked 20 Oct"
+      },
+      {
+       "title": "3. Reach the right local person",
+       "text": "Branch pages give address, phone and a branch quote. No named person anywhere; contact forms are by service, not by person.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.barnhartcrane.com/houston-texas/, checked 20 Oct"
+      },
+      {
+       "title": "4. Search the site for my problem",
+       "text": "No site search. The only search is address or ZIP on Locations.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "1. Find the nearest branch and a phone",
+       "text": "Locations: map, address or ZIP search, Find Me, 71 cards with phone. Card phones are plain text; branch pages have tap-to-call links.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.barnhartcrane.com/locations/, checked 20 Oct"
+      },
+      {
+       "title": "2. Check crane specs",
+       "text": "34 equipment cards with Category and Sub-Category filters. CC8800 detail is one sentence: nominal capacity of 1600 tons. No chart or specs.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.barnhartcrane.com/cc8800/, checked 20 Oct"
+      },
+      {
+       "title": "3. Ask for a quote",
+       "text": "GET A QUOTE on every branch card and page opens a form with the branch pre-filled in a hidden field.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.barnhartcrane.com/branch-quote-request/?Branch=012 Houston, TX, checked 20 Oct"
+      },
+      {
+       "title": "4. Filter cranes by capacity near me",
+       "text": "Equipment filters by Category and Sub-Category only. No capacity or location filter.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.barnhartcrane.com/equipment/, checked 21 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "1. Find a unit near me with specs",
+       "text": "Surplus: 85 units, filter by type only. Each shows make, model, year, capacity, configuration, city, state and condition.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.barnhartcrane.com/surplus/, checked 20 Oct"
+      },
+      {
+       "title": "2. Ask for a price",
+       "text": "65 of 85 units show an asking price. Request Surplus Information builds a request list. Surplus is linked in the footer only.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://www.barnhartcrane.com/surplus/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Claire (investor)",
+     "stickies": [
+      {
+       "title": "1. Find results, reports, governance",
+       "text": "No investor, results or sustainability page. About says family-owned since 1969. Footer links a Modern Slavery Disclosure.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.barnhartcrane.com/about/, checked 20 Oct"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "3. Journey: from the first screen to the enquiry",
+   "rows": [
+    {
+     "row": "First screen",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "The home page above the fold does not show what we do well enough at a glance. I am missing the wow factor.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: David, Ilse"
+      },
+      {
+       "title": "Brand, not a task",
+       "text": "First screen: BARNHART CRANE+RIGGING over a YouTube background video, one button MINDS OVER MATTER to About. No quote or branch entry in the first screen.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      },
+      {
+       "title": "Branch entry further down",
+       "text": "Over 70 Branches block with FIND A BRANCH, then 4 Featured Videos and a GET A QUOTE band.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "No location suggestion",
+       "text": "No geo banner or country selector seen from Ukraine. US and Canadian visitors not checked.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "barnhart_01_home_desktop.png",
+      "barnhart_01_home_mobile.png"
+     ]
+    },
+    {
+     "row": "Menu and wayfinding",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Core services sit under About us. A user should never get lost.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira; Justin at kickoff 58:09"
+      },
+      {
+       "title": "Services first",
+       "text": "Menu: Lift, Transport, Industries, Locations, Videos, Contact. Projects, Equipment, News and Surplus only in the footer.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      },
+      {
+       "title": "Quote links carry context",
+       "text": "Lift's Get a Quote passes interest=Service:Crane And Rigging Services; Transport passes Service:Transport.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/lift/, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Mammoet hides core services under About us. Barnhart puts them first and every quote knows where it came from.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "barnhart_01_home_desktop.png",
+      "barnhart_02_project_desktop.png",
+      "barnhart_04_equipment_desktop.png"
+     ]
+    },
+    {
+     "row": "Search",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Search treats the search bar too literally. It needs filters for projects, services, equipment, industries and locations.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia, Damira, Jana"
+      },
+      {
+       "title": "No site search",
+       "text": "No search box in the header HTML or screenshots. The only search is address or ZIP on Locations. No chat or AI seen.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "barnhart_s1_no_search.png"
+     ]
+    },
+    {
+     "row": "Filter projects",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Select your industry for relevant case studies, filtered to the visitor's country. Case studies need better structure and filtering.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "155 projects, no filter",
+       "text": "A to Z by job type, no date, no industry or region filter, duplicates. Project pages link only to prev, next and All Projects.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/projects/, checked 20 Oct"
+      },
+      {
+       "title": "128 videos, two filters",
+       "text": "Wistia player on site. Filter by category (8, e.g. Customer Success Stories) and by industry (15, e.g. Wind, Nuclear, Data Centers).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/videos/, checked 20 Oct"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Cases filter by sector, expertise, benefit and country, but the country list shows every country in the world, so most choices return nothing.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/cases, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "barnhart_f1_projects_list.png",
+      "barnhart_f4_videos_filters.png"
+     ]
+    },
+    {
+     "row": "Filter equipment",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Better categorisation and filtering by equipment type, capacity and application. Equipment pages are outdated.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira, Wesley"
+      },
+      {
+       "title": "Two filters, thin pages",
+       "text": "34 equipment cards with Category and Sub-Category filters. CC8800 detail is one sentence: nominal capacity of 1600 tons. No chart or specs.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/cc8800/, checked 20 Oct"
+      },
+      {
+       "title": "Used cranes: filter by type only",
+       "text": "Surplus: 85 units, filter by type only. Each shows make, model, year, capacity, configuration, city, state and condition.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/surplus/, checked 20 Oct"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Fleet filters by Cranes, Transport and Special equipment with sub-types. No capacity filter, no link from a machine to its projects.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/equipment, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "barnhart_f2_equipment_filters.png",
+      "barnhart_f3_surplus_filter.png"
+     ]
+    },
+    {
+     "row": "Compare and choose",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Link equipment to cases and industries. More technical depth, real project challenges and solutions.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "Used cranes with prices",
+       "text": "Surplus lists 85 units with make, model, year, capacity, city and state; 65 show an asking price. A request list collects units to ask about. Linked only from the footer.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/surplus/, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "barnhart_04_equipment_desktop.png"
+     ]
+    },
+    {
+     "row": "Contact and quote",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "You get to the contact section but still need a lot of clicking to fill out the form. Enquiries end up in info@.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia; kickoff 18:26"
+      },
+      {
+       "title": "Four forms by need",
+       "text": "Contact: Crane and Rigging Services, Heavy Transport, Major Project, General Information forms, plus a Common Requests accordion of 9 topics.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/contact/, checked 20 Oct",
+       "for": "Pieter and Dana"
+      },
+      {
+       "title": "Corporate office and branches",
+       "text": "Corporate office Memphis with phone (901) 775-3000, and a pointer to the Locations page for local contacts.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/contact/, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "Branch path in 2 clicks",
+       "text": "Home > Locations > GET A QUOTE opens the branch quote form with the branch filled in.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/locations/, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "5 to 6 steps to named local people; no crane rental option in the service list.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/contact, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "barnhart_03_contact_desktop.png",
+      "barnhart_03_contact_mobile.png"
+     ]
+    },
+    {
+     "row": "After enquiry",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Form to the right team, reply in 24 hours. Today nobody knows what happens after a form is sent.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; kickoff 18:26"
+      },
+      {
+       "title": "Thank-you page broken?",
+       "text": "The branch form script sends the visitor to /branch-thank-you. Opened directly today, that URL shows No Page Found. Not submitted, so not confirmed.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://barnhart.formstack.com/forms/branch_quote_form, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "No reply time or next step stated on the branch quote page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": []
+    }
+   ]
+  },
+  {
+   "block": "4. Local first",
+   "rows": [
+    {
+     "row": "Languages",
+     "stickies": [
+      {
+       "title": "English only",
+       "text": "lang=en, no hreflang, no language selector. No French for the Canadian branches.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Country or region pages",
+     "stickies": [
+      {
+       "title": "Branch pages, not country pages",
+       "text": "Houston page: address, phone, industries served, areas served (Port Arthur to Lake Charles) and local equipment.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/houston-texas/, checked 20 Oct"
+      },
+      {
+       "title": "Canada split over two domains",
+       "text": "Locations sends View Canadian Locations to ncsg.com (Barnhart - NCSG Crane and Heavy Haul), which links back to barnhartcrane.com branch pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://ncsg.com/, checked 20 Oct"
+      },
+      {
+       "title": "Thin Canadian page",
+       "text": "Edmonton page: two generic paragraphs, an Indigenous Partnerships block and three service cards. No local fleet list.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/edmonton-alberta/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Location suggestion",
+     "stickies": [
+      {
+       "title": "Find Me on Locations only",
+       "text": "A Find Me button and address or ZIP search on Locations. No IP-based suggestion seen from Ukraine.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/locations/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Office finder",
+     "stickies": [
+      {
+       "title": "Map and 71 cards",
+       "text": "Mapbox map, search by address or ZIP, Find Me, cards grouped by state with address, phone, directions and quote.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/locations/, checked 20 Oct"
+      },
+      {
+       "title": "Houston and 8 in Canada",
+       "text": "Branch links include 012 Houston, TX (13026 Ellen Lane) and C011 Edmonton, Ft. McMurray, Ft. St. John, Regina, Grande Prairie, Terrace, NHR-Calgary, NHR-Bonnyville.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/locations/, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Mammoet has no office map, only a country dropdown in Contact. This is the model for its Houston and Western Canada rental branches.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Named local people",
+     "stickies": [
+      {
+       "title": "Not present",
+       "text": "No named person on Locations, Houston, Edmonton or Decatur branch pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Where the enquiry goes",
+     "stickies": [
+      {
+       "title": "Hidden Branch field",
+       "text": "Form has a field labelled Branch with hidden set to true; the page script copies Branch from the URL into it.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://barnhart.formstack.com/forms/branch_quote_form, checked 20 Oct"
+      },
+      {
+       "title": "Wrong phone on NCSG Edmonton",
+       "text": "Edmonton links to an NCSG page that shows (780) 960-6300 but its link dials 306-757-5993.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://ncsg.com/location/edmonton/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Where a submitted lead lands inside Barnhart is not visible. We did not submit a form.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "5. Content and proof",
+   "rows": [
+    {
+     "row": "Project library and filters",
+     "stickies": [
+      {
+       "title": "155 projects, no filter",
+       "text": "A to Z by job type, no date, no industry or region filter, duplicates. Project pages link only to prev, next and All Projects.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/projects/, checked 20 Oct"
+      },
+      {
+       "title": "Project page format",
+       "text": "Bowl Mill Remove and Replace, Arizona: three photos with numbered steps, 40,000 lbs. No date, crane name or quote link.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/projects/bowl-mill-remove-and-replace-arizona/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Video on site",
+     "stickies": [
+      {
+       "title": "128 videos, two filters",
+       "text": "Wistia player on site. Filter by category (8, e.g. Customer Success Stories) and by industry (15, e.g. Wind, Nuclear, Data Centers).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/videos/, checked 20 Oct"
+      },
+      {
+       "title": "Not linked to branches",
+       "text": "A local video exists (352 Tires and 745 Kilometres, heavy haul through Edmonton) but the Edmonton branch page does not link to it.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/videos/, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Mammoet plays video in YouTube or Vimeo pop-ups. An on-site, filterable library keeps visitors on the site.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Social on site",
+     "stickies": [
+      {
+       "title": "Footer icons only",
+       "text": "Footer links to Facebook, X, YouTube and LinkedIn. Blog sidebar has a Facebook like box with stream=false, so no posts.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/blog/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Freshness and dates",
+     "stickies": [
+      {
+       "title": "Blog slowing",
+       "text": "Latest posts: 13 Jul 2026, 29 Apr 2026, 10 Feb 2026, 19 Dec 2025. Nothing in the last 3 months. /news/ redirects to /blog/.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/blog/, checked 20 Oct"
+      },
+      {
+       "title": "Awards page behind",
+       "text": "SC&RA 2026: Barnhart won Hauling over 360,000 lbs, where Mammoet Americas also entered. The awards page still stops at 2025.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://scranet.org/SCRA/Content/news/PressRelease/2026/SCRA-ANNOUNCES-2026-HAULING-AND-RIGGING-JOB-OF-THE-YEAR-WINNERS.aspx, checked 20 Oct"
+      },
+      {
+       "title": "Videos undated",
+       "text": "The video list shows no dates.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/videos/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Safety and sustainability",
+     "stickies": [
+      {
+       "title": "Safety explained",
+       "text": "Target Zero, Risk Based Safety and the Tactical Self-Preservation (TSP) plan, in plain language.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/about/safety/, checked 20 Oct"
+      },
+      {
+       "title": "Not present",
+       "text": "No sustainability, emissions or certification page found in the pages checked.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "6. Enquiry and CTA",
+   "rows": [
+    {
+     "row": "Label",
+     "stickies": [
+      {
+       "title": "GET A QUOTE",
+       "text": "Same label on home, Lift, branch cards and branch pages. Branch pages also say Request A Quote.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/locations/, checked 20 Oct",
+       "for": "Dana"
+      }
+     ]
+    },
+    {
+     "row": "Placement",
+     "stickies": [
+      {
+       "title": "Everywhere but the first screen",
+       "text": "Home: FIND A BRANCH mid-page, GET A QUOTE band near the end. Every branch card and page has its own quote link.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Paths (rental vs project)",
+     "stickies": [
+      {
+       "title": "Split by need",
+       "text": "Crane and Rigging Services, Heavy Transport, Major Project and General Information forms, each its own page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/contact/, checked 20 Oct",
+       "for": "Pieter and Dana"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Mammoet's contact flow has no crane rental option. Barnhart separates rental, transport and major projects at the first click.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Form",
+     "stickies": [
+      {
+       "title": "Branch quote fields",
+       "text": "Company, Industry, Country (US or Canada), Name, Job Title, Email, Phone, Job Site City and State or Province, Scope of Work, Job Dates, file upload.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://barnhart.formstack.com/forms/branch_quote_form, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "Industry list",
+       "text": "Industry options include Power, Wind, Oil and Gas Production, Mining and Minerals; no data centres.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://barnhart.formstack.com/forms/branch_quote_form, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Routing",
+     "stickies": [
+      {
+       "title": "Branch and service in the URL",
+       "text": "Branch quote links carry Branch=, service quotes carry interest=. A page script fills the hidden fields from the URL.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/branch-quote-request/?Branch=012 Houston, TX, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "",
+       "text": "Routing after submit not checked; we did not submit.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Alternatives (phone, WhatsApp, chat, app)",
+     "stickies": [
+      {
+       "title": "Phone per branch",
+       "text": "Every branch card and page shows a local phone. No WhatsApp, chat or app seen.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/locations/, checked 20 Oct",
+       "for": "Dana"
+      }
+     ]
+    },
+    {
+     "row": "After submit",
+     "stickies": [
+      {
+       "title": "Thank-you URL",
+       "text": "Script redirects to /branch-thank-you, which today serves No Page Found when opened directly. Not submitted.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://barnhart.formstack.com/forms/branch_quote_form, checked 20 Oct"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "7. Patterns for Mammoet",
+   "rows": [
+    {
+     "row": "Branch passed into the quote form",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Each branch link adds Branch= to the quote URL; a hidden form field stores it.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://barnhart.formstack.com/forms/branch_quote_form, checked 20 Oct"
+      },
+      {
+       "title": "Adopt",
+       "text": "Fixes the info@ inbox: the lead names its office. Feeds Contact and every office or branch page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Service passed into the quote form",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Lift and Transport quote links add interest=Service:... to the form URL.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/lift/, checked 20 Oct"
+      },
+      {
+       "title": "Adopt",
+       "text": "Same logic for services. Feeds the new services-first menu and each service page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Office finder with map, Find Me and quote per card",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Mapbox map, address or ZIP search, Find Me, 71 cards with directions and quote.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/locations/, checked 20 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Add a named person and a tap-to-call phone per card. Feeds a new Locations page, starting with Houston and Western Canada.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Branch page with local fleet and areas served",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Decatur lists its yard fleet and 15 towns served; Houston lists 6 areas and port capabilities.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/decatur-alabama/, checked 20 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Add local projects, local videos and a named expert. Feeds country and branch pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "On-site video library with filters",
+     "stickies": [
+      {
+       "title": "",
+       "text": "128 videos with category and industry filters, played on site.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/videos/, checked 20 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Add dates and link videos to services, cases and branches. Feeds the cases and media section.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Surplus list with location and price",
+     "stickies": [
+      {
+       "title": "",
+       "text": "85 units with city, state, condition and most with an asking price, plus a request list.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/surplus/, checked 20 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Add a location filter. Feeds Mammoet's used equipment page for Omar.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Two domains for one country",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Canada sits on ncsg.com and barnhartcrane.com, linking to each other; the NCSG Edmonton phone link dials another number.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://ncsg.com/location/edmonton/, checked 20 Oct"
+      },
+      {
+       "title": "Avoid",
+       "text": "One domain, one phone per office. Relevant to any acquired brand Mammoet still runs.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "One-line equipment pages",
+     "stickies": [
+      {
+       "title": "",
+       "text": "CC8800 page: one photo and one sentence.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/cc8800/, checked 20 Oct"
+      },
+      {
+       "title": "Avoid",
+       "text": "No specs, no load chart, no quote. Feeds the equipment pages: give specs and a quote link.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "8. Visual quality",
+   "rows": [
+    {
+     "row": "Visual hierarchy",
+     "stickies": [
+      {
+       "title": "Hero says nothing",
+       "text": "Home first screen is a large background video with the company name and MINDS OVER MATTER. No task or offer above the fold.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_01_home_desktop.png"
+      },
+      {
+       "title": "Contact reads clearly",
+       "text": "Get a Quote and Connect With Us headings group the forms; corporate office on the right.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_03_contact_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Typography",
+     "stickies": [
+      {
+       "title": "Heavy condensed caps",
+       "text": "Bold condensed all-caps headings, plain sans-serif body text. Strong and consistent across pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_02_project_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Content design",
+     "stickies": [
+      {
+       "title": "Numbered project steps",
+       "text": "Project page tells the job in 3 numbered steps under photos. Short, but no date, client or crane named.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_02_project_desktop.png"
+      },
+      {
+       "title": "Empty equipment page",
+       "text": "CC8800: big photo, one line of text, then 10 related cranes.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_04_equipment_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Brand expression",
+     "stickies": [
+      {
+       "title": "Red, white, black",
+       "text": "Red utility bar and logo, red photos of own equipment, dark textured footer. Brand is easy to recognise.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_01_home_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "UI consistency",
+     "stickies": [
+      {
+       "title": "Same shell everywhere",
+       "text": "Same header, footer and card style on home, project, contact and equipment pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_03_contact_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Interaction details",
+     "stickies": [
+      {
+       "title": "Map waits for cookies",
+       "text": "A large box beside the forms on Contact stays empty. It holds a Mapbox map that does not load until the visitor accepts cookies.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/contact/, checked 21 Oct"
+      },
+      {
+       "title": "Cookie banner",
+       "text": "Decline sits next to Accept in the same black button style; Preferences is outlined.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_01_home_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Motion and micro-interactions",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Static screenshots only.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Imagery and video",
+     "stickies": [
+      {
+       "title": "Real job photos",
+       "text": "Own crews and equipment, no stock. Some cards crop to sky with little crane in view.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_04_equipment_desktop.png"
+      },
+      {
+       "title": "Hero video not shown",
+       "text": "The hero is a YouTube background video. It did not load in our capture, so the screenshot shows a grey area.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.barnhartcrane.com/, checked 21 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Mobile",
+     "stickies": [
+      {
+       "title": "Fits the phone",
+       "text": "At phone width the pages fit the screen, with a menu button. The cookie banner covers the middle of the first screen.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_02_project_mobile.png"
+      },
+      {
+       "title": "Same on inner pages",
+       "text": "Project, contact and equipment pages also fit the phone screen.",
+       "colour": "yellow",
+       "support": "",
+       "source": "barnhart_02_project_mobile.png, barnhart_03_contact_mobile.png, barnhart_04_equipment_mobile.png"
+      }
+     ]
+    },
+    {
+     "row": "Overall perceived quality",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Solid, recognisable brand with real photos, but dated templates and thin detail pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "9. Questions after the analysis",
+   "rows": [
+    {
+     "row": "What does everyone already have, without which Mammoet would not be competitive?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Services before sectors in the menu. A quote within 1 to 2 clicks. A list of branches with phone numbers.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What does this competitor do especially well?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Local routing: branch and service ride into the quote form. Office finder with Find Me. A filterable on-site video library. Surplus with price and location.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What does the market solve poorly?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Projects by region, dated and filtered. Equipment pages with real specs. A named local person. Content for data centre and transformer moves.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Where can Mammoet create a better experience?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Take Barnhart's branch routing and add what it lacks: on each local page, local projects, local videos and a named expert, all feeding one pre-filled quote.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "For Houston and Western Canada rental, Barnhart is the bar: nearest branch, phone and quote in 2 clicks.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

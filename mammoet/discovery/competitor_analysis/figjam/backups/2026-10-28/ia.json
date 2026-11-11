@@ -1,0 +1,1114 @@
+{
+ "intro": "Two views of mammoet.com. As-is is what the site has today, from the menu and the /sitemap/ page, checked 22 Oct. To-be v0 is our first draft. Every item says where it comes from. We test the draft with you in session 2 on 29 Oct with a card sort, and the final sitemap follows on 2 Nov.",
+ "as_is": {
+  "menu": [
+   {
+    "label": "How we help",
+    "note": "9 sectors with 3 services each, 36 pages: oil and gas, offshore, onshore wind, offshore wind, civil engineering, ports and shipyards, mining and metals, power grid, nuclear power."
+   },
+   {
+    "label": "Case studies",
+    "note": "255 cases. Filters: sector, expertise, benefit and every country in the world."
+   },
+   {
+    "label": "Equipment",
+    "note": "58 pages: cranes, transport, special equipment. Filter by type only."
+   },
+   {
+    "label": "Resources",
+    "note": "14 articles and explainers, such as Piet explains skidding."
+   },
+   {
+    "label": "About us",
+    "note": "About Mammoet, Insights and news (252 news items), Careers, Core services (Heavy lifting, Heavy transport, Crane rental services, Industrial solutions), Safety first, Environment, Ethics and compliance, Mammoet Academy, Used Equipment for sale, Mammoet Store."
+   },
+   {
+    "label": "Get in touch",
+    "note": "Contact form: four choices, then channel, then service, sector and country. 6 clicks to a person."
+   }
+  ],
+  "hidden": [
+   {
+    "label": "Data centres",
+    "note": "/industrial-solutions/data-centers/ with 5 subpages. Not in the menu."
+   },
+   {
+    "label": "Country pages",
+    "note": "Australia, UAE and Taiwan, filed under /about-us/. Not in the menu."
+   },
+   {
+    "label": "Energy transition",
+    "note": "/energy-transition/. Not in the menu."
+   }
+  ],
+  "satellites": "Academy (academy.mammoet.com), Used equipment (usedequipment.mammoet.com), Store (store.mammoet.com), Careers (jobs.mammoet.com).",
+  "languages": "English and German.",
+  "source": "mammoet.com menu and /sitemap/, checked 22 Oct",
+  "problems": [
+   {
+    "text": "Core services, crane rental included, sit under About us.",
+    "pain": "Rental is hidden (Dana); The menu confuses (Pieter)",
+    "src": "Checked 22 Oct; Damira; Patricia's deck, p. 7"
+   },
+   {
+    "text": "The menu leads with 9 sectors. Data centres have a page, but no place in the menu.",
+    "pain": "No door for new sectors (Pieter)",
+    "src": "Checked 22 Oct; Jana"
+   },
+   {
+    "text": "Country pages exist for Australia, UAE and Taiwan, but they hide under About us.",
+    "pain": "Checking Mammoet is nearby (Pieter, Dana)",
+    "src": "Checked 22 Oct"
+   },
+   {
+    "text": "News, 252 items, sits under About us.",
+    "pain": "Proof is hard to find",
+    "src": "Checked 22 Oct; Damira"
+   },
+   {
+    "text": "Used equipment, Academy and Store sit at the bottom of About us.",
+    "pain": "Omar has no clear way in from mammoet.com",
+    "src": "Checked 22 Oct; Patricia's deck, p. 23"
+   }
+  ],
+  "tree": {
+   "root": "mammoet.com · about 650 pages · English and German",
+   "cols": [
+    {
+     "l": "How we help",
+     "bad": 1,
+     "k": [
+      "Oil and gas",
+      "Offshore",
+      "Onshore wind",
+      "Offshore wind",
+      "Civil engineering",
+      "Ports and shipyards",
+      "Mining and metals",
+      "Power grid",
+      "Nuclear power",
+      "Each sector: 3 services"
+     ],
+     "w": "Menu leads with sectors, not services"
+    },
+    {
+     "l": "Case studies (255)",
+     "bad": 1,
+     "k": [
+      "Filter: sector",
+      "Filter: expertise",
+      "Filter: benefit",
+      "!Filter: every country in the world"
+     ],
+     "w": "Netherlands + onshore wind = 0 cases"
+    },
+    {
+     "l": "Equipment (58)",
+     "bad": 1,
+     "k": [
+      "Cranes",
+      "Transport",
+      "Special equipment",
+      "!Filter by type only",
+      "!Used equipment block, far down the page"
+     ],
+     "w": "No capacity filter"
+    },
+    {
+     "l": "Resources (14)",
+     "k": [
+      "Articles",
+      "Piet explains videos"
+     ]
+    },
+    {
+     "l": "About us",
+     "bad": 1,
+     "k": [
+      "About Mammoet",
+      "Insights and news (252)",
+      "Careers ↗",
+      "!Core services, crane rental included",
+      "Safety first",
+      "Environment",
+      "Ethics and compliance",
+      "Mammoet Academy ↗",
+      "!Used Equipment ↗",
+      "Mammoet Store ↗"
+     ],
+     "w": "Core services and crane rental hide here. So does used equipment, and nothing says it is a separate site."
+    },
+    {
+     "l": "Get in touch",
+     "bad": 1,
+     "k": [
+      "A new or existing project",
+      "General inquiry",
+      "Nearest location",
+      "Careers"
+     ],
+     "w": "6 clicks to a person; no crane rental choice"
+    },
+    {
+     "l": "On the site, not in the menu",
+     "hidden": 1,
+     "k": [
+      "Data centres + 5 subpages",
+      "Country pages: Australia, UAE, Taiwan",
+      "Energy transition",
+      "Crane rental Canada Western"
+     ]
+    }
+   ],
+   "foot": "Separate sites: academy.mammoet.com, usedequipment.mammoet.com, store.mammoet.com, jobs.mammoet.com"
+  }
+ },
+ "to_be": {
+  "status": "Draft v0. Our proposal, to test in session 2.",
+  "top": [
+   {
+    "label": "Crane rental",
+    "children": "One rental page. The visitor picks a market, or we suggest it from their location: USA, Canada West, Canada Eastern, Netherlands, Belgium, Germany, Saudi Arabia. It shows the branch, its phone and a short quote request.",
+    "tag": "CLIENT",
+    "src": "Patricia: Do you want to rent a crane?; Patricia's deck, p. 6 and 8",
+    "fixes": "Rental is hidden; Nothing local on rental"
+   },
+   {
+    "label": "Project solutions",
+    "children": "Heavy lifting, Heavy transport, Industrial services. Entry by need: What do you need moved?",
+    "tag": "CLIENT",
+    "src": "Patricia: Do you need project support?; Patricia's deck, p. 10 and 12",
+    "fixes": "The menu confuses; Long way, in Mammoet's words"
+   },
+   {
+    "label": "Industries",
+    "children": "The 9 sectors plus data centres and other growth markets. Each page shows local cases and the local expert.",
+    "tag": "HYPOTHESIS",
+    "src": "Jana on growth markets; SHV annual report 2025",
+    "fixes": "No door for new sectors"
+   },
+   {
+    "label": "Equipment",
+    "children": "Fleet with key facts, filter by capacity, links to the cases where each machine worked. Link to Used equipment.",
+    "tag": "CLIENT",
+    "src": "Patricia's deck, p. 21",
+    "fixes": "Equipment pages are a brochure; No capacity filter"
+   },
+   {
+    "label": "Projects and stories",
+    "children": "Cases, news and social stories in one stream, filtered by sector and by countries that have cases.",
+    "tag": "HYPOTHESIS",
+    "src": "Damira on news; IA hypothesis H4",
+    "fixes": "Empty filters; Facts buried in text"
+   },
+   {
+    "label": "About",
+    "children": "About Mammoet, safety, sustainability, ethics, Financial information, careers.",
+    "tag": "CLIENT",
+    "src": "Patricia's deck, p. 14 and 16",
+    "fixes": "Search lands on About us; Nothing for investors"
+   },
+   {
+    "label": "Contact",
+    "children": "Starts with what you need, in plain words. Crane rental as its own short route to the branch.",
+    "tag": "CLIENT",
+    "src": "Patricia's deck, p. 23; Jana on the contact search",
+    "fixes": "No rental option; Enquiries land in info@"
+   }
+  ],
+  "utility": {
+   "label": "Utility bar",
+   "children": "Used equipment, Academy, Careers, Store, search, language.",
+   "tag": "CLIENT",
+   "src": "Patricia's deck, p. 23 (careers, store, used equipment); Academy added by us",
+   "fixes": "Omar has a clear way in"
+  },
+  "local": {
+   "label": "Local layer",
+   "children": "mammoet.com stays one site for all countries, with a suggested location that changes projects, contacts and phone numbers. Country pages only where a local team exists.",
+   "tag": "CLIENT",
+   "src": "Justin at the kickoff, 20:11 and 23:35",
+   "fixes": "Checking Mammoet is nearby"
+  },
+  "tree": {
+   "root": "mammoet.com · one site for all countries",
+   "util": "Utility bar: Used equipment ↗ · Academy ↗ · Careers ↗ · Store ↗ · Search · Language",
+   "cols": [
+    {
+     "l": "Crane rental",
+     "t": "CLIENT",
+     "k": [
+      "*One rental page: pick your market",
+      "*Markets: USA, Canada West, Canada Eastern, Netherlands, Belgium, Germany, Saudi Arabia",
+      "*Shows: nearest branch, phone, quote request"
+     ],
+     "f": "Rental is hidden; Nothing local on rental",
+     "h": "H1 H2",
+     "kh": {}
+    },
+    {
+     "l": "Project solutions",
+     "t": "CLIENT",
+     "k": [
+      "What do you need moved?",
+      "Heavy lifting",
+      "Heavy transport",
+      "Industrial services",
+      "Local expert on every page"
+     ],
+     "f": "The menu confuses; Long way, in Mammoet's words",
+     "kh": {
+      "Local expert on every page": "H3"
+     }
+    },
+    {
+     "l": "Industries",
+     "t": "HYPOTHESIS",
+     "k": [
+      "Oil and gas",
+      "Offshore",
+      "Onshore wind",
+      "Offshore wind",
+      "Civil engineering",
+      "Ports and shipyards",
+      "Mining and metals",
+      "Power grid",
+      "Nuclear power",
+      "+Data centres (moves in from hidden)"
+     ],
+     "f": "No door for new sectors",
+     "h": "H1",
+     "kh": {}
+    },
+    {
+     "l": "Equipment",
+     "t": "CLIENT",
+     "k": [
+      "Cranes",
+      "Transport",
+      "Special equipment",
+      "Filter by capacity",
+      "Linked to cases",
+      "Used equipment ↗"
+     ],
+     "f": "No capacity filter; Equipment pages are a brochure",
+     "kh": {
+      "Used equipment ↗": "H6"
+     },
+     "h": "H7"
+    },
+    {
+     "l": "Projects and stories",
+     "t": "HYPOTHESIS",
+     "k": [
+      "Cases (255)",
+      "News (252)",
+      "Stories and video",
+      "Filter: sector, countries with cases"
+     ],
+     "f": "Empty filters; Facts buried in text",
+     "h": "H4",
+     "kh": {
+      "Filter: sector, countries with cases": "H3"
+     }
+    },
+    {
+     "l": "About",
+     "t": "CLIENT",
+     "k": [
+      "About Mammoet",
+      "Safety",
+      "Sustainability",
+      "Ethics and compliance",
+      "Financial information",
+      "Careers ↗",
+      "Locations"
+     ],
+     "f": "Nothing for investors",
+     "kh": {}
+    },
+    {
+     "l": "Contact",
+     "t": "CLIENT",
+     "k": [
+      "What do you need?",
+      "Rent a crane → nearest branch",
+      "Project enquiry → right team",
+      "Find a location"
+     ],
+     "f": "No rental option; Enquiries land in info@",
+     "h": "H5",
+     "kh": {}
+    }
+   ],
+   "local": "Local layer: mammoet.com stays one site for all countries, with a suggested location that changes projects, contacts and phone numbers. Country pages only where a local team exists. (CLIENT: Justin at the kickoff)",
+   "root_h": "H1",
+   "util_h": "H6",
+   "local_h": "H2"
+  }
+ },
+ "flows": {
+  "intro": "Two key tasks, step by step. Today is checked on the live site. v0 is our proposal on top of the To-be menu, to test in session 2.",
+  "items": [
+   {
+    "name": "Dana rents a crane",
+    "today": {
+     "steps": [
+      "Home page",
+      "About us",
+      "Core services",
+      "Crane rental services",
+      "Scrolls halfway down to her country",
+      "Call, or Send an email"
+     ],
+     "clicks": "4 clicks and a long scroll",
+     "src": "mammoet.com, checked 22 Oct; Patricia's deck, p. 7"
+    },
+    "v0": {
+     "steps": [
+      "Home page: Crane rental",
+      "Her market, suggested from her location",
+      "Tap to call, or a short form sent to the branch"
+     ],
+     "clicks": "2 clicks",
+     "src": "Our proposal; Patricia's deck, p. 6 and 8"
+    }
+   },
+   {
+    "name": "Pieter sends a project enquiry",
+    "today": {
+     "steps": [
+      "Google: heavy lifting plus his country",
+      "Heavy lifting page, not about his country",
+      "Get in touch",
+      "A new or existing project",
+      "Email",
+      "Choose service, sector and country",
+      "Show me who to talk to",
+      "The form email lands in info@"
+     ],
+     "clicks": "6 clicks in the contact flow",
+     "src": "mammoet.com/contact, checked 22 Oct; Patricia's deck, p. 9"
+    },
+    "v0": {
+     "steps": [
+      "Google: heavy lifting plus his country",
+      "Project solutions page for his country, with the local expert",
+      "Describe your project in your own words",
+      "Sent to the right country and department, with a copy and a reply within 24 hours"
+     ],
+     "clicks": "1 click to the form",
+     "src": "Our proposal; Patricia's deck, p. 10 and 12"
+    }
+   }
+  ]
+ },
+ "hyp": [
+  {
+   "id": "H1",
+   "t": "Lead with what people need, sectors as a way in",
+   "think": "The main menu starts from what people come to do: rent a crane, get project support, see equipment, see projects. Sectors stay as a way in and as proof, but they don't lead.",
+   "why": "Patricia asks the site to start with: do you want to rent a crane? Do you need project support? Justin wants the site built around what customers are trying to achieve, not around Mammoet's internal service structure. Damira notes that core services sit under About us, which we confirmed on the site on 22 Oct.",
+   "open": "Jana asks for a way in for growth markets such as data centres, semiconductor fabs and hydrogen plants.",
+   "wrong": "Wrong if: your analytics show most visitors arrive on sector pages and enquire from there.",
+   "chg2": true
+  },
+  {
+   "id": "H2",
+   "t": "One site for all countries, with a suggested location",
+   "think": "mammoet.com stays one site for all countries, not a site per country. It suggests a location and lets the visitor confirm or change it. The location changes the projects, contacts and phone numbers they see. Country pages exist only where a local team works.",
+   "why": "At the kickoff Justin asked for preferred routing to the local office instead of landing pages per country, and said Mammoet does not want 150 countries (20:11, 23:35). Patricia said the Chile page brought form fills (22:28), and suggests the site asks: we assume you are in the Netherlands, is this correct?",
+   "wrong": "Wrong if: you want separate sites for each market.",
+   "chg2": true
+  },
+  {
+   "id": "H3",
+   "t": "Every case leads to a local contact",
+   "think": "Cases can be filtered by the countries that actually have cases. Every case and service page shows who to contact for that service and country.",
+   "why": "Justin wants visitors to see local projects and have a clear route to the right people. Damira asks to link projects to services, equipment and regions. Our checks on 22 and 23 Oct: the country filter lists every country in the world, none of the 12 case pages we opened has a contact block, and none of the 27 service pages shows cases.",
+   "wrong": "Wrong if: your local teams don't want enquiries from the website.",
+   "chg2": true
+  },
+  {
+   "id": "H4",
+   "t": "One stream for projects, news and stories",
+   "think": "Cases, project news and social posts sit together in Projects and stories, tagged the same way, instead of news hidden under About us.",
+   "why": "Damira: project news is buried under News, which itself sits under About us, and it should connect to industries, services and regions. David: Mammoet publishes almost every day, and that content should reach the site.",
+   "wrong": "Wrong if: your PR team needs a separate newsroom.",
+   "chg2": true
+  },
+  {
+   "id": "H5",
+   "t": "A short way to the right person",
+   "think": "Contact starts with what you need, in plain words. Crane rental gets its own short route. The visitor reaches a person in 2 or 3 steps, and the request goes to the right country and department.",
+   "why": "Patricia: you reach the contact section and still need a lot of clicking, and project enquiries land in info@ (deck, p. 9). Jana: today the visitor must already know whether they need crane lifting or heavy lifting. Our check on 20 and 22 Oct: 5 to 6 steps, and no crane rental option. Patricia's target: a copy of the request and a follow-up within 24 hours.",
+   "wrong": "We check it with: your analytics and Hotjar data from 3 Nov.",
+   "chg2": true
+  },
+  {
+   "id": "H6",
+   "t": "Used equipment and Academy stay separate, with clear links from mammoet.com",
+   "think": "Both keep their own sites and their own navigation. mammoet.com links to them clearly from the Equipment section and from the top bar, marked as separate sites.",
+   "why": "Patricia puts these after the main questions, a bit smaller: do you want to explore our used equipment offer? Do you want a job? Do you want to shop? Her deck asks for buttons to used equipment, careers and the store (p. 23). Today the used equipment link sits under About us and far down the Equipment page (checked 23 Oct). The scope gives each of the three sites its own theme and navigation.",
+   "wrong": "We settle it with: your Used Equipment and Academy teams on 27 and 28 Oct.",
+   "chg2": true
+  },
+  {
+   "id": "H7",
+   "t": "Equipment pages work as proof",
+   "think": "Each equipment page shows its key facts at the top, such as max capacity, and links to the cases where it worked. The fleet can be filtered by capacity.",
+   "why": "Patricia's deck asks for key facts and links to case studies and industries on each piece of equipment (p. 21). Damira asks for filtering by type, capacity and application. Today max capacity sits only inside the description text, and equipment pages link to no cases (checked 23 Oct).",
+   "wrong": "Wrong if: your analytics show visitors rarely open equipment pages before they enquire.",
+   "chg2": true
+  }
+ ],
+ "deep": {
+  "title": "Inside the key sections",
+  "intro": "The sitemap shows where pages sit. This shows what is inside the six sections our journeys depend on: what each page holds, what is broken today, and what the visitor can do next. Blue: on the site today, checked 23 Oct. Red frame: on the site today, and it breaks. Orange: our proposal.",
+  "cols": [
+   "Section",
+   "List: filters",
+   "Card in the list",
+   "Detail page",
+   "Next step"
+  ],
+  "lanes": [
+   {
+    "h": "Projects and stories · for Pieter",
+    "b": "H3 H4",
+    "cols": [
+     [],
+     [
+      [
+       "chk",
+       "Sector"
+      ],
+      [
+       "chk",
+       "Expertise"
+      ],
+      [
+       "chk",
+       "Benefit"
+      ],
+      [
+       "bad",
+       "Country: every country in the world, many return zero cases"
+      ],
+      [
+       "hyp",
+       "Country: only countries that have cases"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Title"
+      ],
+      [
+       "chk",
+       "Country"
+      ],
+      [
+       "chk",
+       "Sector"
+      ],
+      [
+       "chk",
+       "Expertise"
+      ],
+      [
+       "hyp",
+       "Key fact: weight or size"
+      ],
+      [
+       "hyp",
+       "Equipment used"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Tags: sector, expertise, benefit, location"
+      ],
+      [
+       "bad",
+       "Long story text: facts sit in the middle"
+      ],
+      [
+       "chk",
+       "Related case studies"
+      ],
+      [
+       "hyp",
+       "Fact header: weight, time, equipment"
+      ],
+      [
+       "hyp",
+       "Equipment used, linked to its page (today 1 of 12 cases)"
+      ],
+      [
+       "hyp",
+       "Video, where there is one"
+      ],
+      [
+       "hyp",
+       "Local expert for this service and country"
+      ]
+     ],
+     [
+      [
+       "bad",
+       "No contact block on case pages (12 of 12 checked)"
+      ],
+      [
+       "hyp",
+       "Talk to the local expert"
+      ],
+      [
+       "hyp",
+       "Send a project brief"
+      ],
+      [
+       "hyp",
+       "Download the facts as a PDF to forward"
+      ]
+     ]
+    ]
+   },
+   {
+    "h": "Equipment · for Dana and Omar",
+    "b": "H6",
+    "cols": [
+     [],
+     [
+      [
+       "chk",
+       "Type: cranes, transport, special equipment"
+      ],
+      [
+       "hyp",
+       "Capacity in tonnes"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Name, such as AC 500-2"
+      ],
+      [
+       "chk",
+       "Type, such as all terrain cranes"
+      ],
+      [
+       "hyp",
+       "Max capacity"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Description"
+      ],
+      [
+       "bad",
+       "Max capacity only inside the description text"
+      ],
+      [
+       "chk",
+       "Datasheet download"
+      ],
+      [
+       "hyp",
+       "Key facts at the top: type, max capacity"
+      ],
+      [
+       "hyp",
+       "Where it worked: linked cases"
+      ],
+      [
+       "hyp",
+       "Rental markets that have it"
+      ]
+     ],
+     [
+      [
+       "bad",
+       "Generic contact block: four choices"
+      ],
+      [
+       "bad",
+       "Used equipment block far down the list page"
+      ],
+      [
+       "hyp",
+       "Request a quote for this machine"
+      ],
+      [
+       "hyp",
+       "Rent it: nearest branch"
+      ],
+      [
+       "hyp",
+       "Used equipment ↗ separate site; the block moves higher"
+      ]
+     ]
+    ]
+   },
+   {
+    "h": "Crane rental · for Dana",
+    "b": "H2 H5",
+    "cols": [
+     [
+      [
+       "bad",
+       "Today under About us, then Core services"
+      ]
+     ],
+     [
+      [
+       "bad",
+       "7 markets, halfway down the page"
+      ],
+      [
+       "chk",
+       "USA, Canada (2), Netherlands, Belgium, Germany, Saudi Arabia"
+      ],
+      [
+       "hyp",
+       "Her market suggested from her location"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Market name and phone number"
+      ],
+      [
+       "hyp",
+       "Branch address"
+      ]
+     ],
+     [
+      [
+       "hyp",
+       "One rental page: pick your market, see the branch, phone and quote request"
+      ],
+      [
+       "hyp",
+       "Local rental projects"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Call"
+      ],
+      [
+       "chk",
+       "Send an e-mail; Germany links to its own rental site"
+      ],
+      [
+       "hyp",
+       "Tap to call on mobile"
+      ],
+      [
+       "hyp",
+       "Short quote form, sent to the branch"
+      ]
+     ]
+    ]
+   }
+  ],
+  "src": "Sources: mammoet.com menu, cases, case page (Saudi Aramco turnaround), equipment list, AC 500-2 page, crane rental, all 9 sector pages and all 27 service pages, 12 case pages and About us, all checked 23 Oct; contact flow checked 20 and 22 Oct. Proposals come from the draft user profiles and journeys, Patricia's deck p. 9, 12, 21 and 23, and hypotheses H1 to H7. We test them with you in session 2 on 29 Oct.",
+  "lanes2_cols": [
+   "Section",
+   "Entry page",
+   "Level 2",
+   "Level 3",
+   "Next step"
+  ],
+  "lanes2": [
+   {
+    "h": "Industries · for Pieter",
+    "b": "H1",
+    "cols": [
+     [
+      [
+       "bad",
+       "How we help: 9 sectors, no data centres"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Sector page: hero and Get in touch (same on all 9)"
+      ],
+      [
+       "chk",
+       "3 services for the sector"
+      ],
+      [
+       "chk",
+       "Video"
+      ],
+      [
+       "chk",
+       "Related case studies: carousel of 5"
+      ],
+      [
+       "chk",
+       "Equipment teaser"
+      ],
+      [
+       "hyp",
+       "Cases from the visitor's region first"
+      ],
+      [
+       "hyp",
+       "Local expert for this sector"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Service page: text and video"
+      ],
+      [
+       "chk",
+       "Links to the other services in the sector"
+      ],
+      [
+       "bad",
+       "No case studies on service pages (27 of 27)"
+      ],
+      [
+       "hyp",
+       "Cases for this service"
+      ],
+      [
+       "chk",
+       "Links to the equipment used (24 of 27 pages)"
+      ]
+     ],
+     [
+      [
+       "hyp",
+       "New sectors get their own page: data centres first"
+      ]
+     ],
+     [
+      [
+       "bad",
+       "Generic contact block: four choices"
+      ],
+      [
+       "hyp",
+       "Talk to the sector expert in your region"
+      ],
+      [
+       "hyp",
+       "Send a project brief, sector filled in"
+      ]
+     ]
+    ]
+   },
+   {
+    "h": "Contact · for everyone",
+    "b": "H5",
+    "cols": [
+     [
+      [
+       "bad",
+       "Get in touch: no crane rental choice"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "4 choices: project, inquiry, location, careers"
+      ],
+      [
+       "hyp",
+       "What do you need? Rent a crane, or a project"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Channel: phone, email, LinkedIn, WhatsApp"
+      ],
+      [
+       "bad",
+       "Service list in Mammoet terms, no not sure option"
+      ],
+      [
+       "bad",
+       "Data centres missing from the sector list"
+      ],
+      [
+       "hyp",
+       "Describe the job in your own words"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Named local people, reply within 24 hours"
+      ],
+      [
+       "hyp",
+       "Rental: straight to the nearest branch"
+      ]
+     ],
+     [
+      [
+       "bad",
+       "The form email lands in info@"
+      ],
+      [
+       "hyp",
+       "Routed to the right team, copy to the sender"
+      ]
+     ]
+    ]
+   },
+   {
+    "h": "About · for Claire",
+    "b": "",
+    "cols": [
+     [
+      [
+       "chk",
+       "About us, in the About us menu group"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "History, board, purpose and values"
+      ],
+      [
+       "chk",
+       "Local presence: Australia, Taiwan, UAE"
+      ],
+      [
+       "bad",
+       "No financial information"
+      ]
+     ],
+     [
+      [
+       "hyp",
+       "Financial information: governance, ESG, safety"
+      ],
+      [
+       "hyp",
+       "Link to the SHV annual report"
+      ]
+     ],
+     [
+      [
+       "chk",
+       "Safety first, Environment, Ethics and compliance"
+      ]
+     ],
+     [
+      [
+       "hyp",
+       "Download a report"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ "how": {
+  "title": "How the site works",
+  "chg2": true,
+  "intro": "The sitemap shows where pages sit. This shows how people move: the ways to get around, the tags that tie content together, and which page links to which. Teal: you asked for it (CLIENT). Blue: what the site does today (CHECKED). Orange: our hypothesis.",
+  "nav": [
+   [
+    "CLIENT",
+    "Top bar",
+    "Used equipment, Academy, Careers, Store, search, language.",
+    "Patricia, marketing feedback; Patricia's deck, p. 23",
+    "H6"
+   ],
+   [
+    "HYPOTHESIS",
+    "Main menu, 7 items",
+    "Starts from what the visitor needs: Crane rental, Project solutions, Industries, Equipment, Projects and stories, About, Contact.",
+    "See the sitemap to-be",
+    "H1"
+   ],
+   [
+    "CLIENT",
+    "Location layer",
+    "A suggested location the visitor can confirm or change. It sets contacts, phones and the projects shown.",
+    "Justin at the kickoff, 20:11 and 23:35; Patricia, marketing feedback",
+    "H2"
+   ],
+   [
+    "HYPOTHESIS",
+    "Links inside pages",
+    "Case, equipment, sector and local expert link to each other.",
+    "Patricia's deck, p. 21; Damira, marketing feedback",
+    "H3 H7"
+   ],
+   [
+    "HYPOTHESIS",
+    "Search",
+    "Search across projects, services, equipment, industries and locations, with filters.",
+    "Damira, marketing feedback",
+    ""
+   ],
+   [
+    "CLIENT",
+    "Contact by need",
+    "Starts with what you need: rent a crane, or a project.",
+    "Patricia, marketing feedback; Patricia's deck, p. 9 and 10",
+    "H5"
+   ]
+  ],
+  "tags": [
+   [
+    "CHECKED",
+    "Sector",
+    "9 sectors today, plus data centres.",
+    "Case filter on mammoet.com, checked 22 Oct"
+   ],
+   [
+    "CHECKED",
+    "Service",
+    "Heavy lifting, heavy transport, industrial services, crane rental.",
+    "Case filter Expertise on mammoet.com, checked 22 Oct"
+   ],
+   [
+    "HYPOTHESIS",
+    "Country or market",
+    "Only countries that have cases or a local team.",
+    "Today the filter lists every country in the world (checked 22 Oct)"
+   ],
+   [
+    "CLIENT",
+    "Equipment type and capacity",
+    "Cranes, transport, special equipment; capacity in tonnes.",
+    "Patricia's deck, p. 21; Damira, marketing feedback"
+   ]
+  ],
+  "tags_note": "One set of tags on cases, equipment, industry and service pages, so every page can pull in the right proof.",
+  "pages": [
+   [
+    "HYPOTHESIS",
+    "Home page",
+    "Starts from needs and shows proof near the visitor.",
+    [
+     [
+      "Crane rental page",
+      "rent a crane"
+     ],
+     [
+      "Service page",
+      "need a project"
+     ],
+     [
+      "Industry page",
+      "my sector"
+     ],
+     [
+      "Equipment page",
+      "see equipment"
+     ]
+    ]
+   ],
+   [
+    "CLIENT",
+    "Crane rental page",
+    "The visitor picks a market or gets it suggested; each market has its own address. Branch, phone, quote request.",
+    [
+     [
+      "Call the branch",
+      "tap to call"
+     ],
+     [
+      "Short quote form",
+      "sent to that branch"
+     ]
+    ]
+   ],
+   [
+    "CLIENT",
+    "Service page",
+    "Heavy lifting, heavy transport, industrial services. Links to the equipment used (24 of 27 pages do today).",
+    [
+     [
+      "Local expert",
+      "who to call"
+     ],
+     [
+      "Cases for this service",
+      "proof"
+     ]
+    ]
+   ],
+   [
+    "HYPOTHESIS",
+    "Industry page",
+    "Local cases and the local expert for the sector.",
+    [
+     [
+      "Case page",
+      "cases in my sector and region"
+     ],
+     [
+      "Local expert",
+      "who to call"
+     ]
+    ]
+   ],
+   [
+    "CLIENT",
+    "Equipment page",
+    "Key facts at the top, such as max capacity.",
+    [
+     [
+      "Case page",
+      "where it worked"
+     ],
+     [
+      "Used equipment, separate site",
+      "buy used"
+     ]
+    ]
+   ],
+   [
+    "HYPOTHESIS",
+    "Case page",
+    "Facts first: weight, time, equipment.",
+    [
+     [
+      "Equipment page",
+      "equipment used"
+     ],
+     [
+      "Local expert",
+      "talk to the expert"
+     ]
+    ]
+   ],
+   [
+    "CLIENT",
+    "Local expert",
+    "Name, photo, phone for this service and country.",
+    [
+     [
+      "Contact form",
+      "filled in with service, sector and country"
+     ]
+    ]
+   ]
+  ],
+  "src": "Sources: Patricia's deck (pages named), the marketing team's feedback, the kickoff transcript, and our checks of mammoet.com on 22 and 23 Oct. Nothing here is checked with users yet: we test it with you in session 2 on 29 Oct."
+ }
+}

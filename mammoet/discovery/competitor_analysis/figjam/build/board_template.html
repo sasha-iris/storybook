@@ -1,0 +1,487 @@
+<title>Mammoet Discovery Boards</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a working desk. Sticky tabs on top, one board at a time, rows as label + sticky grid, copy buttons everywhere. */
+:root{
+  --bg:#eef0f1; --panel:#ffffff; --ink:#1d2326; --muted:#5d686e; --line:#d5dadd;
+  --sticky:#ffe28a; --sticky-ink:#2a2410; --role:#ffc9a8; --role-ink:#3a1d0c; --new:#cdeccd; --new-ink:#173b1d; --new-line:#2e7d3a; --goal:#bfe3fb; --pain:#ffd9b0; --problem:#ffb9ae; --improve:#bfeec6; --value:#c6e2ff; --p0:#e8f8ea; --stick-ink:#1d2326; --grey:#e3e6e8; --note:#ffffff; --note-line:#c9cfd2;
+  --accent:#1f5f8b; --accent-ink:#ffffff;
+  --good:#2f7d4f; --warn:#b26b00; --bad:#b3362e; --none:#7a8489;
+  --s0:#f3d6d3; --s1:#f6e6c4; --s2:#d9ecd9; --s3:#b9dfc4;
+  --display:"Archivo Narrow","Arial Narrow",Arial,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#15191b; --panel:#1e2427; --ink:#e7ebed; --muted:#9aa5ab; --line:#323a3e;
+  --sticky:#5c4c16; --sticky-ink:#fbefc4; --role:#6b3a22; --role-ink:#ffe0cc; --new:#1f3d24; --new-ink:#d6f2d8; --new-line:#3f9a4c; --goal:#1f3d52; --pain:#53391d; --problem:#5a2620; --improve:#1f4a2a; --value:#22395a; --p0:#1b2a1f; --stick-ink:#eef2f4; --grey:#2c3336; --note:#262d31; --note-line:#3d474c;
+  --accent:#7fb6dc; --accent-ink:#0f1a22;
+  --good:#7fcf9c; --warn:#f0b35a; --bad:#f08a80; --none:#9aa5ab;
+  --s0:#4a2a27; --s1:#4a3d22; --s2:#24402c; --s3:#2c5a3a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#15191b; --panel:#1e2427; --ink:#e7ebed; --muted:#9aa5ab; --line:#323a3e;
+  --sticky:#5c4c16; --sticky-ink:#fbefc4; --role:#6b3a22; --role-ink:#ffe0cc; --new:#1f3d24; --new-ink:#d6f2d8; --new-line:#3f9a4c; --goal:#1f3d52; --pain:#53391d; --problem:#5a2620; --improve:#1f4a2a; --value:#22395a; --p0:#1b2a1f; --stick-ink:#eef2f4; --grey:#2c3336; --note:#262d31; --note-line:#3d474c;
+  --accent:#7fb6dc; --accent-ink:#0f1a22;
+  --good:#7fcf9c; --warn:#f0b35a; --bad:#f08a80; --none:#9aa5ab;
+  --s0:#4a2a27; --s1:#4a3d22; --s2:#24402c; --s3:#2c5a3a; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
+header.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:14px}
+h1{font:700 2rem/1.1 var(--display);letter-spacing:.01em;margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:4px 0 0;max-width:62ch}
+.opts{display:flex;gap:10px;align-items:center;font-size:.85rem;color:var(--muted)}
+.opts label{display:flex;gap:6px;align-items:center;cursor:pointer}
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding-block:8px;border-bottom:1px solid var(--line);margin-bottom:18px}
+nav.tabs button{font:600 .95rem var(--display);letter-spacing:.03em;text-transform:uppercase;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:7px 12px;border-radius:6px;cursor:pointer;white-space:nowrap}
+nav.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;margin-bottom:16px}
+@media (max-width:760px){.head{grid-template-columns:1fr}}
+.head h2{font:700 1.7rem/1.1 var(--display);margin:0 0 4px}
+.kicker{font:500 .72rem var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.head p{margin:8px 0 0}
+.head a{color:var(--accent);word-break:break-all}
+.scores{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:6px}
+.sc{display:flex;justify-content:space-between;gap:6px;font:500 .78rem var(--mono);padding:5px 8px;border-radius:4px;background:var(--note);border:1px solid var(--note-line)}
+.sc b{font-variant-numeric:tabular-nums}
+.v0{background:var(--s0)}.v1{background:var(--s1)}.v2{background:var(--s2)}.v3{background:var(--s3)}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.jump a{font:500 .8rem var(--mono);color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:3px 8px;background:var(--panel)}
+.jump a:hover{color:var(--ink)}
+section.block{margin-bottom:22px}
+.bhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);padding:9px 14px;border-radius:8px 8px 0 0}
+.bhead h3{font:600 1.15rem var(--display);letter-spacing:.03em;margin:0}
+.rows{border:1px solid var(--line);border-top:0;border-radius:0 0 8px 8px;background:var(--panel)}
+.row{display:grid;grid-template-columns:210px minmax(0,1fr);border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+@media (max-width:760px){.row{grid-template-columns:1fr}}
+.rl{padding:12px 14px;background:color-mix(in srgb,var(--bg) 60%,var(--panel));display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.rl strong{font:600 .98rem/1.25 var(--display);letter-spacing:.02em}
+.shots{font:400 .7rem/1.4 var(--mono);color:var(--muted);word-break:break-all}
+.grid{padding:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;min-width:0}
+.st{position:relative;border-radius:3px;padding:10px 11px 9px;display:flex;flex-direction:column;gap:6px;min-width:0;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.st.yellow{background:var(--sticky);color:var(--sticky-ink)}
+.st.role{background:var(--role);color:var(--role-ink)}
+.st.isnew{background:var(--new);color:var(--new-ink);outline:2px solid var(--new-line)}
+.newtag{align-self:stretch;font:700 .74rem var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:3px 6px;border-radius:3px;background:var(--new-line);color:#fff}
+.st.goal{background:var(--goal);color:var(--stick-ink)}.st.pain{background:var(--pain);color:var(--stick-ink)}.st.problem{background:var(--problem);color:var(--stick-ink)}.st.improve{background:var(--improve);color:var(--stick-ink)}.st.value{background:var(--value);color:var(--stick-ink)}
+.pv-src{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:14px;margin-bottom:22px}@media(max-width:760px){.pv-src{grid-template-columns:1fr}}
+.doclist{margin:8px 0 0;padding-left:18px;font-size:.88rem}.stats{display:flex;flex-direction:column;gap:8px;margin-top:8px}.stat{display:flex;justify-content:space-between;gap:12px;font-size:.88rem;border-bottom:1px solid var(--line);padding-bottom:6px}.stat a{color:var(--accent);white-space:nowrap}
+.ws{display:inline-block;font:700 .7rem/1 var(--body);letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:10px;margin-left:10px;vertical-align:middle}
+.ws.on{background:#b3f4ef;color:#0b5c56}.ws.off{background:#e6e6e6;color:#5e5e5e}
+.wsnote{margin:0 0 12px;color:var(--muted);font-size:.9rem;max-width:80ch}
+.jr{margin-bottom:40px}.jr h2{margin:0 0 4px}.jr .scn{color:var(--muted);margin:0 0 4px}.jr .drf{color:var(--muted);font-style:italic;margin:0 0 10px}
+.jrt{display:grid;grid-template-columns:150px repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.jrt .hd{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.jrt .sg{font-weight:600;padding:10px 0;border-top:1px solid var(--line)}
+.jr .cl{padding:10px;border-radius:6px;font-size:.88rem;line-height:1.45;background:var(--card)}
+.jr .cl.pp{background:#ffd3a8;color:#3a2410}
+.jr .tg{display:block;margin-top:6px;font:700 .68rem/1.2 var(--body);letter-spacing:.04em}
+.jr .tg.CLIENT{color:#0b5c56}.jr .tg.CHECKED{color:#124a8a}.jr .tg.RESEARCH{color:#4b2d8f}.jr .tg.HYPOTHESIS{color:#8a4508}
+.jrw{overflow-x:auto;margin-top:10px}.jrh{display:grid;gap:8px;min-width:min-content}.jrh .rl{font-size:.75rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding-top:10px}.jrh .sg{font-weight:600;padding:6px 0;border-bottom:2px solid var(--line)}
+.sg .sgs{display:block;font-weight:400;font-size:.8rem;color:var(--muted);margin-top:2px}
+.jcell .st{height:100%;margin:0}
+.jrm{margin-top:10px;padding:10px 12px;border-radius:6px;background:#ffd3a8;color:#3a2410;font-weight:600}
+@media (max-width:760px){.jrt{grid-template-columns:minmax(0,1fr)}.jrt .hd{display:none}}
+.flw{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0}.fs{padding:6px 10px;border-radius:6px;font-size:.85rem;line-height:1.3}.fs.td{background:#ffb8a8;color:#3a1a12}.fs.v0{background:#b3efbd;color:#123a1c}.fa{color:var(--muted)}
+.hb{display:inline-block;background:#d96a0b;color:#fff;font:700 .68rem/1 var(--body);padding:3px 6px;border-radius:6px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.hyps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 22px}.hyp{background:#ffd3a8;color:#3a2410;border-radius:6px;padding:14px;font-size:.85rem;line-height:1.4}.hyp h3{margin:0 0 8px;font-size:1rem}.hyp p{margin:0 0 8px}.hyp .w{color:#6b3a10}
+@media (max-width:900px){.hyps{grid-template-columns:minmax(0,1fr)}}
+
+.dp{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px;margin:0 0 22px}.dp h2{margin:0 0 4px}
+.dpl{display:grid;grid-template-columns:200px repeat(4,minmax(0,1fr));gap:10px;padding:16px 0;border-top:1px solid var(--line)}.dph{font:600 .78rem/1.2 var(--body);color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.dpc{display:flex;flex-direction:column;gap:6px}.dpc div{border-radius:7px;padding:6px 8px;font-size:.8rem;line-height:1.3;color:#1e1e1e}
+.dpc .chk{background:#c6e2ff;border:1.5px solid #7aa7d6}.dpc .hyp{background:#ffd3a8;border:1.5px dashed #d98a4a}.dpc .bad{background:#fff;border:2.5px solid #d93a2b}
+.dpc .hd{background:#1e1e1e;color:#fff;font-weight:700;font-size:.9rem;padding:10px}
+@media (max-width:900px){.dpl{grid-template-columns:minmax(0,1fr)}}
+.chgr{outline:5px solid #ff1a1a!important;outline-offset:3px;position:relative}.chgr::before{content:"CHANGED 23 OCT";position:absolute;top:-15px;right:4px;background:#ff1a1a;color:#fff;font:700 .64rem/1 var(--body);padding:3px 6px;border-radius:3px;z-index:3}
+.chg2{outline:5px solid #13a538!important;outline-offset:3px;position:relative}.chg2::before{content:"CHANGE NOW";position:absolute;top:-15px;right:4px;background:#13a538;color:#fff;font:700 .64rem/1 var(--body);padding:3px 6px;border-radius:3px;z-index:3}
+.how{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px;margin:0 0 22px}.how h2{margin:0 0 4px}.how h3{margin:18px 0 8px;font-size:1.05rem}
+.howgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.howc{border-radius:8px;padding:10px 12px;font-size:.84rem;line-height:1.35;color:#1e1e1e}
+.howc b{display:block;font-size:.92rem;margin-bottom:3px}.howc .src{display:block;margin-top:6px;color:#555}
+.howc.CLIENT{background:#b3f4ef}.howc.CHECKED{background:#c6e2ff}.howc.HYPOTHESIS{background:#ffd3a8}
+.howlinks{margin:8px 0 0;padding:0;list-style:none}.howlinks li{margin:3px 0}.howlinks li::before{content:"→ ";font-weight:700}
+@media (max-width:900px){.howgrid{grid-template-columns:minmax(0,1fr)}}
+.tree{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 18px 22px;margin:0 0 22px}.tree h2{margin:0 0 4px}
+.tw{overflow-x:auto;padding-bottom:6px}.tin{min-width:980px}
+.troot{display:flex;justify-content:center;gap:16px;align-items:center;position:relative}
+.trn{background:#1e1e1e;color:#fff;padding:12px 22px;border-radius:8px;font-weight:600;position:relative}.trn::after{content:"";position:absolute;left:50%;top:100%;height:22px;border-left:2px solid #8a8a8a}
+.tut{background:#b3f4ef;color:#0b2e2b;padding:10px 14px;border-radius:8px;font-size:.8rem;margin:0 0 14px;text-align:center}
+.tcols{display:flex;gap:12px;margin-top:22px}
+.tc{flex:1 1 0;min-width:0;position:relative;padding-top:22px}.tcols{gap:10px}
+.tc::before{content:"";position:absolute;top:0;left:-6px;right:-6px;border-top:2px solid #8a8a8a}.tc:first-child::before{left:50%}.tc:last-child::before{right:50%}
+.tc::after{content:"";position:absolute;top:0;left:50%;height:22px;border-left:2px solid #8a8a8a}
+.th{border:2px solid #5e5e5e;border-radius:10px;padding:10px 8px;text-align:center;font-weight:700;font-size:.9rem;background:#fff;color:#1e1e1e}
+.th.CLIENT{background:#b3f4ef}.th.HYPOTHESIS{background:#ffd3a8}.th.bad{border-color:#d93a2b;background:#fff}.th.hid{border:2px dashed #d93a2b;background:#fff}
+.tk{margin:8px 0 0 12px;display:flex;flex-direction:column;gap:6px}
+.tk div{border:1.5px solid #c8c8c8;border-radius:8px;padding:6px 8px;font-size:.78rem;line-height:1.25;text-align:center;background:#fff;color:#1e1e1e}
+.tk div.bad{border-color:#d93a2b}.tk div.hid{border:1.5px dashed #d93a2b}.tk div.new{border:1.5px dashed #8a8a8a}
+.tw2{color:#c4281b;font-size:.75rem;font-weight:600;margin:8px 0 0 12px}.tf{color:#0b5c56;font-size:.75rem;font-weight:600;margin:8px 0 0 12px}
+.tlocal{margin-top:18px;background:#b3f4ef;border:2px solid #5e5e5e;border-radius:10px;padding:12px;text-align:center;font-size:.85rem;color:#0b2e2b}
+.tfoot{margin-top:16px;font-size:.8rem;color:var(--muted)}
+.iagrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.iacol{display:flex;flex-direction:column;gap:8px;min-width:0}.iacol h2{margin:0}.iacol h4{margin:14px 0 2px}
+.iacol .tg{display:block;margin-top:6px;font:700 .68rem/1.2 var(--body);letter-spacing:.04em}.iacol .tg.CLIENT{color:#0b5c56}.iacol .tg.HYPOTHESIS{color:#8a4508}
+@media (max-width:760px){.iagrid{grid-template-columns:minmax(0,1fr)}}
+.persona{margin-bottom:40px}
+.pcard{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px 24px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;margin-bottom:18px}
+@media(max-width:760px){.pcard{grid-template-columns:1fr}}
+.pc-left{display:flex;flex-direction:column;gap:12px}
+.avatar{aspect-ratio:3/4;max-width:100%;border-radius:6px;background:linear-gradient(160deg,var(--accent),var(--ink));color:var(--bg);display:grid;place-items:center;font:700 4rem var(--display)}
+.avatar.mid{aspect-ratio:1;width:96px;font-size:2.4rem;justify-self:center;align-self:center}
+.pquote{margin:0;padding:14px;border-radius:6px;background:var(--goal);color:var(--stick-ink);font:italic 600 1rem/1.4 var(--body)}
+.pname{font:700 2.6rem/1 var(--display);margin:4px 0 10px}
+.pfields{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 14px;margin:0 0 12px}.pfields dt{font-weight:600}.pfields dd{margin:0}
+@media(max-width:560px){.pfields{grid-template-columns:1fr}}
+.ptag{margin:-4px 0 12px;font:600 1.05rem/1.35 var(--body);color:var(--muted)}
+.evl{margin:0;padding-left:18px}.evl li{margin-bottom:4px}
+.pvalue{color:var(--bad);font-weight:600}
+.pc-about{grid-column:1/-1;max-width:72ch}.pc-about h3{font:600 1.3rem var(--display);margin:0 0 6px}.pc-about p{margin:0 0 8px}
+.p0{background:var(--p0)}.p0in{padding:14px}.p0in h4,.two h4,.quad h4{font:600 1.05rem var(--display);margin:6px 0}
+.g4{padding:6px 0 12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0}.two>div{padding:12px;border-right:1px solid var(--line)}@media(max-width:760px){.two{grid-template-columns:1fr}}
+.piv{padding:12px;display:flex;flex-direction:column;gap:10px}
+.pivhead,.pivrow{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr) 28px minmax(0,1fr);align-items:stretch;gap:6px}
+.pivhead{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;font:600 1.05rem var(--display)}.pivhead em{display:block;font:400 .72rem var(--mono);color:var(--muted);font-style:normal}
+.arr{font-style:normal;align-self:center;text-align:center;color:var(--muted);font-size:1.3rem}
+@media(max-width:760px){.pivrow{grid-template-columns:1fr}.arr{transform:rotate(90deg)}.pivhead{display:none}}
+.emp{display:grid;grid-template-columns:1fr 1fr;gap:0;position:relative}.quad{padding:12px;border:1px solid var(--line)}
+.emp .avatar.mid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 4px var(--panel)}
+@media(max-width:760px){.emp{grid-template-columns:1fr}.emp .avatar.mid{display:none}}
+.st.grey{background:var(--grey);color:var(--ink);border:1px dashed var(--note-line)}
+.st.white{background:var(--note);border:1px solid var(--note-line);color:var(--ink)}
+.st .t{font-weight:600;font-size:.88rem;line-height:1.3}
+.st .x{font-size:.86rem;line-height:1.45;white-space:pre-line}
+.for{align-self:stretch;font:700 .82rem var(--display);text-transform:uppercase;letter-spacing:.06em;padding:4px 8px;border-radius:3px;color:#fff;background:#6b4fa0}
+.for.dana{background:#1f6f8b}.for.pieter{background:#8b3a1f}.for.both{background:#4d5a63}
+.sup{align-self:flex-start;font:600 .74rem var(--mono);text-transform:uppercase;letter-spacing:.05em;padding:2px 6px;border-radius:3px;border:1px solid currentColor}
+.sup.well{color:var(--good)}.sup.poorly{color:var(--warn)}.sup.not{color:var(--bad)}.sup.nc{color:var(--none)}
+.src{font:400 .68rem/1.35 var(--mono);opacity:.75;word-break:break-word}
+.cp{font:500 .72rem var(--mono);border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:4px;padding:3px 8px;cursor:pointer;white-space:nowrap}
+.bhead .cp{background:transparent;color:var(--bg);border-color:color-mix(in srgb,var(--bg) 45%,transparent)}
+.st .cp{align-self:flex-end;margin-top:auto;background:transparent;border-color:color-mix(in srgb,currentColor 35%,transparent);color:inherit}
+.st .cp,.rl .cp,.bhead .cp,.shot .cp,.pc-left .cp,.pc-right .cp,.pc-about .cp,.head .cp,.card .cp{opacity:0;transition:opacity .15s}
+.st:hover .cp,.rl:hover .cp,.bhead:hover .cp,.shot:hover .cp,.pcard:hover .cp,.head:hover .cp,.card:hover .cp,.cp:focus-visible,.cp.ok{opacity:1}
+@media (hover:none){.cp{opacity:1!important}}
+.cp.ok{border-color:var(--good);color:var(--good)}
+table.hm{border-collapse:collapse;width:100%;font-size:.85rem}
+.hmwrap{overflow-x:auto}
+table.hm th,table.hm td{border:1px solid var(--line);padding:6px 8px;text-align:center}
+table.hm th:first-child,table.hm td:first-child{text-align:left;white-space:nowrap}
+table.hm thead th{font:500 .72rem var(--mono);color:var(--muted);vertical-align:bottom}
+table.hm td{font-variant-numeric:tabular-nums;font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.lg{font:500 .78rem var(--mono);padding:3px 8px;border-radius:4px;border:1px solid var(--line)}
+.dots{display:inline-flex;gap:4px}.dots i{width:10px;height:10px;border-radius:50%;border:1px solid var(--muted);display:inline-block}.dots i.on{background:var(--accent);border-color:var(--accent)}
+table.tov tr.prop td{background:color-mix(in srgb,var(--accent) 12%,var(--panel))}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:10px}
+.tier{display:flex;flex-direction:column;gap:6px;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--note)}
+.tier strong{font:600 1rem/1.2 var(--display);letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font:500 .78rem var(--body);padding:2px 8px;border-radius:999px;background:var(--sticky);color:var(--sticky-ink)}
+.chip.me{background:var(--accent);color:var(--accent-ink);font-weight:600}
+.bar{display:inline-flex;gap:2px;vertical-align:middle;margin-right:6px}.bar i{width:8px;height:12px;border-radius:2px;background:var(--line);display:inline-block}.bar i.on{background:var(--accent)}
+table.seg td,table.seg th{text-align:left;vertical-align:top;font-weight:400}
+table.seg td{min-width:140px}
+.regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:10px}
+.region{padding:10px 12px;border-left:3px solid var(--accent);background:var(--note);border-radius:0 6px 6px 0}
+.region strong{font:600 1rem var(--display)}.region p{margin:4px 0 0;font-size:.86rem}
+.shots-row{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;align-items:start}
+.shot{margin:0;display:flex;flex-direction:column;gap:6px;min-width:0}
+.shot a{display:block;max-height:340px;overflow:hidden;border:1px solid var(--line);border-radius:4px;background:var(--note)}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{font:400 .72rem var(--mono);color:var(--muted)}
+.shot .cp{align-self:flex-start}
+.howto{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:16px}
+.howto p{margin:0}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;font:500 .85rem var(--body)}
+textarea.fallback{position:fixed;left:-9999px;top:0}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Mammoet Discovery Boards</h1>
+      
+    </div>
+    
+  </header>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Boards"></nav>
+  <main id="view"></main>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const DATA = __DATA__;
+const $ = (s, el=document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const withSrc = () => $("#withsrc").checked;
+const store = [];  // copy texts by id
+
+function stickyText(s){
+  const parts = [];
+  if (s.for) parts.push("For " + s.for);
+  if (s.title) parts.push(s.title);
+  if (s.text) parts.push(s.text);
+  if (s.support) parts.push(s.support.toUpperCase());
+  
+  return parts.join("\n");
+}
+function rowText(r){ return [r.row, ...r.stickies.map(stickyText)].join("\n\n"); }
+function blockText(b){ return [b.block.toUpperCase(), ...(b.note ? [b.note] : []), ...b.rows.map(rowText)].join("\n\n----\n\n"); }
+
+function reg(fn){ store.push(fn); return store.length - 1; }
+function supClass(s){ s=(s||"").toLowerCase(); return s.startsWith("well")?"well":s.startsWith("poorly")?"poorly":s.startsWith("not checked")?"nc":s.startsWith("not")?"not":""; }
+
+function renderSticky(s){
+  const id = reg(() => stickyText(s));
+  const sup = s.support ? `<span class="sup ${supClass(s.support)}">${esc(s.support)}</span>` : "";
+  return `<div class="st ${s.chg ? "chg " : ""}${s.chg2 ? "chg2 " : ""}${s.chgr ? "chgr " : ""}${["white","role","goal","pain","problem","improve","value","grey"].includes(s.colour) ? s.colour : "yellow"}">
+    ${s.for ? `<span class="for ${s.for==="Dana"?"dana":s.for==="Pieter"?"pieter":"both"}">For ${esc(s.for)}</span>` : ""}
+    ${s.title ? `<div class="t">${esc(s.title)}</div>` : ""}
+    <div class="x">${esc(s.text)}</div>${sup}
+    ${s.source ? `<div class="src">${esc(s.source)}</div>` : ""}
+    <button class="cp" data-copy="${id}" type="button">Copy</button></div>`;
+}
+function shotLabel(n){ if (DATA.caps && DATA.caps[n]) return DATA.caps[n]; return n.replace(/\.(png|jpg)$/,"").replace(/^[a-z_]+?_(\d\d)_/,"$1 ").replace(/_/g," "); }
+function renderShot(n){
+  const src = DATA.shots[n]; if (!src) return "";
+  return `<figure class="shot"><a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="Screenshot ${esc(shotLabel(n))}" loading="lazy"></a>
+    <figcaption>${esc(shotLabel(n))}</figcaption><button class="cp" type="button" data-img="${esc(src)}">Copy image</button></figure>`;
+}
+function renderRow(r){
+  const id = reg(() => rowText(r));
+  const shots = "";
+  return `<div class="row"><div class="rl"><strong>${esc(r.row)}</strong>${shots}
+    <button class="cp" data-copy="${id}" type="button">Copy row</button></div>
+    <div class="grid">${r.stickies.map(renderSticky).join("")}${(r.screenshots||[]).length ? `<div class="shots-row">${[...new Set(r.screenshots)].map(renderShot).join("")}</div>` : ""}</div></div>`;
+}
+function renderBlock(b, i, key){
+  const id = reg(() => blockText(b));
+  return `<section class="block" id="${key}-b${i}"><div class="bhead"><h3 class="${b.chg_note ? "chg" : ""}">${esc(b.block)}</h3>
+    <button class="cp" data-copy="${id}" type="button">Copy block</button></div>${b.note ? `<p class="sub${b.chg_note ? " chg" : ""}${b.chg2_note ? " chg2" : ""}" style="margin:${b.chg_note ? "18px 0 16px" : "0 0 12px"}">${esc(b.note)}</p>` : ""}
+    <div class="rows">${b.rows.map(renderRow).join("")}</div></section>`;
+}
+function scoreChip(k, v){
+  const cls = v === null || v === undefined ? "" : "v" + v;
+  return `<div class="sc ${cls}"><span>${esc(k)}</span><b>${v === null || v === undefined ? "-" : v}</b></div>`;
+}
+function renderBoard(b){
+  const whyId = reg(() => b.why_chosen);
+  const blocks = b.blocks.map((bl, i) => renderBlock(bl, i, b.key)).join("");
+  const jump = b.blocks.map((bl, i) => `<a href="#${b.key}-b${i}">${esc(bl.block)}</a>`).join("");
+  return `<div class="head"><div class="card"><div class="kicker">${esc(b.type)}</div><h2>${esc(b.company)}</h2>
+      <a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.url)}</a>
+      <p><strong>Why we chose it.</strong> ${esc(b.why_chosen)}</p>
+      <p class="src">${esc(b.checked)}</p>
+      <p><button class="cp" data-copy="${whyId}" type="button">Copy why</button></p></div>
+    <div class="card"><div class="kicker">Scores, 0 to 3</div><div class="scores" style="margin-top:8px">
+      ${Object.entries(b.scores).map(([k,v]) => scoreChip(k,v)).join("")}</div></div></div>
+    <div class="jump">${jump}<a href="#${b.key}-gallery">All screenshots</a></div>${blocks}
+    <section class="block" id="${b.key}-gallery"><div class="bhead"><h3>All screenshots</h3></div>
+    <div class="rows"><div class="shots-row" style="padding:12px">${(b.gallery||[]).map(renderShot).join("")}</div></div></section>`;
+}
+function renderIndustry(){
+  const I = DATA.ind;
+  const tiers = `<div class="card" style="margin-bottom:16px"><div class="kicker">Who wins the work</div>
+    <div class="tiers">${I.tiers.map(t => `<div class="tier"><strong>${esc(t.name)}</strong><span class="src">${esc(t.note)}</span>
+      <div class="chips">${t.items.map(x => `<span class="chip${x==="Mammoet"?" me":""}">${esc(x)}</span>`).join("")}</div></div>`).join("")}</div></div>`;
+  const bar = l => `<span class="bar" aria-label="${l} of 4">${[1,2,3,4].map(i => `<i class="${i<=l?"on":""}"></i>`).join("")}</span>`;
+  const seg = `<div class="card" style="margin-bottom:16px"><div class="kicker">Segments</div><p class="sub" style="margin-top:16px">${esc(I.seg_note||"")}</p>
+    <div class="hmwrap" style="margin-top:10px"><table class="hm seg"><thead><tr><th>Segment</th><th>Demand level (our estimate from the sources)</th><th>What gets moved</th><th>Mammoet proof</th><th>Who else wins</th><th>For the site (our hypothesis)</th></tr></thead><tbody>
+    ${I.segments.map(s => `<tr><td><strong>${esc(s.name)}</strong></td><td>${bar(s.level)} ${esc(s.demand)}</td><td>${esc(s.moved)}</td><td>${esc(s.mammoet)}</td><td>${esc(s.rivals)}</td><td>${esc(s.site)}</td></tr>`).join("")}
+    </tbody></table></div></div>`;
+  const reg = `<div class="card" style="margin-bottom:16px"><div class="kicker">Regions</div>
+    <div class="regions">${I.regions.map(r => `<div class="region"><strong>${esc(r.name)}</strong><p>${esc(r.why)}</p><p class="src">Rivals: ${esc(r.rivals)}</p></div>`).join("")}</div></div>`;
+  const head = I.title ? `<div class="card" style="margin-bottom:16px"><h2 style="margin:0">${esc(I.title)}</h2>${I.legend ? `<p class="sub">${esc(I.legend)}</p>` : ""}</div>` : "";
+  const pre = I.blocks.slice(0, 1).map((b, i) => renderBlock(b, i, "ind")).join("");
+  const tocItems = [[I.blocks[0].block,"ind-b0"],["Segments","ind-seg"]].concat(I.blocks.slice(1).map((x,i)=>[x.block,"ind-b"+(i+1)]));
+  const toc = `<div class="card" style="margin:0 0 16px"><div class="kicker">This page in ${tocItems.length} parts</div><ol style="margin:8px 0 0;padding-left:20px;columns:2;column-gap:32px">${tocItems.map(([t,id]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join("")}</ol></div>`;
+  return head + toc + pre + seg.replace('<div class="card"', '<div class="card" id="ind-seg"') + I.blocks.slice(1).map((b, i) => renderBlock(b, i + 1, "ind")).join("") ;
+}
+function renderJourneys(){
+  const J = DATA.jr; const src = a => a[1] + (a[2] ? ", " + a[2] : "");
+  const one = j => { const n = j.stages.length;
+    const row = (label, cells) => `<div class="rl">${label}</div>${cells}`;
+    const cell = (cls, text, s, c) => `<div class="jcell">${pst("", text, cls, s, c)}</div>`; const ch = (st, k) => (st.chg2 || []).includes(k);
+    return `<section class="jr" id="jr-${j.key}"><h2>${esc(j.name)}</h2><p class="scn">${esc(j.scenario)} <span class="src">${esc(j.scenario_src)}</span></p>${j.draft ? `<p class="drf">${esc(j.draft)}</p>` : ""}
+    <div class="jrw"><div class="jrh" style="grid-template-columns:130px repeat(${n},minmax(200px,1fr))">
+    ${row("", j.stages.map((s,i) => `<div class="sg">${i+1}. ${esc(s.stage)}${s.sub ? `<span class="sgs">${esc(s.sub)}</span>` : ""}</div>`).join(""))}
+    ${j.stages[0].doing ? row("Doing", j.stages.map(s => cell("role", s.doing[0], src(s.doing), ch(s,"doing"))).join("")) : ""}
+    ${j.stages[0].question ? row("Question", j.stages.map(s => cell("goal", s.question[0], src(s.question))).join("")) : ""}
+    ${row("Touchpoints", j.stages.map(s => cell("white", s.touch[0], src(s.touch), ch(s,"touch"))).join(""))}
+    ${row("Today on the site", j.stages.map(s => cell(s.today[1]==="HYPOTHESIS" ? "grey" : "problem", s.today[0], src(s.today), ch(s,"today"))).join(""))}
+    ${j.stages[0].pain ? row("Pain", j.stages.map(s => cell("pain", s.pain[0], s.pain[2])).join("")) : ""}
+    ${row("Our proposal", j.stages.map(s => cell("improve", s.proposal, s.proposal_src || "HYPOTHESIS, to confirm", ch(s,"proposal"))).join(""))}
+    ${j.stages.some(s => s.backstage) ? row("Backstage at Mammoet", j.stages.map(s => s.backstage ? cell("value", s.backstage[0], src(s.backstage), ch(s,"backstage")) : `<div class="jcell"></div>`).join("")) : ""}
+    </div></div><div class="jrm">Moment that matters: ${esc(j.moment)} <span style="font-weight:400;opacity:.8">HYPOTHESIS</span></div></section>`; };
+  const nav = `<div class="jump">${J.journeys.map(j => `<a href="#jr-${j.key}">${esc(j.name)}</a>`).join("")}</div>`;
+  const legend = `<p class="sub" style="margin:0 0 14px">Doing and Question: what the person does and asks. White: touchpoints. Red: what happens on the site today, with its source; grey when it is our guess. Pain: the matching pains from the profile. Green: our proposal, to confirm. Blue: what happens inside Mammoet at that moment.</p>`;
+  return `<p class="sub" style="margin-bottom:8px">${esc(J.intro)}</p>` + legend + nav + J.journeys.map(one).join("");
+}
+function renderTree(T, asis){
+  const kid = k => { let c = "", t = k; if (k[0]==="!") { c="bad"; t=k.slice(1); } if (t[0]==="*") { c+=" chg2"; t=t.slice(1); } else if (k[0]==="+") { c="new"; t=k.slice(1); } if (asis && T.cols && false) {} return `<div class="${c}">${esc(t)}${KH[k] ? `<span class="hb">${esc(KH[k])}</span>` : ""}</div>`; };
+  let KH = {};
+  const cols = T.cols.map(c => {
+    KH = c.kh || {};
+    const hc = c.t ? c.t : c.hidden ? "hid" : c.bad ? "bad" : "";
+    const ks = c.k.map(k => c.hidden ? `<div class="hid">${esc(k)}</div>` : kid(k)).join("");
+    return `<div class="tc"><div class="th ${hc}${c.chg2 ? " chg2" : ""}">${esc(c.l)}${c.h ? `<span class="hb">${esc(c.h)}</span>` : ""}</div><div class="tk">${ks}</div>${c.w ? `<div class="tw2${c.wchg ? " chg" : ""}">⚠ ${esc(c.w)}</div>` : ""}${c.f ? `<div class="tf">Fixes: ${esc(c.f)}</div>` : ""}${c.src ? `<div class="tf">Source: ${esc(c.src)}</div>` : ""}</div>`;
+  }).join("");
+  return `<div class="tw"><div class="tin">${T.util ? `<div class="tut">${esc(T.util)}${T.util_h ? `<span class="hb">${esc(T.util_h)}</span>` : ""}</div>` : ""}<div class="troot"><div class="trn${T.root_chg2 ? " chg2" : ""}">${esc(T.root)}${T.root_h ? `<span class="hb">${esc(T.root_h)}</span>` : ""}</div></div><div class="tcols">${cols}</div>${T.local ? `<div class="tlocal${T.local_chg2 ? " chg2" : ""}">${esc(T.local)}${T.local_h ? `<span class="hb">${esc(T.local_h)}</span>` : ""}</div>` : ""}${T.foot ? `<div class="tfoot${T.foot_chg2 ? " chg2" : ""}">${esc(T.foot)}</div>` : ""}</div></div>`;
+}
+function renderIA(){
+  const A = DATA.ia; const tag = (k, s) => `<span class="tg ${k}">${esc(k)}${s ? " · " + esc(s) : ""}</span>`;
+  const asis = `<div class="iacol"><h2>As-is</h2><p class="src">${esc(A.as_is.source)}</p>
+    <h4>Main menu</h4>${A.as_is.menu.map(m => `<div class="st white"><div class="t">${esc(m.label)}</div><div class="x">${esc(m.note)}</div></div>`).join("")}
+    <h4>On the site, but not in the menu</h4>${A.as_is.hidden.map(m => `<div class="st grey"><div class="t">${esc(m.label)}</div><div class="x">${esc(m.note)}</div></div>`).join("")}
+    <p class="sub"><b>Other sites:</b> ${esc(A.as_is.satellites)} <b>Languages:</b> ${esc(A.as_is.languages)}</p>
+    <h4>What breaks</h4>${A.as_is.problems.map(p => `<div class="st problem"><div class="x">${esc(p.text)}</div><div class="src">Pain: ${esc(p.pain)}</div><div class="src">${esc(p.src)}</div></div>`).join("")}</div>`;
+  const node = n => `<div class="st improve${n.chg2 ? " chg2" : ""}"><div class="t">${esc(n.label)}</div><div class="x">${esc(n.children)}</div><div class="src">Fixes: ${esc(n.fixes)}</div>${tag(n.tag, n.src)}</div>`;
+  const tobe = `<div class="iacol"><h2>To-be v2</h2><p class="src">${esc(A.to_be.status)}</p>
+    <h4>Main menu, ${A.to_be.top.length} items</h4>${A.to_be.top.map(node).join("")}
+    <h4>Around the menu</h4>${node(A.to_be.utility)}${node(A.to_be.local)}${(A.to_be.around || []).map(node).join("")}</div>`;
+  const F = A.flows; const chain = (f, cls) => `<div class="flw">${f.steps.map((s,i) => `<span class="fs ${cls}">${esc(s)}</span>${i < f.steps.length-1 ? '<span class="fa">→</span>' : ""}`).join("")}</div><p class="src">${esc(f.clicks)} · ${esc(f.src)}</p>`;
+  const flows = F ? `<h2 style="margin:32px 0 6px">User flows: today and v0</h2><p class="sub" style="margin:0 0 12px">${esc(F.intro)}</p>${F.items.map(it => `<div class="card" style="margin-bottom:14px"><h3 style="margin:0 0 10px">${esc(it.name)}</h3><div class="kicker">Today</div>${chain(it.today,"td")}<div class="kicker" style="margin-top:10px">v0, our proposal (hypothesis)</div>${chain(it.v0,"v0")}</div>`).join("")}` : "";
+  const hyps = A.hyp ? `<h2 id="ia-hyp" style="margin:0 0 6px">Initial IA hypotheses</h2><p class="sub" style="margin:0 0 12px">What we believe about the structure before we test it. Each one says why we think so and what would prove us wrong. The labels H1 to H7 on the sitemap and in Inside the key sections show where each one applies. We tested them with you in session 2 on 29 Oct.</p><div class="hyps">${A.hyp.map(x => `<div class="hyp${x.chg ? " chg" : ""}${x.chg2 ? " chg2" : ""}"><h3>${esc(x.id)}. ${esc(x.t)}</h3><p><b>We think:</b> ${esc(x.think)}</p><p><b>Why:</b> ${esc(x.why)}</p>${x.open ? `<p><b>Open:</b> ${esc(x.open)}</p>` : ""}${x.since ? `<p><b>Since the sessions:</b> ${esc(x.since)}</p>` : ""}<p class="w">${esc(x.wrong)}</p>${x.where ? `<p><b>Where:</b> ${esc(x.where)}</p>` : ""}</div>`).join("")}</div>` : "";
+  const trees = hyps + `<div class="tree" id="ia-asis"><h2>Sitemap as-is: mammoet.com today</h2><p class="sub" style="margin:0 0 14px">From the main menu and the /sitemap/ page, checked 22 Oct. Red outline: where it breaks. Dashed: on the site, but not in the menu.</p>${renderTree(A.as_is.tree, true)}</div>
+    <div class="tree" id="ia-tobe"><h2>Sitemap to-be v2: mammoet.com</h2><p class="sub" style="margin:0 0 14px">Updated with Working session 2 on 29 Oct. Teal: you asked for it (CLIENT). Orange: our hypothesis. Under each item: the pain it fixes.</p>${renderTree(A.to_be.tree, false)}</div>`
+    + [["ia-ue", A.to_be_ue], ["ia-academy", A.to_be_academy]].filter(x => x[1]).map(([id, S]) => `<div class="tree${S.chg2 ? " chg2" : ""}" id="${id}"><h2>${esc(S.title)}</h2><p class="sub" style="margin:0 0 14px">${esc(S.intro)}</p>${renderTree(S.tree, false)}</div>`).join("");
+  const DP = A.deep; const deep = DP ? `<div class="dp" id="ia-inside"><h2>${esc(DP.title)}</h2><p class="sub" style="margin:0 0 10px">${esc(DP.intro)}</p>
+    <div class="dpl" style="border-top:0;padding-top:0">${DP.cols.map(c => `<div class="dph">${esc(c)}</div>`).join("")}</div>
+    ${DP.lanes.map(L => `<div class="dpl">${L.cols.map((col,i) => `<div class="dpc">${i===0 ? `<div class="hd">${esc(L.h)}<span class="hb">${esc(L.b)}</span></div>` : ""}${col.map(([k,t]) => `<div class="${k}">${esc(t)}</div>`).join("")}</div>`).join("")}</div>`).join("")}
+    ${DP.lanes2 ? `<div class="dpl" style="margin-top:14px">${DP.lanes2_cols.map(c => `<div class="dph">${esc(c)}</div>`).join("")}</div>${DP.lanes2.map(L => `<div class="dpl">${L.cols.map((col,i) => `<div class="dpc">${i===0 ? `<div class="hd">${esc(L.h)}${L.b ? `<span class="hb">${esc(L.b)}</span>` : ""}</div>` : ""}${col.map(([k,t]) => `<div class="${k}">${esc(t)}</div>`).join("")}</div>`).join("")}</div>`).join("")}` : ""}
+    <p class="src" style="margin-top:10px">${esc(DP.src)}</p></div>` : "";
+  const HW = A.how; const how = HW ? `<div id="ia-how" class="how${HW.chg2 ? " chg2" : ""}"><h2>${esc(HW.title)}</h2><p class="sub" style="margin:0 0 6px">${esc(HW.intro)}</p>
+    <h3>1. Ways to get around</h3><div class="howgrid">${HW.nav.map(([t,n,d,src,hh]) => `<div class="howc ${t}"><b>${esc(n)}${hh ? `<span class="hb">${esc(hh)}</span>` : ""}</b>${esc(d)}<span class="src">${esc(t)} · ${esc(src)}</span></div>`).join("")}</div>
+    <h3>2. Tags that tie content together</h3><p class="sub" style="margin:0 0 8px">${esc(HW.tags_note)}</p><div class="howgrid">${HW.tags.map(([t,n,d,src]) => `<div class="howc ${t}"><b>${esc(n)}</b>${esc(d)}<span class="src">${esc(t)} · ${esc(src)}</span></div>`).join("")}</div>
+    <h3>3. Page types and how they link</h3><p class="sub" style="margin:0 0 8px">Each page ends in one next step. Arrows are the links we propose.</p><div class="howgrid">${HW.pages.map(([t,n,d,links]) => `<div class="howc ${t}"><b>${esc(n)}</b>${esc(d)}<ul class="howlinks">${links.map(([to,why]) => `<li>${esc(to)}: ${esc(why)}</li>`).join("")}</ul></div>`).join("")}</div>
+    <p class="src" style="margin-top:12px">${esc(HW.src)}</p></div>` : "";
+  const toc = `<div class="card" style="margin:0 0 18px"><h2 style="margin:0 0 6px">Information architecture</h2><p class="sub" style="margin:0 0 10px">Seven parts. Together they show which pages exist, how people move between them, what sits inside the key sections, and why we propose this.</p><ol style="margin:0;padding-left:20px;columns:2;column-gap:32px"><li><a href="#ia-hyp">Initial IA hypotheses H1 to H7: why</a></li><li><a href="#ia-asis">Sitemap as-is: the site today</a></li><li><a href="#ia-tobe">Sitemap to-be v2: where pages sit</a></li><li><a href="#ia-ue">Sitemap to-be: Used Equipment site</a></li><li><a href="#ia-academy">Sitemap to-be: Academy site</a></li><li><a href="#ia-how">How the site works: navigation, tags, page types and links</a></li><li><a href="#ia-inside">Inside the key sections: filters, cards, detail pages, next steps</a></li></ol></div>`;
+  return toc + `<p class="sub" style="margin-bottom:14px">${esc(A.intro)}</p>` + trees + how + deep + flows + `<h2 style="margin:32px 0 10px">Details and sources</h2><div class="iagrid">${asis}${tobe}</div>`;
+}
+function renderTov(){
+  const T = DATA.tov;
+  const head = `<tr><th>Voice</th>${T.axes.map(a => `<th>${esc(a)}</th>`).join("")}</tr>`;
+  const dots = v => `<span class="dots" aria-label="${v} of 5">${[1,2,3,4,5].map(i => `<i class="${i===v?"on":""}"></i>`).join("")}</span>`;
+  const body = T.map.map(m => `<tr class="${m.name.startsWith("Proposed")?"prop":""}"><td>${esc(m.name)}</td>${m.v.map(v => `<td>${dots(v)}</td>`).join("")}</tr>`).join("");
+  const map = `<div class="card" style="margin-bottom:16px"><div class="kicker">Voice map</div>
+    <div class="hmwrap" style="margin-top:10px"><table class="hm tov"><thead>${head}</thead><tbody>${body}</tbody></table></div>
+    <p class="src" style="margin-top:8px">${esc(T.map_note)}</p></div>`;
+  return map + T.blocks.map((b, i) => renderBlock(b, i, "tov")).join("");
+}
+function pst(title, text, cls, src, chg){ return renderSticky({title, text, colour: cls, support: "", source: src || "", chg2: !!chg}); }
+function renderPersonasV2(){
+  const P = DATA.pv2;
+  const src = `<div class="pv-src">
+    <div class="card"><div class="kicker">Documents the draft profiles are based on</div><ul class="doclist">${P.sources.docs.map(d => typeof d === "string" ? `<li>${esc(d)}</li>` : `<li>${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.t)}</a>` : esc(d.t)}</li>`).join("")}</ul></div>
+    <div class="card"><div class="kicker">Statistics</div><div class="stats">${P.sources.stats.map(s => `<div class="stat"><span>${esc(s.text)}</span>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.src)}</a>` : `<span class="src">${esc(s.src)}</span>`}</div>`).join("")}</div></div></div>`;
+  const one = p => {
+    const card = `<div class="pcard">
+      <div class="pc-left"><div class="avatar" aria-hidden="true">${esc(p.name[0])}</div>${p.tagline ? `<div class="pquote" style="font-style:normal"><div class="kicker" style="margin-bottom:6px">In short</div>${esc(p.tagline)}</div>` : ""}</div>
+      <div class="pc-right"><div class="kicker">${esc(p.label)} · ${esc(p.priority)} draft profile<span class="ws on">Workshop 26 Oct: right, not quite, missing</span></div><h2 class="pname">${esc(p.name)}</h2>
+        <dl class="pfields">${p.fields.map(([k,v,s]) => { const c = (p.chg2_fields||[]).includes(k); return `<dt${c ? ' style="margin-top:18px"' : ""}>${esc(k)}</dt><dd${c ? ' class="chg2" style="margin-top:18px"' : ""}>${esc(v)}${s ? ` <span class="src">${esc(s)}</span>` : ""}</dd>`; }).join("")}
+        ${(() => { const c = (p.chg2_fields||[]).includes("Value for Mammoet"); return `<dt${c ? ' style="margin-top:18px"' : ""}>Value for Mammoet</dt><dd class="pvalue${c ? " chg2" : ""}"${c ? ' style="margin-top:18px"' : ""}>${esc(p.value)} <span class="src">${esc(p.value_src)}</span></dd>`; })()}
+        ${(p.touchpoints||[]).length ? `<dt>Touchpoints</dt><dd><ul class="evl">${p.touchpoints.map(x => `<li>${esc(x[0])} <span class="src">${esc(x[1])}</span></li>`).join("")}</ul></dd>` : ""}
+        ${(p.evidence||[]).length ? `<dt>Market evidence</dt><dd><ul class="evl">${p.evidence.map(x => `<li${x.chg2 ? ' class="chg2" style="margin:20px 0 8px"' : ""}>${esc(x.text)} <span class="src">${esc(x.src)}</span></li>`).join("")}</ul></dd>` : ""}</dl>
+        <button class="cp" type="button" data-copy="${reg(() => p.label + "\n" + p.name + "\n" + p.fields.map(([k,v]) => k + ": " + v).join("\n") + "\nValue for Mammoet: " + p.value)}">Copy card</button></div>
+      <div class="pc-about"><h3>More about ${esc(p.name)}</h3>${p.about.map(x => `<p>${esc(x)}</p>`).join("")}
+        <p class="src">Devices: ${esc(p.devices)}</p>
+        <button class="cp" type="button" data-copy="${reg(() => p.about.join("\n\n"))}">Copy text</button></div></div>`;
+    const prio = `<section class="block"><div class="bhead"><h3>Priority goals and pains<span class="ws on">Workshop 26 Oct: +1 stamps</span></h3></div><p class="wsnote">What this profile wants to do, and what stops them today. On the workshop board each card is a sticky. Each person puts +1 stamps on the cards, in two rounds: 5 stamps for goals, then 5 for pains. The three cards with the most stamps in each round become priority 0 and feed the menu and the home page in session 2.</p>
+      <div class="rows p0"><div class="p0in"><h4>Goals</h4><div class="grid g4">${p.priority_goals.map(g => pst(g.title, g.text, "goal")).join("")}</div>
+      <h4>Pains</h4><div class="grid g4">${p.priority_pains.map(g => pst(g.title, g.text, "pain", g.src, g.chg2)).join("")}</div></div></div></section>`;
+    const piv = `<section class="block"><div class="bhead"><h3>Problems → Improvements → Value<span class="ws off">Not on the workshop board</span></h3></div><p class="wsnote">Our proposals. They stay here as reference and come back in session 2, once the +1 stamps show which problems matter most.</p><div class="rows piv">
+      <div class="pivhead"><span>Problem today<em>from client feedback and our site checks</em></span><span>What we change<em>our proposal, to confirm; from the best competitor patterns</em></span><span>Why it matters<em>and how we measure it</em></span></div>
+      ${p.problems.map(x => `<div class="pivrow">${pst("", x.problem, "problem", x.psrc, false)}<i class="arr" aria-hidden="true">→</i>${pst("", x.improve, "improve", x.isrc, x.chg2)}<i class="arr" aria-hidden="true">→</i>${pst("Why", x.value, "value", "", false)}</div>`).join("")}</div></section>`;
+    return `<section class="persona" id="pv-${p.key}">${card}${prio}${piv}${p.note ? `<p class="sub">${esc(p.note)}</p>` : ""}</section>`;
+  };
+  const about = DATA.personas.find(x => x.name === "About this set");
+  const aboutHtml = about ? renderBlock({block: "About this set", rows: about.rows}, 0, "pabout") : "";
+  const nav = `<div class="jump">${P.personas.map(p => `<a href="#pv-${p.key}">${esc(p.name)}, ${esc(p.label)}</a>`).join("")}</div>`;
+  return src + aboutHtml + nav + P.personas.map(one).join("");
+}
+function renderPersonas(){
+  return DATA.personas.map((p, i) => renderBlock({block: p.name, rows: p.rows}, i, "personas")).join("");
+}
+function renderOverview(){
+  const whyId = reg(() => "Why these five\n" + DATA.why);
+  const keys = Object.keys(DATA.mammoet);
+  const rows = [["Mammoet (today)", DATA.mammoet], ...DATA.boards.map(b => [b.company, b.scores])];
+  const table = `<div class="hmwrap"><table class="hm"><thead><tr><th>Site</th>${keys.map(k => `<th>${esc(k)}</th>`).join("")}</tr></thead><tbody>
+    ${rows.map(([n, s]) => `<tr><td>${esc(n)}</td>${keys.map(k => { const v = s[k]; return `<td class="${v===null||v===undefined?"":"v"+v}">${v===null||v===undefined?"-":v}</td>`; }).join("")}</tr>`).join("")}
+    </tbody></table></div>`;
+  return `<div class="card" style="margin-bottom:16px"><div class="kicker">Why these five</div>
+      <div class="grid" style="padding:10px 0 0"><div class="st white"><div class="t">Why these five</div><div class="x">${esc(DATA.why)}</div>
+      <button class="cp" data-copy="${whyId}" type="button">Copy</button></div></div></div>
+    ${(() => { const I = DATA.ind; return `<div class="card" style="margin-bottom:16px"><div class="kicker">Who wins the work</div>
+    <div class="tiers">${I.tiers.map(t => `<div class="tier"><strong>${esc(t.name)}</strong><span class="src">${esc(t.note)}</span>
+      <div class="chips">${t.items.map(x => `<span class="chip${x==="Mammoet"?" me":""}">${esc(x)}</span>`).join("")}</div></div>`).join("")}</div></div>
+    <div class="card" style="margin-bottom:16px"><div class="kicker">How the industry research shaped this list</div>
+      <div class="grid" style="padding:10px 0 0">${I.shaped.map(renderSticky).join("")}</div></div>`; })()}
+    <div class="card"><div class="kicker">Competitor benchmark: scores side by side, 0 absent to 3 best in class. "-" means not checked.</div>
+      <div class="legend"><span class="lg v0">0 Missing</span><span class="lg v1">1 Basic, weak</span><span class="lg v2">2 Good</span><span class="lg v3">3 Best in class</span></div>
+      <div style="margin-top:10px">${table}</div>
+      <p class="src" style="margin-top:10px">Not scored yet: amount of text per page, how often the homepage changes, campaign pages, mobile speed and SEO. Visual quality and mobile are described on each board instead.</p></div>
+    <div class="card" style="margin-top:16px"><div class="kicker">Notes for the table</div>
+      <div class="grid" style="padding:10px 0 0">${DATA.notes.map(renderSticky).join("")}</div></div>
+    <div class="card" style="margin-top:16px"><div class="kicker">What each point means and where it comes from</div>
+      <div class="grid" style="padding:10px 0 0">${DATA.criteria.map(renderSticky).join("")}</div></div>
+`;
+}
+
+const TABS = [{key:"industry", label:"Industry"}, {key:"personas", label:"Draft user profiles"}, {key:"journeys", label:"Journeys"}, {key:"ia", label:"Information architecture"}, {key:"overview", label:"Competitors"}, ...DATA.boards.map(b => ({key:b.key, label:b.company.replace(" | Fagioli"," Fagioli")})), {key:"tov", label:"Tone of voice"}];
+function show(key){
+  store.length = 0;
+  const v = $("#view");
+  if (key === "overview") v.innerHTML = renderOverview();
+  else if (key === "personas") v.innerHTML = renderPersonasV2();
+  else if (key === "journeys") v.innerHTML = renderJourneys();
+  else if (key === "ia") v.innerHTML = renderIA();
+  else if (key === "tov") v.innerHTML = renderTov();
+  else if (key === "industry") v.innerHTML = renderIndustry();
+  else v.innerHTML = renderBoard(DATA.boards.find(b => b.key === key));
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.key === key)));
+  try { localStorage.setItem("mdb-tab", key); } catch(e) {}
+}
+$("#tabs").innerHTML = TABS.map(t => `<button type="button" role="tab" data-key="${t.key}">${esc(t.label)}</button>`).join("");
+$("#tabs").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { show(b.dataset.key); window.scrollTo(0, 0); } });
+
+function toast(msg){ const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => t.hidden = true, 1400); }
+function fallbackCopy(text){
+  const ta = document.createElement("textarea"); ta.className = "fallback"; ta.value = text; document.body.appendChild(ta);
+  ta.select(); let ok = false; try { ok = document.execCommand("copy"); } catch(e) {} ta.remove(); return ok;
+}
+document.addEventListener("click", async e => {
+  const ib = e.target.closest("[data-img]");
+  if (ib) {
+    try {
+      const img = new Image(); img.src = ib.dataset.img; await img.decode();
+      const c = document.createElement("canvas"); c.width = img.naturalWidth; c.height = img.naturalHeight;
+      c.getContext("2d").drawImage(img, 0, 0);
+      const blob = await new Promise(res => c.toBlob(res, "image/png"));
+      await navigator.clipboard.write([new ClipboardItem({"image/png": blob})]);
+      ib.textContent = "Copied"; ib.classList.add("ok"); toast("Image copied");
+      setTimeout(() => { ib.textContent = "Copy image"; ib.classList.remove("ok"); }, 1200);
+    } catch (err) { toast("Copy blocked. Right-click the image and choose Copy image."); }
+    return;
+  }
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  const text = store[+b.dataset.copy]();
+  const done = () => { b.classList.add("ok"); const o = b.textContent; b.textContent = "Copied"; toast("Copied"); setTimeout(() => { b.textContent = o; b.classList.remove("ok"); }, 1200); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done, () => { fallbackCopy(text) ? done() : toast("Copy blocked. Select the text and copy it by hand."); });
+  } else { fallbackCopy(text) ? done() : toast("Copy blocked. Select the text and copy it by hand."); }
+});
+
+let start = "industry";
+const h = (location.hash || "").slice(1);
+if (TABS.some(t => t.key === h)) start = h;
+else { try { const s = localStorage.getItem("mdb-tab"); if (s && TABS.some(t => t.key === s)) start = s; } catch(e) {} }
+show(start);
+</script>

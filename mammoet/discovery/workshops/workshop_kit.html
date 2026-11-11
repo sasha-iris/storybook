@@ -1,0 +1,131 @@
+<title>Mammoet Workshop Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+/* Layout: one reading column with a sticky contents rail on wide screens; tag colours match the FigJam board */
+:root{
+  --bg:#f6f7f8; --surface:#ffffff; --ink:#1b2126; --muted:#5a6570; --line:#dde2e6; --accent:#c8102e;
+  --t-client:#b3f4ef; --t-client-ink:#0b5c56;
+  --t-checked:#a8daff; --t-checked-ink:#124a8a;
+  --t-research:#d3bdff; --t-research-ink:#4b2d8f;
+  --t-hyp:#ffd3a8; --t-hyp-ink:#8a4508; --hyp-bg:#fff7f0;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#14181b; --surface:#1d2327; --ink:#e7ecef; --muted:#9aa7b1; --line:#323b41; --accent:#ff5a6e;
+  --t-client:#11423e; --t-client-ink:#8ff0e6; --t-checked:#123552; --t-checked-ink:#9fd2ff;
+  --t-research:#30254f; --t-research-ink:#cdb8ff; --t-hyp:#4a2f14; --t-hyp-ink:#ffc48c; --hyp-bg:#2a2017; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14181b; --surface:#1d2327; --ink:#e7ecef; --muted:#9aa7b1; --line:#323b41; --accent:#ff5a6e;
+  --t-client:#11423e; --t-client-ink:#8ff0e6; --t-checked:#123552; --t-checked-ink:#9fd2ff;
+  --t-research:#30254f; --t-research-ink:#cdb8ff; --t-hyp:#4a2f14; --t-hyp-ink:#ffc48c; --hyp-bg:#2a2017; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto;padding-block:40px 80px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
+nav.toc{position:sticky;top:calc(env(safe-area-inset-top,0px) + 24px);align-self:start;font-size:15px}
+nav.toc p{font:700 12px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+nav.toc a{display:block;color:var(--ink);text-decoration:none;padding:5px 0 5px 12px;border-left:2px solid var(--line)}
+nav.toc a:hover,nav.toc a:focus-visible{border-left-color:var(--accent);outline:none}
+main{min-width:0}
+header.top h1{font:800 clamp(30px,4.5vw,46px)/1.1 var(--display);margin:0 0 12px;text-wrap:balance}
+header.top p{color:var(--muted);max-width:68ch;margin:0}
+.board{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:20px}
+.btn{font:600 15px var(--body);border:1px solid var(--ink);background:var(--ink);color:var(--surface);padding:9px 16px;border-radius:4px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+section.part{margin-top:56px}
+.eyebrow{font:700 12px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+h2{font:700 28px/1.2 var(--display);margin:0 0 16px;text-wrap:balance}
+h3{font:700 20px/1.3 var(--display);margin:32px 0 10px;text-wrap:balance}
+p,li{max-width:70ch}
+.tag{display:inline-block;font:700 12px/1 var(--display);letter-spacing:.06em;padding:5px 9px;border-radius:12px;white-space:nowrap}
+.client{background:var(--t-client);color:var(--t-client-ink)}.checked{background:var(--t-checked);color:var(--t-checked-ink)}
+.research{background:var(--t-research);color:var(--t-research-ink)}.hyp{background:var(--t-hyp);color:var(--t-hyp-ink)}
+.legend{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.legend li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;align-items:baseline}
+.tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
+th{font:700 13px var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;width:22%}
+.note{background:var(--hyp-bg);border-left:4px solid var(--t-hyp-ink);padding:14px 18px;border-radius:0 6px 6px 0;margin:16px 0}
+.script{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px 22px;margin:14px 0}
+.script .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.script h4{font:700 17px var(--display);margin:0}
+.script .t{font:600 13px var(--display);color:var(--muted)}
+.script blockquote{margin:10px 0 0;font-size:18px;line-height:1.65}
+.script .prop{color:var(--t-hyp-ink);font-weight:700}.script .ask{color:var(--t-checked-ink);font-weight:700}.script .today{color:var(--muted);font-weight:700}
+.script .how{margin:12px 0 0;color:var(--muted);font-size:15px}
+.copy{font:600 13px var(--body);background:transparent;border:1px solid var(--line);color:var(--ink);padding:5px 10px;border-radius:4px;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--accent)}
+ol.check{padding-left:22px}ol.check li{margin:6px 0}
+a{color:var(--t-checked-ink)}
+@media (max-width:860px){.wrap{grid-template-columns:minmax(0,1fr);gap:24px}nav.toc{position:static}.legend li{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="Contents">
+  <p>Contents</p>
+  <a href="#ws">29 Oct: Working Session 2</a>
+</nav>
+
+<main>
+<header class="top">
+  <p class="eyebrow">Mammoet Discovery · 29 October</p>
+  <h1>Workshop kit</h1>
+  <p>What to say in each session, in English. Time frames are part of the text.</p>
+  <div class="board">
+    <a class="btn" href="https://www.figma.com/board/zvXp9uctSMhiQILQNu3GGk" target="_blank" rel="noopener">Open the FigJam board</a>
+    <a class="btn ghost" href="https://claude.ai/artifact/VyTA6xkKmhtMoR8PC2wiLq" target="_blank" rel="noopener">Full Discovery</a>
+  </div>
+</header>
+
+
+
+
+
+
+
+
+
+
+
+<section class="part" id="ws">
+  <p class="eyebrow">Script · 29 October</p>
+  <h2>Working Session 2: navigation, home page, design principles, 90 min</h2>
+
+  <div class="script"><div class="row"><h4>Welcome</h4><span class="t">3 min</span><button class="copy" type="button" data-c="ws0">Copy</button></div>
+  <blockquote id="ws0">Hi Justin, hi Patricia, welcome back. Today we want to decide three things with you: the navigation, the home page, and a few rules for the design. No wrong answers, just tell us what you think. We'll write it all up after the call.</blockquote></div>
+
+  <div class="script"><div class="row"><h4>1. What we changed after Monday</h4><span class="t">2 min</span><button class="copy" type="button" data-c="ws1">Copy</button></div>
+  <blockquote id="ws1">Quickly, what changed since Monday. It's on the white cards at the top. Please just confirm, or tell us if we got it wrong.<br><br>Crane rental gets its own place in the menu, but only in the countries where you rent: Canada West and East, the Netherlands, Belgium, Germany, Saudi Arabia, Denmark and Australia. Not the USA. <em>Is that the full list?</em><br><br>Industries are one list, and each country can pick its own. <em>Right?</em><br><br>And a request goes to the team with the right skills, in any country. <em>Is that how it works?</em><br><br>Great, then let's start.</blockquote></div>
+
+  <div class="script"><div class="row"><h4>2. Navigation</h4><span class="t">30 min</span><button class="copy" type="button" data-c="ws2">Copy</button></div>
+  <blockquote id="ws2"><strong>What we know · 2 min.</strong> Let's start with the navigation. On the left are four cards with what we know. Today the menu starts with nine industries, and crane rental sits under About us. Data centres, one of the fastest growing sectors, isn't in the menu at all. And Justin, you said a visitor should never get lost.<br><br><strong>Our proposal · 8 min.</strong> So here's our proposal, on the orange cards. These are hypotheses, so please tell us what's right and what's not. Five ideas. One: the menu starts with what people come to do: crane rental, project solutions, then industries, equipment, projects and stories, about and contact. Two: the site suggests your country, and you can always change it. Three: every case and service page shows who to contact in your country. Four: projects, news and social posts in one place. Five: contact starts with what you need, and rental has its own short way in. <em>Does this sound right?</em><br><br><strong>Card sort · 10 min.</strong> Now let's test the menu. On the board there are sixteen cards, like crane rental, projects, equipment and careers. Please drag them into the box Your navigation, in the order you'd want a visitor to see them. If you see it differently from our proposal, change it. Whatever doesn't belong in the main menu, put it under the box. And please think out loud while you do it. Why does this go first, why does that go out? That tells us more than the final order. <em>You have ten minutes.</em> <em>(After seven minutes: Three more minutes.)</em><br><br><strong>Three questions · 10 min.</strong> To finish. One: should the site work by country, or by bigger regions like Europe or the Americas? Two: in some countries rental matters more, in others projects. Should that change what people see first? Three: which countries should get their own page?</blockquote></div>
+
+  <div class="script"><div class="row"><h4>3. Home page hierarchy</h4><span class="t">30 min</span><button class="copy" type="button" data-c="ws3">Copy</button></div>
+  <blockquote id="ws3">Now the home page. On the left are cards with things the home page could show. Each of you has five votes. Put them on what must be on the home page. Five minutes.<br><br>Then we put the cards with votes in the column, most important at the top. And we draw the line: what must people see before they scroll? Anything without votes goes to Not on the home page.</blockquote></div>
+
+  <div class="script"><div class="row"><h4>4. Design principles</h4><span class="t">10 min</span><button class="copy" type="button" data-c="ws4">Copy</button></div>
+  <blockquote id="ws4"><strong>What the cards are · 4 min.</strong> Last part: a few simple rules every page of the new site should follow. They help us and the developers make the same choice every time. Most of them are your own words. White cards come from you, orange ones are our ideas. Ten cards, one line each.<br><br><strong>Never let the user get lost.</strong> Justin, your words from the kickoff: on any page you know where you are and how to go back.<br><strong>Content first.</strong> Your projects and videos lead, not decoration. Like the Audi F1 site you showed us.<br><strong>Local first, global second.</strong> A visitor from Canada sees Canada first, then the rest of the world.<br><strong>Motion only where it draws attention.</strong> Animation only where it helps, never just for show.<br><strong>Proof, not size.</strong> Our idea. Being the biggest is not enough, so we show what you did: the weight, the place, the result.<br><strong>Every page ends in a next step.</strong> Our idea. No dead ends: every page leads to a person, a case or a form.<br><strong>Write in the visitor's words.</strong> Our idea. Move a transformer, not Mammoet's own service names.<br><strong>Easy to find, also for AI tools.</strong> Justin, from Monday: clear facts, so Google and ChatGPT describe Mammoet correctly.<br><strong>Show where it is before the click.</strong> From Bram: location first, it makes or breaks the deal.<br><strong>A request takes seconds.</strong> Also from Bram: a short form, filled in for you.<br><br><strong>Vote · 3 min.</strong> Each of you has three votes. Use the plus one stamp on the rules that matter most to you. If a rule is missing, write it in the empty box.<br><br><strong>Talk · 3 min.</strong> <em>Why these three? Is there a rule here you don't agree with?</em></blockquote></div>
+
+  <div class="script"><div class="row"><h4>5. Next steps</h4><span class="t">5 min</span><button class="copy" type="button" data-c="ws5">Copy</button></div>
+  <blockquote id="ws5">Thank you both. Next: tomorrow we finish the profiles and journeys. On 2 November you get the sitemap and the home page structure, and on 3 November we present the results.<br><br>Justin, two quick things. Which industries come first on the global and the German site? And should the rental pages show the cranes available in each country?</blockquote></div>
+
+</section>
+
+</main>
+</div>
+
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('.copy'); if (!b) return;
+  var el = document.getElementById(b.dataset.c); var text = el.innerText.trim();
+  var done = function () { var o = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = o; }, 1400); };
+  var fallback = function () { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+  try { navigator.clipboard.writeText(text).then(done, fallback); } catch (err) { fallback(); }
+});
+</script>

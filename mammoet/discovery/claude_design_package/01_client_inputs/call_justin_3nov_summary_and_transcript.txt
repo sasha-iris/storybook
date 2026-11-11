@@ -1,0 +1,413 @@
+Title: Bluedot | Concepts feedback (Mammoet x Habitat)
+URL: https://app.bluedothq.com/preview/6ae9f0257091a9b5f1d0a240
+Source element: <main>
+---
+Hide video
+
+Nov 3, 2026 at 16:31
+
+Shared via link
+
+Template: General notes
+
+Copy notes
+Overview
+
+Justin Vreugdenhil gave feedback on the website concept from Anna Volodko and Sasha Melnyk's team, saying the design is about 95% there. He asked for closer adherence to the brand book's 12x12 grid and a more modular "bento box" layout like the Audi F1 website. Photos such as the crane rental and recent work in Canada should sit in frames, and case study thumbnails should follow the vertical brand-book formats. He suggested using off-white and silver more. He wants a large hero with moving footage, refreshed roughly biweekly, and prefers dropping the black navigation bar below the hero for a cleaner look. Decorative elements (dots, lines, arrows, rectangles) should be removed, though yellow hover states are acceptable. The team will send updates by end of Friday with Loom videos. Justin is in Brussels Thursday and Friday for SHV meetings and will respond by Monday midday.
+
+Action items
+
+Anna Volodko / Sasha Melnyk (design team):
+
+Rework the visual direction to follow the brand book grid (12x12), use frames and modular blocks, and remove non-brand elements (dots, lines, arrows, rectangles) (show a first updated direction, ideally including part of the homepage)
+Send updated designs to Justin by end of Friday, with Loom videos or detailed descriptions
+Look for another approach to text readability on hero images, since overlays are discouraged
+
+Justin Vreugdenhil:
+
+Review the updates over the weekend and send feedback before Monday midday (unavailable Thursday and Friday due to meetings in Brussels with SHV)
+Topics
+Introductions and team locations:
+
+The participants discussed where the team is based in Ukraine. Sasha is near Kyiv and Anna is in Rivne near the Polish border. Team member Alexandra is from the east and Victor is from Rivne. Justin acknowledged the difficult week in Ukraine and hoped to meet in person once the situation improves.
+
+Brand book grid and design alignment:
+
+Justin shared the brand guidelines and said the concept is about 95% there, so no restart is needed. He suggested using off-white and silver more to break up the dark palette. He asked the team to stick more closely to the brand book grid system and the 12x12 grid. Case study thumbnails should resemble the vertical formats in the brand book. In the Figma concept, the crane rental photo and the "recent work in Canada" section should be placed in frames. Layouts can use 3, 4 or 6 columns. The aim is modular design that is flexible and easier to change later.
+
+Audi F1 "bento box" reference and team wireframe:
+
+Justin showed the Audi F1 website as a reference for its bento box concept, where boxes of consistent relative sizes (full width, 4 boxes, 2 boxes) are used. Sasha showed a wireframe in the style of an interactive brochure, combining pictures in one frame with standalone information sections. Justin said it is closer to the brand book and would integrate more easily with other marketing collateral. He asked the team to move closer to it without copying it exactly, and to keep a large hero on top.
+
+Navigation bar and hero content:
+
+Justin suggested the black bar with crane rental and project support links could be more elegant and less "in-your-face". The team explained the bar was meant to prompt action and that floating or sticky navigation might conflict with the sticky header. Sasha showed an alternative without the black bar, which looked clean. Justin said he is 50/50 on the bar and prefers the cleaner look. The earlier version placed navigation directly below the main picture, and the team had accommodated Patricia's preferred version. Justin explained that the content team has a lot of footage, so a moving-image hero could be changed about every two weeks to keep it feeling recent, like Audi F1 does each race weekend. Sasha noted that Audi tested options using analytics and conversion data, and proposed later setting metrics and goals for a quarter to run similar tests together.
+
+Next steps and feedback incorporation:
+
+Anna said the feedback is clear and the team will incorporate its ideas within it. They aim to show an updated visual direction, hopefully including part of the homepage, within the next few days. Sasha thanked Justin for aligning internally with colleagues beforehand.
+
+Brand consistency, overlays and extra elements:
+
+Justin asked the team to avoid arrows, lines, dots and other overlays not in the brand book, such as the dot pattern following the mouse and rectangles or brackets around text boxes. Hover effects in yellow are fine because they are in the brand book. Sasha said the elements were used to test emotion and are now obsolete. Anna explained that overlays are sometimes added for accessibility and text readability, such as dimming photos or blurring the background behind text. Sasha said they would try another approach. Deviations in the clickable prototypes were due to short time.
+
+Scheduling and review timeline:
+
+Justin will be in Brussels on Thursday and Friday with parent company SHV for two full days of meetings, so he cannot review properly. Anna said the team will send everything by end of Friday with Loom videos or detailed descriptions. Justin will review on the weekend and respond before Monday midday.
+
+Transcript
+Insights
+Anna Volodko
+Positive thinking. Yeah, 
+Justin Vreugdenhil
+exactly. Where are you guys based, by the way? 
+Anna Volodko
+Uh, we're in Ukraine. 
+Justin Vreugdenhil
+Yeah, but where? 
+Anna Volodko
+Uh, so Sasha in one place and I'm in another one. Sasha is near Kyiv. Yeah. And I'm more close to Polish, uh, border in Rivne. 
+Justin Vreugdenhil
+Okay. Yeah, 
+Anna Volodko
+yeah. And our team is actually Alexandra is from another part of Ukraine, from the east part. 
+Justin Vreugdenhil
+Yeah. 
+Anna Volodko
+And Victor is from Rivne too. 
+Justin Vreugdenhil
+Okay. 
+Anna Volodko
+So from all over Ukraine. Yeah. 
+Justin Vreugdenhil
+It's been a bit of a horrible week this week in Ukraine, right? 
+I follow the news, of course, also from my side, of course, every day. So yeah. Yeah. So, so Sasha, keep the positive vibes. That's important. 
+Sasha Melnyk
+Oh, that's my, that's my alter ego, I guess. Waking up in the morning and thinking that's the best day to die. That's— I've been thinking like this since my childhood, so nothing can bother me more than my natural attitude to life. Yes. 
+Justin Vreugdenhil
+Got it. 
+Hopefully, you know, hopefully this, this whole thing ends anytime soon, and then we can hopefully meet in person as well, and then, you know, 
+Sasha Melnyk
+Well, if not, there are so many natural disasters, so I'm always 
+Justin Vreugdenhil
+waiting 
+Sasha Melnyk
+for them. 
+Justin Vreugdenhil
+Okay, good. 
+Anna Volodko
+Yeah, so let's discuss the concept. 
+Yeah, so we reviewed your feedback. Justin, sorry for not answering. 
+Justin Vreugdenhil
+No, no, no, there was absolutely no problem, but it was more like I read it back and I was like, yeah, it perhaps needs a little bit of context or not. But that's the— and I was out this morning, so I thought Send a message that you could call me, but now I'm here behind my laptop, so no worries at all. 
+Sasha Melnyk
+Thanks for coming. 
+Would you like to share your screen and take us through all the preferences and options? Yeah. Thank you. 
+Justin Vreugdenhil
+Let me first also— where is it? 
+One moment, I need to look something up. 
+Sasha Melnyk
+Take your time. 
+Justin Vreugdenhil
+I just came, like, walked in like 1 minute before a call started. 
+Sasha Melnyk
+So, oh, okay. 
+Justin Vreugdenhil
+Here it is. 
+Just screen. All right, let me start with this one because that helps. 
+So usually the brand Guidelines now. 
+Let me start here. 
+So in essence, a lot is already in it. So so don't take this as we need to start over. Absolutely not, because we are ninety ninety-five percent there. I think what I would like to see a little bit more is if we could keep to. Let me scroll a little bit. 
+Where is it? There's a lot in it. So that's why I wanted to show. So the color, so for in with the colors, by the way, you see now the colors on the screen, right? Correct? 
+Anna Volodko
+Yeah, yeah, yeah, 
+Justin Vreugdenhil
+yeah. So I think we could also use, maybe take into account off-white and silver a little bit more to break it up a little bit, but that's kind of like a detail and up to a design choice that you make. But don't forget that we have them in the brand book to use. But that was not what I wanted to say. 
+What I wanted to say I'm scrolling away here. 
+Where is it? 
+I should have started with the first page because it says— ah, here it is. So, yeah, so Sascha, also in your video you said like, this is where we start, right? The grid system. 
+Sasha Melnyk
+The grid, exactly. And we try to follow in our designs and even the pages. 
+Justin Vreugdenhil
+Yeah, and we see a lot already, like I said, back from it. What I would like is to stick a little bit more closely to it. For instance, if you have like the, what's it called, like the case studies, I think the thumbnails for the case studies could be a little bit more closely related to these 2, the vertical ones. 
+So that would look a little bit like this. I think we're, like I said, we're almost there, but maybe Take it a little bit notch up towards this, and then in essence, if you combine this grid system and use really like the 12 by 12 grid, then I think you can nicely make your let's say your design really flexible because you always work with these blocks almost. So. Then it only makes it for you more easy, but also for us later on whenever we want to change something or whatever. Then you always work with the grids. 
+So that means that if we now go back to the concepts, 
+Anna Volodko
+would you like me to share the concepts? 
+Justin Vreugdenhil
+Yeah, you can, or I can, whatever you prefer. 
+Anna Volodko
+Yeah, Figma or Already deployed. I'll show Figma firstly. 
+Justin Vreugdenhil
+Yeah, Figma works. 
+Anna Volodko
+Here we go. 
+Justin Vreugdenhil
+Yeah, so yeah, for instance, if you zoom into the black part a little bit and the crane rental over there to the left. 
+Anna Volodko
+Here? 
+Justin Vreugdenhil
+Yeah. 
+No, and then I wanted to write, so where, yes, this part. So here we of course already have on the second and the third part of this already the grid system because it's half by half basically and the numbers are there. But I think we can, so for instance, that photo should be maybe in a frame. 
+Anna Volodko
+Mm-hmm. 
+Justin Vreugdenhil
+Like what we saw with the example in the brand book. 
+And also for instance, recent work in Canada, if you put that in a frame, then we are almost there. And then you can choose to do it 3 or 4. Or 6 based on what you would like to have in the grid, but then make it a little bit more modular almost, for lack of a better word, and really use that a little bit more than what we have now. Again, we're almost there, it's like this, like final touches. 
+Anna Volodko
+Yeah, 
+Justin Vreugdenhil
+yeah. And then if you could do me a favor, and I know I sound like a broken record here, but if you can open the Audi F1 website, And I talk to this guy a lot, so that's well, that's why I use this as an example because okay, 
+Anna Volodko
+I should hide you probably. Sorry. 
+Justin Vreugdenhil
+Yeah, no worries. 
+Anna Volodko
+Yeah, this one? 
+Justin Vreugdenhil
+No, the Audi Audi F1 Audi Formula One website. 
+Anna Volodko
+Oh, your website. Uh huh. Okay. 
+One second. 
+Justin Vreugdenhil
+Yep, F1. Yep, that one. What I really like about That one, yes, that's it. What I really like about this one is that if you scroll it a little bit down, that their concept, and they call it the bento box, is scroll a bit down further, is that everything is relative to each other in the same size. So this is a full-width one, this is wrong example, but here you have another box, and here you have 4 boxes. 
+And if you scroll a little bit further down, then you have 2 boxes. So that's what I would really like if we make it really modular like that. You get what I'm saying? Does it make sense or not? 
+Anna Volodko
+Sure. 
+Sasha, what do you think? 
+Sasha? 
+Sasha Melnyk
+Sorry, muted myself. Yes, it does. Just I would like to share with you something. 
+As soon as you will finish delivering your insights, I would like to show you something. 
+Justin Vreugdenhil
+Go ahead. 
+Anna Volodko
+Do you have a surprise, Sasha? 
+Sasha Melnyk
+That's not a surprise, but that's one of our visions we worked on the wireframes level. That means that— don't take it serious. 
+That was wireframe, and we try to think in terms of your grid, and that looks very much like a brochure, but interactive brochure. 
+Justin Vreugdenhil
+Yeah. 
+Sasha Melnyk
+So you see, we try to combine pictures in one frame and then separate standalone sections with information. Well, I mean, we try to— that's wireframe. That means we use just a few colors. 
+I 
+Justin Vreugdenhil
+get 
+Sasha Melnyk
+it, of course. We had those concepts like closer to what you have at the moment, but this was our wireframe. 
+Justin Vreugdenhil
+Yeah, yeah, yeah. 
+I think it's a little bit closer to the brand book, and then I can also easier integrate it into the rest of our marketing commitments, so to speak, or marketing collateral. So if we can combine that a little bit or use that a little bit more, And I'm not saying like copy the wireframe and that's what I want. You understand what I mean. But if you can get a little bit closer to that, that would make my life easier. And then if we can also still think of having like a large hero on top of it. 
+Sasha Melnyk
+Yeah, it has large hero. That was an option when we had just only this kind of navigator. With the big, big logos. That's all we wanted to place in here. 
+Justin Vreugdenhil
+Yeah. 
+Sasha Melnyk
+Do you want me to share with you this 5 frames? And 
+Justin Vreugdenhil
+you know, no, no, this is fine. I think you know what I mean. And also what I also thought about this, uh, menu, right? 
+So the black bar with the crane rental, project support, whatever. I was thinking about it because at first I fully understand why we did this. But then I was thinking more and more about it, and I think we can maybe do it in a bit more elegant and less in-your-face way. 
+Sasha Melnyk
+Like what? 
+Justin Vreugdenhil
+Like, for instance, if you would have— I liked in the setup that you have in the menu structure. 
+Sasha Melnyk
+Yeah, just a moment. Find it. Where is it? 
+Give me a second, I just had to restart my tool in here. This one? 
+Justin Vreugdenhil
+No, yeah, there's one where basically the homepage structure. Sorry, I didn't mean the menu. Yeah, sorry, my mistake. 
+Sasha Melnyk
+No, no, that's fine, that's fine, that's mine as well. So 
+Anna Volodko
+we have too many designs. 
+Justin Vreugdenhil
+No, no, no, not that one. The homepage structure, it was in the structure, but not the menu, like the— 
+Anna Volodko
+Ah, it's a homepage structure. Oh, well, sorry. 
+Justin Vreugdenhil
+Yes, yeah, yeah. So basically, let's say now at 1, you have a hero image, right? Whether that's a video or a photo, whatever. If you scroll to 2, then you already solved this. 
+Sasha Melnyk
+And then we tried to move it up, upper, just because we The concern was actually we do have that option. 
+It's in here somewhere in here. Why we decided to suggest you to use it underneath this, this header, just because menu would have all the listed menu items and this would be a navigation for the landing page or maybe for all of the pages. Could be potentially one of our options. It was like right here. 
+Justin Vreugdenhil
+Yeah. 
+Sasha Melnyk
+And it would stick to the header. So while you're scrolling, 
+Justin Vreugdenhil
+yeah, 
+Sasha Melnyk
+it also sticks to the header. It's just like a floating menu navigation. 
+Justin Vreugdenhil
+Yeah. 
+Sasha Melnyk
+Is that a good idea? We're not sure because that's supposed to be as well sticky to the full header, which means 2 of them might always chase you. 
+Justin Vreugdenhil
+Yeah. 
+Sasha Melnyk
+But if you do have this one menu looking This way. 
+Just where is that? Yeah, that's good that we're talking about this right now. 
+Justin Vreugdenhil
+Yeah, 
+Sasha Melnyk
+yeah. I assume maybe this one. 
+No, no, I don't have that. Will be transparent. Sorry, that's an issue why we did not really use it. 
+Where is that option? Where is it? Where is it? Where is it? Instead of this one, we're gonna use this one. 
+And you see, I told you it's all white. Just a second, I'm gonna change it to Oh gosh, check. We'll use any other color. Let it be almost, almost, almost there. 
+Yeah, let it be like this. That's temporary. That means if we do have them standing— oh well, you know, that's not that stupid. That looks actually not bad. 
+Justin Vreugdenhil
+That doesn't look too bad. 
+Sasha Melnyk
+I agree. We try to put them together. 
+Justin Vreugdenhil
+From purely— and that's maybe me, but purely from a design perspective, if the black bar is not there, it looks even cleaner and nicer to the eye. I find it a bit too direct almost. 
+Sasha Melnyk
+Mm-hmm. 
+Just like this one communicates to the person. 
+Justin Vreugdenhil
+Yeah. 
+Sasha Melnyk
+Who wants to take an action almost immediately instead of— No, 
+Justin Vreugdenhil
+so I understand why we do it. It's just that I'm kind of like 50% of me understands why we do it and the other 50% of me says get rid of it because I want to make it as clean as possible, right? 
+Sasha Melnyk
+One of our very first concepts actually was with this navigation right below the main picture. 
+Justin Vreugdenhil
+Yeah. 
+Sasha Melnyk
+But this part is a bit, not frustrating, but takes you already to the page you want to be potentially, even though you don't want to be because it looks attracting. So no one will spot this navigation. That's the point. 
+But if we decide, if we go with the full screen picture, just like One of those options, just like it was in here. 
+Yeah, that makes the difference. We were just struggling or trying to accommodate the the version which was very much preferred by Patricia. 
+Justin Vreugdenhil
+I get it. I understand that. Yeah, but I was talking to the content team today as well, and there's so much content that we can use that we would really like to. 
+And that's maybe a question to focus reactive more, but that we would almost have on a biweekly basis or something like that, change it with some footage, and then you get it also a bit of a recent feeling, you know, it's there. So it's almost a waste if we don't do it. That was the thinking behind it. 
+Sasha Melnyk
+That's the main goal of the whole website. 
+Justin Vreugdenhil
+Yeah, so that's why we want to do it, and we can, if that works out, we can also, I mean, it's our own footage, so we can also make it a little bit, what's the word, like smaller, not as in, like less high. 
+Sasha Melnyk
+Yeah, yeah, yeah, we know, it will be responsive, it will be responsive. 
+Justin Vreugdenhil
+Something like that, but I leave that up to you, of course, but I mean, that is also fine to me, but as long as we have some moving image like the Audi one, Audi F1 one, they also do it very cleverly because every race weekend they have, they have it According to their, what is for them at that moment recent. And I would like to copy that a little bit for us that we, and probably won't do it every week, but every other week or so that you have something more, yeah, that you change it up. 
+Sasha Melnyk
+There is one very important moment in their experience. They tested few options. 
+They tried before with option A, then they collected the data. analytics data. They check where the users drop, literally conversion, and they tried another option. They're very clever. Basically, their budget bigger was to test that because their audience, the way much bigger. 
+Because if you do have a very narrow, I would say, corridor, they have people across the whole world. 
+Justin Vreugdenhil
+Yeah, absolutely. 
+Sasha Melnyk
+They had ability to test. We can do later on the same thing. You'll be testing with us, not testing. 
+We'll set our metrics and goals for the next quarter, or depends on what was your, what will be your preference for how many months you want to calculate numbers of people. And then we, that will be just another collaboration. We'll test our ideas. As for now, we're bringing our expertise to the table and just recommending, even though it must be recommendations a bit intrusive. I'm very sorry. 
+Justin Vreugdenhil
+No, no, no, that's what we do this for. Don't feel sorry. That's actually what I appreciate, that we have an open conversation about it. 
+Sasha Melnyk
+Yeah, that's conversations. That's the thing I really love. 
+And trade-offs. Yeah. 
+Justin Vreugdenhil
+Yeah. 
+Anna Volodko
+As for me, I think that the feedback is really clear. What we can do is we can actually take this feedback and work with it to incorporate all of our ideas. 
+into this feedback to make it work. 
+Justin Vreugdenhil
+Great. 
+Anna Volodko
+So this is our task to make it work and make it happen. So we'll do everything possible during the next few days to show the updated visual direction. I hope it will be like part of the homepage already. 
+Yeah, so as for me, thank you very much for sharing your thoughts. We will work on it. Sasha, maybe. 
+Sasha Melnyk
+Appreciate your opinions and, and the fact that you, you have gone all those possible options through with your colleagues. This is very, very important. 
+That was our, actually one of the fears that you'll be just like me, obviously biased a little bit because we always lean on our own preferences. You did something the way 
+Justin Vreugdenhil
+Correct. 
+Sasha Melnyk
+Unexpected. Thank you so much, Justin. 
+Justin Vreugdenhil
+One more detail and then I'll leave, I'll let you go. What was also mentioned a couple of times is let's stick as much as possible to the brand book and not do any arrows or other overlays or lines or whatever. So grids and very almost, yeah, yeah, the grids basically, and the things that are in there, no other elements. 
+that's, that's good, that are different from that. 
+Sasha Melnyk
+We did it just in order to understand if we're all on the same page with emotions. This was the part of the emotion scope, so now we see that's quite obsolete. Thank you so much. 
+Justin Vreugdenhil
+What I do like is, for instance, if you hover over it, then it can be yellow or something, because that is in the brand book indeed. 
+So we can easily integrate that as long as it's not other forms that we don't have in there. 
+Sasha Melnyk
+Thank you. That's 
+Justin Vreugdenhil
+great. 
+Sasha Melnyk
+Anything else, 
+Anna Volodko
+Anna? No, I just wanted to add about the overlays. Sometimes we add them to improve accessibility because the text should be readable on the background. For example, if the photo has different few colors and the text is white, it can just— 
+Sasha Melnyk
+That's true. 
+But we'll try to find another approach. Yeah. 
+Justin Vreugdenhil
+Yeah, I think this one in particular, the person that said that, I integrated that. So that was particularly the one where you have all the dots it. And if you move your mouse, then it follows the— do you know which one I'm talking about? 
+That was a bit out of the brand guidelines. 
+Anna Volodko
+Yeah. And on those heroes where we have just full-width photo, we also add overlay, a darker one. It's not so visible. 
+Justin Vreugdenhil
+It's more these other style elements, like for instance, dots or lines or stuff like that. 
+That's what— 
+Sasha Melnyk
+Just slightly dimming the picture. Yeah. 
+Justin Vreugdenhil
+Or also on the other one that we just had at the end, it has like this box with 3 lines of text and then it has like these rectangles around it. 
+Sasha Melnyk
+Just a second, I will share it right now. 
+Yeah, this one. 
+Justin Vreugdenhil
+No, the other one that had the 3 options. I think it's V1 or V2, whatever. 
+Sasha Melnyk
+Hold on, hold on. 
+Justin Vreugdenhil
+Yeah, over there. 
+So if you now zoom in on the grain with clouds, then you have over there to the left, all terrain cranes and crawler cranes and with the brackets a little bit. 
+Sasha Melnyk
+The idea is standing behind, actually blurring the background and giving some shade of black so it looks readable. Yeah, this was our concern during our internal design review. We raised all those topics. Maybe when we tried to implement and make it clickable in our prototypes, there was some deviations. 
+That's something we could predict, but we were very short on time. That's it. 
+Justin Vreugdenhil
+That's what I meant. That's all. 
+Sasha Melnyk
+Yeah, no worries. 
+No worries, because we do this for you. We're worrying all the time. 
+Justin Vreugdenhil
+All right, nice. This was good to just align. If you have any questions, just shoot a message and then I'll try to look at it as soon as possible. 
+Sasha Melnyk
+Not yet so far. Thank you. 
+Anna Volodko
+Okay. And just one last question, Justin. So will you be available on Thursday and Friday to review the updates, for example? 
+Because I think we'll We'll have something to show you. 
+Justin Vreugdenhil
+Not really. I left on Thursday and Friday. I need to be in Brussels 2 days with our mother company, with the SHV it's called, and they have planned 2 full days of meetings. I can step out of it for, for a quick one, but I, I'm not too sure if I can really focus and make a decision right, because then I'll do it hastily and, and I don't want to do that. 
+I can look into it in the weekend. 
+Anna Volodko
+Okay. All right. So we will send you everything by the end of Friday. 
+Justin Vreugdenhil
+Yeah. 
+Anna Volodko
+And we will also record the Loom videos or probably describe everything in details, but we will try. I think just having this feedback, it's, it's really clear. Clear. So we know what to do. 
+Sasha Melnyk
+We'll keep you posted with Loom. 
+100%. Loom will be— 
+Justin Vreugdenhil
+I'll have some time to look at this on Monday, or sorry, on Saturday or Sunday or Monday. So before, let's say Monday midday, you'll have, you'll have something back from me. But it's just Thursday and Friday that is a bit difficult this week. 
+Anna Volodko
+Okay, sounds good. 
+Justin Vreugdenhil
+Yeah. 
+Anna Volodko
+Yep. 
+Justin Vreugdenhil
+All right. 
+Anna Volodko
+Thank you very much. 
+Thank you for joining this call. Yeah, thank 
+Justin Vreugdenhil
+you. Have 
+Sasha Melnyk
+a nice evening. 
+Bye-bye. 
+Anna Volodko
+Have a great day. Bye. 
+Sasha Melnyk
+Bye. 
+Return to Current Position
+Copy transcript

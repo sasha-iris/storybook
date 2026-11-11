@@ -1,0 +1,648 @@
+{
+  "intro": "How each draft profile moves through mammoet.com today, and what we propose. Every card names its source. The client corrects the steps and adds what happens off the site in the workshop on 26 Oct.",
+  "journeys": [
+    {
+      "key": "pieter",
+      "name": "Project buyer (Pieter)",
+      "scenario": "Needs a partner for a heavy lift or move that happens next year or the year after.",
+      "scenario_src": "Justin at the kickoff, 42:39",
+      "stages": [
+        {
+          "stage": "Search",
+          "touch": [
+            "Referral or past work, Google, AI tools, LinkedIn, Mammoet films",
+            "HYPOTHESIS",
+            "to check in analytics"
+          ],
+          "today": [
+            "Searches heavy lifting plus his country and lands on a service page, such as Heavy lifting.",
+            "CLIENT",
+            "Patricia's deck, p. 9"
+          ],
+          "proposal": "The home page starts from needs and shows proof near the visitor.",
+          "doing": [
+            "Starts looking for a contractor for a lift planned next year or the year after.",
+            "CLIENT",
+            "Justin at the kickoff, 42:39"
+          ],
+          "question": [
+            "Have they done this before, in my sector?",
+            "HYPOTHESIS",
+            "from the goal Proof near me"
+          ],
+          "pain": [
+            "Lands on a general page that is not about his country",
+            "",
+            "Patricia's deck, p. 9"
+          ],
+          "backstage": [
+            "Mammoet cannot see where visitors come from or what converts: the site is not linked to the CRM.",
+            "CLIENT",
+            "Justin at the kickoff, 17:17"
+          ],
+          "sub": "Looks for a heavy lift contractor"
+        },
+        {
+          "stage": "Navigate the site",
+          "touch": [
+            "Main menu: How we help",
+            "CHECKED",
+            "mammoet.com, 22 Oct"
+          ],
+          "today": [
+            "The menu is built on 9 sectors, and data centres are not one of them. Core services sit under About us, and the menu behaves differently depending on where you click.",
+            "CHECKED",
+            "mammoet.com, 22 Oct; David, feedback"
+          ],
+          "proposal": "Services first, sectors as proof, data centres as their own entry, and one menu that behaves the same everywhere.",
+          "doing": [
+            "Looks for his kind of job in the menu.",
+            "HYPOTHESIS",
+            ""
+          ],
+          "question": [
+            "Where is heavy lifting for my project?",
+            "HYPOTHESIS",
+            ""
+          ],
+          "pain": [
+            "The menu confuses; No door for new sectors",
+            "",
+            "profile pains"
+          ],
+          "sub": "Looks for heavy lifting in the menu"
+        },
+        {
+          "stage": "Check it is local",
+          "touch": [
+            "Language switch, contacts by country",
+            "CHECKED",
+            "mammoet.com, 22 Oct"
+          ],
+          "today": [
+            "The site is in English and German only. Service pages are not specific to his country.",
+            "CHECKED",
+            "mammoet.com, 22 Oct; Patricia's deck, p. 9"
+          ],
+          "proposal": "Suggest the local team and local projects. Let people change it.",
+          "doing": [
+            "Looks for a team in his own country.",
+            "CLIENT",
+            "Justin at the kickoff, 20:11"
+          ],
+          "question": [
+            "Do they have people near me?",
+            "HYPOTHESIS",
+            ""
+          ],
+          "pain": [
+            "Service pages are not specific to his country",
+            "",
+            "Patricia's deck, p. 9"
+          ],
+          "backstage": [
+            "Local teams built their own pages outside the main site, many of them in Unbounce.",
+            "CLIENT",
+            "Patricia at the kickoff, 24:25"
+          ],
+          "sub": "Looks for a team in his country"
+        },
+        {
+          "stage": "Evaluate",
+          "touch": [
+            "Case studies, case filter, equipment pages",
+            "CHECKED",
+            "mammoet.com, 22 Oct"
+          ],
+          "today": [
+            "Netherlands plus onshore wind returns zero cases. Facts are buried in long text. Equipment pages are a brochure.",
+            "CHECKED",
+            "mammoet.com, 21 to 22 Oct; Patricia's deck, p. 21"
+          ],
+          "proposal": "Show only countries with cases, a fact header on every case, and equipment linked to the cases where it worked.",
+          "doing": [
+            "Reads cases and shares them with his buying group, about 13 people inside his company.",
+            "RESEARCH",
+            "Forrester 2026"
+          ],
+          "question": [
+            "Can I forward this to procurement and the safety team?",
+            "HYPOTHESIS",
+            "from the goal Proof I can forward"
+          ],
+          "pain": [
+            "Empty filters; Facts buried in text; Equipment pages are a brochure",
+            "",
+            "profile pains"
+          ],
+          "backstage": [
+            "Publishing one press release takes about an hour in the current CMS.",
+            "CLIENT",
+            "David, marketing feedback"
+          ],
+          "sub": "Reads similar projects"
+        },
+        {
+          "stage": "Contact",
+          "touch": [
+            "Contact form, then a local engineer by phone or email",
+            "CHECKED",
+            "mammoet.com/contact, 22 Oct"
+          ],
+          "today": [
+            "Case pages have no next step. Reaching a person takes 6 clicks, using Mammoet's service and sector names.",
+            "CHECKED",
+            "mammoet.com, 22 Oct; Jana, feedback"
+          ],
+          "proposal": "The local expert on every case and service page. Let people describe the job in their own words.",
+          "doing": [
+            "Fills in the contact form.",
+            "CLIENT",
+            "Patricia's deck, p. 9"
+          ],
+          "question": [
+            "Who exactly will I talk to?",
+            "HYPOTHESIS",
+            "from the goal The right person, early"
+          ],
+          "pain": [
+            "Long way, in Mammoet's words; Dead end on cases",
+            "",
+            "profile pains"
+          ],
+          "backstage": [
+            "Form emails have not always reached the right address, and bots fill in the forms.",
+            "CLIENT",
+            "Patricia, marketing feedback"
+          ],
+          "sub": "Sends a brief or calls an engineer"
+        },
+        {
+          "stage": "After contact",
+          "touch": [
+            "Email",
+            "CLIENT",
+            "kickoff, 19 Oct"
+          ],
+          "today": [
+            "The email goes to info@ instead of the right country and department. The site is not linked to the CRM.",
+            "CLIENT",
+            "Patricia's deck, p. 9; kickoff, 19 Oct"
+          ],
+          "proposal": "Route to the right country and department, send a copy to the sender, and reply within 24 hours, as in Patricia's target flow.",
+          "doing": [
+            "Waits for an answer and passes it to his buying group.",
+            "HYPOTHESIS",
+            ""
+          ],
+          "question": [
+            "When will they reply, and who?",
+            "HYPOTHESIS",
+            ""
+          ],
+          "pain": [
+            "Enquiries land in info@",
+            "",
+            "profile pains"
+          ],
+          "backstage": [
+            "The enquiry lands in info@, not with the right country and department.",
+            "CLIENT",
+            "Patricia's deck, p. 9; kickoff"
+          ],
+          "sub": "Waits for a reply"
+        }
+      ],
+      "moment": "The jump from a case like mine to the person who did it. The site has both pieces and does not connect them."
+    },
+    {
+      "key": "dana",
+      "name": "Crane rental customer (Dana)",
+      "scenario": "Needs a mobile crane for a few hours or weeks, in the region where her site is.",
+      "scenario_src": "Justin at the kickoff, 42:39; Patricia's deck, p. 4",
+      "stages": [
+        {
+          "stage": "Search",
+          "touch": [
+            "Google on a phone: crane rental plus her city",
+            "CLIENT",
+            "Patricia's deck, p. 5"
+          ],
+          "today": [
+            "Lands on the crane rental page, or on the home page.",
+            "CLIENT",
+            "Patricia's deck, p. 5 and 7"
+          ],
+          "proposal": "A crane rental entry on the home page and in the menu.",
+          "doing": [
+            "A new customer searches crane rental plus her country or city. Most customers phone a contact they know.",
+            "CLIENT",
+            "Patricia's deck, p. 5; Session 1, 26 Oct"
+          ],
+          "question": [
+            "Who can give me a crane this week?",
+            "HYPOTHESIS",
+            ""
+          ],
+          "pain": [
+            "Lands on a long page or on the home page",
+            "",
+            "Patricia's deck, p. 5 and 7"
+          ],
+          "backstage": [
+            "Some rental markets run their own pages, such as Canada Western and its maintenance request form.",
+            "CHECKED",
+            "mammoet.com/sitemap, 22 Oct"
+          ],
+          "sub": "Searches crane rental near her site",
+          "chg2": [
+            "doing"
+          ]
+        },
+        {
+          "stage": "Navigate the site",
+          "touch": [
+            "Main menu",
+            "CHECKED",
+            "mammoet.com, 22 Oct"
+          ],
+          "today": [
+            "Crane rental sits under About us, then Core services.",
+            "CHECKED",
+            "mammoet.com menu, 22 Oct"
+          ],
+          "proposal": "Rent a crane as a first-level path.",
+          "doing": [
+            "Looks for crane rental under How we help, and does not find it.",
+            "CLIENT",
+            "Patricia's deck, p. 7"
+          ],
+          "question": [
+            "Where do I rent a crane?",
+            "HYPOTHESIS",
+            ""
+          ],
+          "pain": [
+            "Rental is hidden",
+            "",
+            "profile pains"
+          ],
+          "sub": "Looks for crane rental in the menu",
+          "proposal_src": "CLIENT, Patricia, 26 Oct: yes to rental in the main menu",
+          "chg2": [
+            "proposal"
+          ]
+        },
+        {
+          "stage": "Check it is local",
+          "touch": [
+            "Crane rental page and its branch list",
+            "CHECKED",
+            "mammoet.com/crane-rental, 22 Oct"
+          ],
+          "today": [
+            "Branch phones start halfway down. No location filter, no regional language, no cranes shown per location. The page lists the USA, where Mammoet rents no cranes.",
+            "CHECKED",
+            "mammoet.com/crane-rental, 22 Oct; Patricia's deck, p. 5; Justin, 26 Oct"
+          ],
+          "proposal": "One crane rental page for the eight rental markets: she picks her market, or we suggest it from her location. It shows the nearest branch and its phone.",
+          "doing": [
+            "Scrolls down to find her country's phone number.",
+            "CHECKED",
+            "mammoet.com/crane-rental, 22 Oct"
+          ],
+          "question": [
+            "Is there a branch near my site?",
+            "HYPOTHESIS",
+            "from the goal Nearest branch"
+          ],
+          "pain": [
+            "Nothing local on rental; Phones far down",
+            "",
+            "profile pains"
+          ],
+          "backstage": [
+            "Rental markets: Canada West, Canada Eastern, Netherlands, Belgium, Germany, Saudi Arabia, Denmark, Australia. No crane rental in the USA. Countries without an office, such as Finland, Hungary and Romania, go to the Dutch office.",
+            "CLIENT",
+            "Session 1, 26 Oct"
+          ],
+          "sub": "Looks for the nearest branch",
+          "chg2": [
+            "proposal",
+            "today",
+            "backstage"
+          ]
+        },
+        {
+          "stage": "Evaluate",
+          "touch": [
+            "Equipment pages and the fleet filter",
+            "CHECKED",
+            "mammoet.com/equipment, 22 Oct"
+          ],
+          "today": [
+            "The fleet filters by type only, not by capacity. Equipment pages are an outdated brochure.",
+            "CHECKED",
+            "mammoet.com/equipment, 22 Oct; Patricia's deck, p. 21"
+          ],
+          "proposal": "Filter cranes by capacity and show which markets offer them.",
+          "doing": [
+            "Checks whether the crane class she needs exists.",
+            "HYPOTHESIS",
+            ""
+          ],
+          "question": [
+            "Do they have the crane I need, here?",
+            "HYPOTHESIS",
+            "from the goal Right crane near me"
+          ],
+          "pain": [
+            "No capacity filter; Equipment pages are a brochure",
+            "",
+            "profile pains"
+          ],
+          "backstage": [
+            "Crane availability per market is wanted this year. Justin decides whether it goes into the first version; we ask him on 29 Oct. The Benelux crane configurator is out of the main scope for now.",
+            "CLIENT",
+            "Patricia's deck, p. 6; Session 1, 26 Oct; Patricia, 28 Oct"
+          ],
+          "sub": "Checks the crane class",
+          "chg2": [
+            "backstage"
+          ]
+        },
+        {
+          "stage": "Contact",
+          "touch": [
+            "Branch phone, branch email, contact form",
+            "CHECKED",
+            "mammoet.com, 22 Oct"
+          ],
+          "today": [
+            "The contact form starts with four choices. Crane rental is not one of them. The site is not built for phones.",
+            "CHECKED",
+            "mammoet.com/contact, 22 Oct; David, feedback"
+          ],
+          "proposal": "Tap to call, and a short rental form with one guided question, sent to the branch.",
+          "doing": [
+            "Most customers phone a contact they know. Others click Send an email for her country.",
+            "CLIENT",
+            "Patricia's deck, p. 5; Session 1, 26 Oct"
+          ],
+          "question": [
+            "Can I just call someone?",
+            "HYPOTHESIS",
+            ""
+          ],
+          "pain": [
+            "No rental option; Not mobile first",
+            "",
+            "profile pains"
+          ],
+          "backstage": [
+            "Rental enquiries from the general form mix with project enquiries.",
+            "HYPOTHESIS",
+            ""
+          ],
+          "sub": "Calls the branch or asks for a quote",
+          "chg2": [
+            "doing"
+          ]
+        },
+        {
+          "stage": "After contact",
+          "touch": [
+            "A call or email back from the branch",
+            "HYPOTHESIS",
+            ""
+          ],
+          "today": [
+            "We do not know how fast branches reply.",
+            "HYPOTHESIS",
+            ""
+          ],
+          "proposal": "A copy of the request and a follow-up within 24 hours, as in Patricia's target flow.",
+          "doing": [
+            "Waits for a call back.",
+            "HYPOTHESIS",
+            ""
+          ],
+          "question": [
+            "When will the branch answer?",
+            "HYPOTHESIS",
+            "from the goal Know when they answer"
+          ],
+          "pain": [
+            "Reply time unknown",
+            "",
+            "our guess"
+          ],
+          "backstage": [
+            "Patricia's target: a copy of the request and a follow-up by the right department within 24 hours.",
+            "CLIENT",
+            "Patricia's deck, p. 6"
+          ],
+          "sub": "Waits for a call back"
+        }
+      ],
+      "moment": "The first 30 seconds on a phone. If the number is not there, she may call someone else."
+    },
+    {
+      "key": "omar",
+      "name": "Used equipment buyer (Omar)",
+      "scenario": "Looks for an 8 to 16 year old crane, truck or trailer from Mammoet's fleet. Where it stands decides the deal.",
+      "scenario_src": "Justin at the kickoff, 42:39; Bram, 28 Oct",
+      "stages": [
+        {
+          "stage": "Search",
+          "touch": [
+            "Stock alerts first, 48 hours before the website. Then Google and Bing, ads by product and region, and a marketplace that brings many leads. Few come from mammoet.com.",
+            "CLIENT",
+            "Bram, 28 Oct"
+          ],
+          "today": [
+            "Lands on the used equipment home page. From mammoet.com the link is hard to find: under About us and far down the Equipment page. Nothing says it is a separate site.",
+            "CHECKED",
+            "Patricia's deck, p. 17; mammoet.com, 23 Oct"
+          ],
+          "proposal": "On mammoet.com: Used equipment in the Equipment menu and the top bar, marked as a separate site, and the used equipment block higher on the Equipment page.",
+          "sub": "Searches for a used crane",
+          "chg2": [
+            "proposal",
+            "touch"
+          ],
+          "proposal_src": "CLIENT, Bram and Patricia, 28 Oct"
+        },
+        {
+          "stage": "Navigate the site",
+          "touch": [
+            "Categories, then a capacity range: a 150 t crane means 130 to 200 t. Not by brand or model.",
+            "CLIENT",
+            "Patricia's deck, p. 17; Bram, 28 Oct"
+          ],
+          "today": [
+            "Clicks a category, then a model. The site language is not set by his region. Search fails on a model typed with a space, such as LTM 1090.",
+            "CLIENT",
+            "Patricia's deck, p. 17; Bram, 28 Oct"
+          ],
+          "proposal": "Language and region suggested from his location. He can change it.",
+          "sub": "Picks a category and model",
+          "proposal_src": "CLIENT, Bram, 28 Oct",
+          "chg2": [
+            "touch",
+            "today",
+            "proposal"
+          ]
+        },
+        {
+          "stage": "Check it is local",
+          "touch": [
+            "Unit cards on the category page",
+            "CHECKED",
+            "usedequipment.mammoet.com, 22 Oct"
+          ],
+          "today": [
+            "No location on the cards. He learns where the unit is only after opening it, and leaves if it is on another continent.",
+            "CLIENT",
+            "Patricia's deck, p. 17; checked 22 Oct"
+          ],
+          "proposal": "Region first, by the big Mammoet regions: about 3 machines from his region, then the rest, so no lead is missed. Location on every card.",
+          "sub": "Checks where the unit is",
+          "proposal_src": "CLIENT, Bram, 28 Oct",
+          "chg2": [
+            "proposal"
+          ]
+        },
+        {
+          "stage": "Evaluate",
+          "touch": [
+            "Unit page, specs",
+            "CLIENT",
+            "Patricia's deck, p. 17"
+          ],
+          "today": [
+            "Sold units are still listed, and price formats are mixed.",
+            "CHECKED",
+            "usedequipment.mammoet.com, 22 Oct"
+          ],
+          "proposal": "Location and price on the card, details behind a click. A clear status on every machine, one price format and a tech sheet.",
+          "sub": "Checks the unit's specs and price",
+          "proposal_src": "CLIENT, Bram, 28 Oct",
+          "chg2": [
+            "proposal"
+          ]
+        },
+        {
+          "stage": "Contact",
+          "touch": [
+            "Request a Quote form, or the phone number: older buyers often call.",
+            "CLIENT",
+            "Patricia's deck, p. 17; Bram, 28 Oct"
+          ],
+          "today": [
+            "The form is complicated, and many visitors miss the Request a Quote section.",
+            "CLIENT",
+            "Patricia's deck, p. 17"
+          ],
+          "proposal": "A short form, filled in with the machine. He adds his company name and an email or phone. One clear price request on every card and machine page.",
+          "sub": "Asks for a price",
+          "proposal_src": "CLIENT, Bram, 28 Oct",
+          "chg2": [
+            "touch",
+            "proposal"
+          ]
+        },
+        {
+          "stage": "After contact",
+          "touch": [
+            "Email or call from the used equipment team",
+            "CLIENT",
+            "Bram, 28 Oct"
+          ],
+          "today": [
+            "The team replies well within 24 hours and logs the request in the CRM. It follows up after 24 hours or later. Every buyer passes a compliance check: financial, geopolitical and tariffs.",
+            "CLIENT",
+            "Bram, 28 Oct"
+          ],
+          "proposal": "Confirm the request on screen and say when the team will reply.",
+          "sub": "Waits for an offer",
+          "chg2": [
+            "touch",
+            "today",
+            "proposal"
+          ]
+        }
+      ],
+      "moment": "The moment he sees the machine is on another continent. Today that happens too late."
+    },
+    {
+      "key": "claire",
+      "name": "Investor or analyst (Claire)",
+      "scenario": "Needs Mammoet's financial performance, ESG figures and governance in one place.",
+      "scenario_src": "Patricia's deck, p. 4",
+      "stages": [
+        {
+          "stage": "Search",
+          "touch": [
+            "Google: Mammoet investor relations",
+            "CLIENT",
+            "Patricia's deck, p. 13"
+          ],
+          "today": [
+            "Lands on About us.",
+            "CLIENT",
+            "Patricia's deck, p. 13"
+          ],
+          "proposal": "The search lands on a Financial information page.",
+          "sub": "Searches for Mammoet's results"
+        },
+        {
+          "stage": "Navigate the site",
+          "touch": [
+            "Main menu: About us, About Mammoet",
+            "CHECKED",
+            "mammoet.com, 22 Oct"
+          ],
+          "today": [
+            "Opens About us, then About Mammoet.",
+            "CLIENT",
+            "Patricia's deck, p. 15"
+          ],
+          "proposal": "Financial information as its own item under About us.",
+          "sub": "Looks for investor information"
+        },
+        {
+          "stage": "Evaluate",
+          "touch": [
+            "About Mammoet page",
+            "CLIENT",
+            "Patricia's deck, p. 13 and 15"
+          ],
+          "today": [
+            "Nothing related to investors, and a lot of irrelevant information.",
+            "CLIENT",
+            "Patricia's deck, p. 13 and 15; Patricia at the kickoff, 41:46"
+          ],
+          "proposal": "One page with ownership, governance, ESG and safety figures, Mammoet and SHV financials and reports, in English.",
+          "sub": "Reads facts and reports"
+        },
+        {
+          "stage": "After the visit",
+          "touch": [
+            "SHV website and annual report",
+            "RESEARCH",
+            "annualreport.shv.nl"
+          ],
+          "today": [
+            "She has to find Mammoet's figures in SHV's annual report.",
+            "HYPOTHESIS",
+            ""
+          ],
+          "proposal": "Link to the SHV reports from the page, so she does not have to look for them.",
+          "sub": "Looks elsewhere (SHV report)"
+        }
+      ],
+      "moment": "The first click from search. Today it lands on a page with nothing for her."
+    }
+  ]
+}

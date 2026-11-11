@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mammoet Home Wireframe</title>
+<style>
+:root{
+  --red:#FF0000;--black:#000;--white:#FFF;--off:#F0EFEE;--silver:#8C8C8C;--yellow:#F7FF00;
+  --ph:#BDBDBD;--ph-dark:#3A3A3A;
+  --m:35px;
+  --cols:12;
+}
+@supports (width:hypot(1px,1px)){
+  :root{--m:round(hypot(100vw,100vh)/48,1px)}
+}
+:root{
+  --g:calc(var(--m)*.75);
+  --fm:calc(var(--m)/2);
+  --col:calc((100vw - 2*var(--m) - (var(--cols) - 1)*var(--g))/var(--cols));
+  --R:calc(4*var(--col) + 3*var(--g));
+  --R2:calc((var(--R) - var(--g))/2);
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--white);color:var(--black);font:400 16px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:hidden}
+body.locked{overflow:hidden}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.caps{font-weight:700;text-transform:uppercase;line-height:.98;letter-spacing:-.01em}
+.h-xl{font-size:clamp(40px,5.6vw,84px)}
+.h-l{font-size:clamp(30px,3.6vw,52px)}
+.h-m{font-size:clamp(24px,2.5vw,36px)}
+.h-s{font-size:clamp(20px,1.6vw,24px)}
+.skip{position:absolute;left:-999px;top:0;background:var(--yellow);padding:12px;z-index:100}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px;box-shadow:0 0 0 5px var(--black)}
+
+/* Grid */
+.g{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:var(--g);padding-inline:var(--m)}
+.c3{grid-column:span 3}.c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c12{grid-column:span 12}
+.row-r{grid-auto-rows:var(--R)}
+.row-h{grid-auto-rows:var(--R2)}
+.stack{display:grid;gap:var(--g)}
+.group{margin-top:calc(var(--m)*2)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--g);padding-inline:var(--m);margin-bottom:var(--g)}
+
+/* Placeholder */
+.ph{position:relative;background-color:var(--ph);background-image:linear-gradient(to top right,transparent calc(50% - .5px),#0003 calc(50% - .5px),#0003 calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(to bottom right,transparent calc(50% - .5px),#0003 calc(50% - .5px),#0003 calc(50% + .5px),transparent calc(50% + .5px));min-height:0;min-width:0;flex:1 1 0;display:flex;align-items:center;justify-content:center;font-size:13px;text-align:center;padding:8px}
+.ph>span{background:var(--white);color:var(--black);padding:3px 8px}
+
+/* Frame: a photo inside a colour field */
+.f{display:flex;flex-direction:column;gap:var(--fm);padding:var(--fm);min-width:0;text-decoration:none;color:var(--black);transition:background-color .15s}
+.f.h{flex-direction:row}
+.f.h>*{flex:1 1 0;min-width:0}
+.f .t{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.f.h .t{justify-content:space-between}
+.t-w{color:var(--white)}
+.t-r{color:var(--red)}
+.bg-red{background:var(--red)}
+.bg-black{background:var(--black);color:var(--white)}
+.bg-off{background:var(--off)}
+.bg-silver{background:var(--silver)}
+.bg-white{background:var(--white)}
+a.f:hover,a.f:focus-visible{background:var(--yellow);color:var(--black)}
+a.f:hover .t-w,a.f:focus-visible .t-w,a.f:hover .t-r,a.f:focus-visible .t-r{color:var(--black)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;font-family:inherit;font-size:14px;font-weight:700;line-height:1.1;text-transform:uppercase;background:var(--black);color:var(--white);border:0;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--yellow);color:var(--black)}
+.btn.inv{background:var(--white);color:var(--black)}
+.lnk{white-space:nowrap;font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:24px}
+a.f:hover .btn,a.f:focus-visible .btn{background:var(--black);color:var(--white)}
+
+/* Header */
+.hd{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:calc(var(--g)*.9);height:72px;padding-inline:var(--m);color:var(--white);transition:background-color .15s,color .15s}
+.hd.solid,.hd.on-menu{background:var(--white);color:var(--black);box-shadow:0 1px 0 var(--ph)}
+.logo{font-size:24px;font-weight:800;letter-spacing:-.01em;text-decoration:none;margin-right:auto;color:inherit}
+.hb{background:none;border:0;color:inherit;font-family:inherit;font-size:15px;font-weight:700;line-height:1;min-height:44px;padding:0 4px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
+.hb:hover{text-decoration:underline;text-underline-offset:4px}
+.hb svg{width:18px;height:18px}
+.hd .contact{background:var(--red);color:var(--white);min-height:44px;padding:0 18px;display:inline-flex;align-items:center;font-weight:700;font-size:15px;text-decoration:none}
+.hd .contact:hover{background:var(--yellow);color:var(--black)}
+
+/* Hero */
+.hero{position:relative;height:76vh;min-height:440px;display:flex}
+.hero .ph{flex:1;background-color:var(--ph-dark);background-image:linear-gradient(to top right,transparent calc(50% - .5px),#fff3 calc(50% - .5px),#fff3 calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(to bottom right,transparent calc(50% - .5px),#fff3 calc(50% - .5px),#fff3 calc(50% + .5px),transparent calc(50% + .5px))}
+.hero>.ph{align-items:flex-start;padding-top:96px}
+.hero-copy{position:absolute;left:var(--m);right:var(--m);bottom:var(--m);display:flex;flex-direction:column;align-items:flex-start;gap:var(--g);color:var(--white);pointer-events:none}
+.hero-copy>*{pointer-events:auto}
+.hero-copy h1{max-width:16ch}
+.pause{position:absolute;right:var(--m);bottom:var(--m);width:44px;height:44px;background:var(--white);color:var(--black);border:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.pause:hover{background:var(--yellow)}
+.hero-b{display:none;background:var(--red);padding:calc(72px + var(--fm)) var(--fm) var(--fm);height:82vh;min-height:520px;flex-direction:column;gap:var(--fm)}
+.hero-b .top{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--g);padding-inline:calc(var(--m) - var(--fm))}
+.hero-b .top h1{color:var(--white);font-size:clamp(30px,3.6vw,52px)}
+.hero-b .vid{position:relative;flex:1;display:flex;min-height:0}
+.hero-b .vid .ph{flex:1;background-color:var(--ph-dark);background-image:linear-gradient(to top right,transparent calc(50% - .5px),#fff3 calc(50% - .5px),#fff3 calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(to bottom right,transparent calc(50% - .5px),#fff3 calc(50% - .5px),#fff3 calc(50% + .5px),transparent calc(50% + .5px))}
+.hero-b .pause{right:var(--fm);bottom:var(--fm)}
+body.hero-2 .hd:not(.solid):not(.on-menu) .contact{background:var(--black)}
+body.hero-2 .hero{display:none}
+body.hero-2 .hero-b{display:flex}
+
+
+/* Hero, option C: I need strip */
+.hero-c{display:none;flex-direction:column;height:86vh;min-height:520px}
+.hc-media{position:relative;flex:1;display:flex;min-height:0}
+.hc-media>.ph{flex:1}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--black);color:var(--white)}
+.strip a{display:flex;align-items:center;gap:calc(var(--g)*.6);padding:var(--fm) var(--m);min-height:88px;text-decoration:none;color:inherit;transition:background-color .15s}
+.strip a:hover,.strip a:focus-visible{background:var(--yellow);color:var(--black)}
+.strip .si{width:28px;height:28px;flex:none}
+.strip .sa{width:22px;height:22px;flex:none;margin-left:auto}
+.strip .st{display:grid;gap:2px;min-width:0}
+.strip small{font-size:13px;line-height:1.1}
+.strip b{font-size:17px;line-height:1.15}
+.strip{grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:0 var(--g);padding-inline:var(--m)}
+.strip a{grid-column:span 3;padding:0;min-height:104px;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px}
+.strip small{font-size:14px;line-height:1.1;font-weight:400}
+.strip b{font-size:clamp(18px,1.8vw,26px);line-height:1;font-weight:700;letter-spacing:-.025em}
+.strip a:hover,.strip a:focus-visible{background:none;color:var(--red)}
+body.hero-3 .hero{display:none}
+body.hero-3 .hero-c{display:flex}
+body.hero-3 .choice{display:none}
+
+/* Vertical project cards */
+.card{aspect-ratio:3/5}
+.card .ph{flex:7 1 0}
+.card .t{flex:5 1 0;justify-content:space-between}
+.card .meta{font-size:14px}
+
+/* Quick quote */
+.qq{display:flex;flex-direction:column;gap:var(--fm);padding:var(--fm) var(--fm) var(--fm)}
+.qq label{display:grid;gap:4px;font-size:14px;font-weight:700}
+.qq input{width:100%;height:44px;border:0;background:var(--white);padding:0 10px;font:inherit;font-weight:400;border-radius:0;color:var(--black)}
+.qq input::placeholder{color:#595959}
+.qq .two{display:grid;grid-template-columns:1fr 1fr;gap:var(--fm)}
+
+/* Mammoet in country */
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:var(--fm) var(--g);margin-top:auto}
+.figs b{display:block;font-size:clamp(28px,3vw,44px);line-height:1}
+.figs span{font-size:14px}
+.local{display:flex;flex-wrap:wrap;gap:8px var(--g);align-items:center}
+
+/* Footer */
+.ft{margin-top:calc(var(--m)*2);background:var(--black);color:var(--white);padding:calc(var(--m)*1.5) var(--m) var(--m)}
+.ft .cols{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:var(--g)}
+.ft h3{font-size:15px;margin-bottom:10px}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:14px}
+.ft a{text-decoration:none}
+.ft a:hover{text-decoration:underline}
+.ft .legal{display:flex;flex-wrap:wrap;gap:6px var(--g);margin-top:calc(var(--m)*1.5);padding-top:var(--fm);border-top:1px solid var(--silver);font-size:13px}
+
+/* Open menu */
+.mn{position:fixed;inset:72px 0 0;z-index:19;background:var(--black);color:var(--white);display:none;flex-direction:column;overflow:auto}
+.mn.open{display:flex}
+.mn .cols{flex:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--g);padding:var(--m)}
+.mn .l1{grid-column:span 5;list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.mn .l1 button,.mn .l1>li>a{width:100%;background:none;border:0;border-top:1px solid #555;color:inherit;font-family:inherit;font-size:clamp(28px,3.2vw,46px);font-weight:700;line-height:1;text-transform:uppercase;letter-spacing:-.01em;text-align:left;padding:.42em 0;display:flex;justify-content:space-between;align-items:center;cursor:pointer;text-decoration:none}
+.mn .l1 li[data-on] button,.mn .l1 li[data-on]>a{color:var(--yellow)}
+.mn .chev{width:18px;height:18px;flex:none}
+.mn .l2{grid-column:span 4;font-size:17px}
+.mn .panel{display:none;flex-direction:column;gap:12px;align-items:flex-start}
+.mn .panel.on{display:flex}
+.mn .panel a:not(.btn){text-decoration:none;font-weight:700}
+.mn .panel a:not(.btn):hover{text-decoration:underline;text-underline-offset:4px}
+.mn .muted{color:#BDBDBD;font-size:14px;font-weight:400}
+.mn .promo{background:#1E1E1E;padding:var(--fm);display:grid;gap:10px;width:100%;margin-top:8px}
+.mn .mach{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mn .mach .ph{height:64px;flex:none}
+.mn .mach small{display:block;font-size:13px;margin-top:4px;line-height:1.3}
+.mn .l3{grid-column:span 3;display:flex;flex-direction:column;gap:12px;font-size:17px}
+.mn .l3 ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.mn .l3 a:not(.btn){text-decoration:none;font-weight:700}
+.mn .l3 a:not(.btn):hover{text-decoration:underline;text-underline-offset:4px}
+.mn .ctry{display:flex;flex-wrap:wrap;gap:8px var(--g);padding:var(--fm) var(--m);background:var(--white);color:var(--black);font-size:15px;align-items:center}
+.ext::after{content:"\2197";margin-left:.3em;font-weight:400}
+.mn .mobile-tools{display:none}
+/* Horizontal menu row: shown from 1200px, burger below that */
+.rw,.hd .cw{display:none}
+.ri{background:none;border:0;color:inherit;font-family:inherit;font-size:15px;font-weight:700;line-height:1;padding:0;cursor:pointer;display:inline-flex;align-items:center;gap:4px;text-decoration:none;white-space:nowrap}
+.ri:hover{box-shadow:inset 0 -3px 0 currentColor}
+.ri[aria-expanded="true"]{box-shadow:inset 0 -3px 0 var(--red)}
+.rchev{width:16px;height:16px;flex:none}
+[aria-expanded="true"]>.rchev{transform:rotate(180deg)}
+.hd .cw{gap:4px;border:0;cursor:pointer;font-family:inherit;line-height:1}
+.hd .cw[aria-expanded="true"]{background:var(--yellow);color:var(--black)}
+.mn .pc{display:contents}
+.mn .mk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mn .panel a.lead{font-size:clamp(20px,1.6vw,24px);line-height:1.1}
+
+
+/* Review notes: not part of the design */
+.note{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;padding:10px var(--m) 0;font:13px/1.35 ui-monospace,Menlo,monospace;color:#444}
+.note b{color:var(--black)}
+.tag{font-weight:700;font-size:10px;padding:2px 5px;letter-spacing:.03em}
+.tag.cl{background:#B3F4EF;color:#0B4F4A}
+.tag.hy{background:#FFD2A6;color:#6B3A00}
+body.no-notes .note{display:none}
+.rv{position:fixed;right:12px;bottom:12px;z-index:50;display:flex;gap:4px;background:#fff;box-shadow:0 0 0 1px #0004,0 4px 16px #0003;padding:4px;font:12px/1 ui-monospace,Menlo,monospace}
+.rv button{border:0;background:#EEE;color:#000;padding:9px;font:inherit;cursor:pointer;min-height:32px}
+.rv button[aria-pressed=true]{background:#1F5FD0;color:#fff}
+.ov{position:fixed;inset:0;z-index:40;pointer-events:none;display:none;padding-inline:var(--m)}
+.ov>div{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:var(--g);height:100%}
+.ov i{background:#FF00FF22}
+body.grid .ov{display:block}
+
+/* Phone: 6 x 12, per the brand book's narrow layouts */
+@media (max-width:767px){
+  .hero-c{height:auto;min-height:0}
+  .hc-media{height:62vh;min-height:360px;flex:none}
+  .hc-media .hero-copy{bottom:calc(var(--m) + 56px)}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip a{min-height:84px}
+  .strip b{font-size:18px}
+  .strip .sa{display:none}
+  .strip b{font-size:15px}
+  :root{--cols:6}
+  .c3,.c4,.c5,.c6,.c7,.c12{grid-column:span 6}
+  .row-r,.row-h{grid-auto-rows:auto}
+  .tile{min-height:360px}
+  .tile-h{min-height:150px}
+  .row-r>.f.h{flex-direction:column}
+  .row-r>.f.h>.ph{min-height:220px;flex:none}
+  .row-h>.f.h{min-height:150px}
+  .row-h>.f.h .h-m{font-size:20px}
+  .row-r>.f>.ph{min-height:220px;flex:1 0 auto}
+  .hd{height:60px}
+  .logo{font-size:20px}
+  .hd .opt{display:none}
+  .hero{height:70vh;min-height:380px}
+  .hero-b{padding-top:calc(60px + var(--fm));height:78vh}
+  .hero-copy{bottom:calc(var(--m) + 56px)}
+  .rail{display:flex;gap:var(--g);overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:var(--m);scrollbar-width:none}
+  .rail>*{flex:0 0 78%;scroll-snap-align:center}
+  .rail>article{min-height:360px}
+  .qq .two{grid-template-columns:1fr}
+  .figs{margin-top:var(--g)}
+  .fig-block{min-height:300px}
+  .ft .cols{grid-template-columns:1fr 1fr}
+  .mn{inset:60px 0 0}
+  .mn .cols{display:block;padding:var(--m)}
+  .mn .l1 button,.mn .l1>li>a{font-size:30px}
+  .mn .l2,.mn .l3{margin-top:var(--m)}
+  .mn .l1 li .mslot{padding:4px 0 var(--m)}
+  .mn .mobile-tools{display:flex;gap:var(--g);padding:0 0 var(--fm)}
+  .rv{left:12px;right:auto;bottom:8px}
+  .rv button{padding:6px}
+}
+@media (min-width:768px){.mslot{display:none}}
+@media (min-width:1200px){
+  .logo{margin-right:calc(var(--g)*.5)}
+  .rw{display:flex;align-self:stretch;gap:calc(var(--g)*.8);margin-right:auto}
+  .hd a.contact,.hd .mb{display:none}
+  .hd .cw{display:inline-flex}
+  .mn{inset:72px 0 auto;max-height:calc(100vh - 72px)}
+  .mn .l1{display:none}
+  .mn .cols{flex:none}
+  .mn .l2{grid-column:span 8}
+  .mn .l3{grid-column:span 4;border-left:1px solid #555;padding-left:var(--g)}
+  .mn .panel.on{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:var(--g);align-items:start;align-content:start;min-height:376px}
+  .mn .pc{display:flex;flex-direction:column;gap:12px;align-items:flex-start;min-width:0}
+  .mn .s2{grid-column:span 2}.mn .s3{grid-column:span 3}.mn .s4{grid-column:span 4}.mn .sf{grid-column:1/-1}
+  .mn .sf .promo{margin-top:0}
+  .mn .mk{grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:12px var(--g)}
+  .mn .promo .btn{justify-self:start}
+  .mn .mach .ph{height:96px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hd" id="hd">
+  <a class="logo" href="#main">MAMMOET</a>
+  <nav class="rw" aria-label="Main menu">
+    <button class="ri" type="button" data-p="rent" aria-expanded="false" aria-controls="mn">Crane rental<svg class="rchev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <button class="ri" type="button" data-p="proj" aria-expanded="false" aria-controls="mn">Projects<svg class="rchev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <button class="ri" type="button" data-p="equip" aria-expanded="false" aria-controls="mn">Equipment<svg class="rchev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <button class="ri" type="button" data-p="about" aria-expanded="false" aria-controls="mn">About us<svg class="rchev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <a class="ri" href="#main">News</a>
+  </nav>
+  <button class="hb opt" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>Search</button>
+  <button class="hb opt" type="button">Netherlands, EN</button>
+  <a class="contact" href="#contact">Contact</a>
+  <button class="contact cw" type="button" data-p="cont" aria-expanded="false" aria-controls="mn">Contact<svg class="rchev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+  <button class="hb mb" id="menuBtn" type="button" aria-expanded="false" aria-controls="mn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path id="menuIco" d="M3 7h18M3 12h18M3 17h18"/></svg><span id="menuLbl">Menu</span></button>
+</header>
+
+<nav class="mn" id="mn" aria-label="Menu content">
+  <div class="cols">
+    <div class="mobile-tools"><button class="hb" type="button">Search</button><button class="hb" type="button">Netherlands, EN</button></div>
+    <ul class="l1" id="l1">
+      <li data-p="rent"><button type="button">Crane rental<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></li>
+      <li data-p="proj"><button type="button">Projects<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></li>
+      <li data-p="equip"><button type="button">Equipment<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></li>
+      <li data-p="about"><button type="button">About us<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></li>
+      <li data-p="none"><a href="#main">News</a></li>
+      <li data-p="cont"><button type="button">Contact<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></li>
+    </ul>
+    <div class="l2" id="l2">
+      <div class="panel" data-panel="rent">
+        <div class="pc s4">
+          <a class="lead" href="#main">Rent a crane in the Netherlands</a>
+          <span class="muted">[nearest branch] · [local phone]</span>
+          <a class="btn inv" href="#contact">Get a quick quote</a>
+        </div>
+        <div class="pc s4">
+          <span class="muted">Other markets</span>
+          <ul class="mk">
+            <li><a href="#main">Canada West</a></li><li><a href="#main">Canada East</a></li><li><a href="#main">Belgium</a></li><li><a href="#main">Germany</a></li><li><a href="#main">Saudi Arabia</a></li><li><a href="#main">Denmark</a></li><li><a href="#main">Australia</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="panel" data-panel="proj">
+        <div class="pc s3">
+          <a class="lead" href="#main">Case studies</a>
+          <span class="muted">Your country first</span>
+          <a href="#main">Filter by sector</a>
+        </div>
+        <div class="pc s3">
+          <a href="#main">Heavy lifting</a>
+          <a href="#main">Heavy transport</a>
+          <a href="#main">Industrial solutions</a>
+        </div>
+        <div class="pc s2">
+          <a class="ext" href="#main">Training for your crew</a>
+          <span class="muted">Only where courses exist</span>
+        </div>
+        <div class="pc sf">
+          <div class="promo">
+            <a href="#main">Projects in the Netherlands</a>
+            <div class="mach">
+              <div><div class="ph"></div><small>[project]<br>[sector]<br>[place]</small></div>
+              <div><div class="ph"></div><small>[project]<br>[sector]<br>[place]</small></div>
+              <div><div class="ph"></div><small>[project]<br>[sector]<br>[place]</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="panel" data-panel="equip">
+        <div class="pc sf">
+          <a href="#main">Cranes</a>
+          <a href="#main">Transport</a>
+          <a href="#main">Special equipment</a>
+          <a href="#main">Fleet by capacity</a>
+        </div>
+        <div class="pc sf">
+          <div class="promo">
+            <a class="ext" href="#main">Used equipment for sale</a>
+            <div class="mach">
+              <div><div class="ph"></div><small>[machine]<br>[location]<br>[price]</small></div>
+              <div><div class="ph"></div><small>[machine]<br>[location]<br>[price]</small></div>
+              <div><div class="ph"></div><small>[machine]<br>[location]<br>[price]</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="panel" data-panel="about">
+        <div class="pc s4">
+          <a href="#main">About Mammoet</a>
+          <a href="#main">Ethics and compliance</a>
+          <a href="#main">Safety</a>
+          <a href="#main">Sustainability</a>
+          <a href="#main">Investors and financial information</a>
+        </div>
+      </div>
+      <div class="panel" data-panel="cont">
+        <div class="pc s4">
+          <a class="lead" href="#contact">What do you need?</a>
+          <a href="#contact">Locations</a>
+          <span>[local phone]</span>
+        </div>
+      </div>
+    </div>
+    <div class="l3">
+      <span class="muted">More from Mammoet</span>
+      <div class="promo">
+        <a class="ext" href="#main">Mammoet Academy</a>
+        <span class="muted">Next course: [course name]<br>[date] · [location]</span>
+        <a class="btn inv" href="#main">All courses</a>
+      </div>
+      <ul>
+        <li><a class="ext" href="#main">Used equipment</a></li>
+        <li><a class="ext" href="#main">Careers</a></li>
+        <li><a class="ext" href="#main">Store</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ctry"><b>Mammoet in the Netherlands</b><span>[office]</span><span>[local phone]</span><a class="lnk" href="#contact">Locations</a><a class="lnk" href="#main">Change location</a></div>
+</nav>
+
+<main id="main">
+  <!-- 1. Hero, option A: full width -->
+  <section class="hero" id="heroA" aria-label="Hero">
+    <div class="ph"><span>Moving footage, project near you</span></div>
+    <div class="hero-copy">
+      <h1 class="caps h-xl">Enabling the energy transition</h1>
+      <a class="btn inv" href="#projects">See the project</a>
+    </div>
+    <button class="pause" type="button" aria-label="Pause video"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1h4v14H3zM9 1h4v14H9z"/></svg></button>
+  </section>
+  <!-- 1. Hero, option B: video in a frame -->
+  <section class="hero-b" id="heroB" aria-label="Hero, video in a frame">
+    <div class="top"><h1 class="caps">Enabling the energy transition</h1><a class="btn" href="#projects">See the project</a></div>
+    <div class="vid"><div class="ph"><span>Moving footage, wider than 16:9</span></div><button class="pause" type="button" aria-label="Pause video"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1h4v14H3zM9 1h4v14H9z"/></svg></button></div>
+  </section>
+  <!-- 1. Hero, option C: I need strip along the bottom -->
+  <section class="hero-c" id="heroC" aria-label="Hero with choices">
+    <div class="hc-media"><div class="ph"><span>Moving footage, project near you</span></div>
+      <div class="hero-copy"><h1 class="caps h-xl">From first drawing to final position</h1></div>
+      <button class="pause" type="button" aria-label="Pause video"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1h4v14H3zM9 1h4v14H9z"/></svg></button>
+    </div>
+    <nav class="strip" aria-label="What do you need?"><a href="#main"><small>I need</small><b>Crane rental</b></a><a href="#projects"><small>I need</small><b>Project support</b></a><a href="#main"><small>I need</small><b>Used equipment</b></a><a href="#main"><small>I'm an</small><b>Investor or partner</b></a></nav>
+  </section>
+  <p class="note"><b>1 Hero</b><span class="tag cl">CLIENT</span>Moving footage per country, new about every 2 weeks, strong title in the visitor's language.<span class="tag hy">HYPOTHESIS</span>Height leaves block 2 visible on the first screen. Options A, B and C in the bar below right. C is the I need strip, it replaces the tile rows.</p>
+
+  <!-- 2. Choices -->
+  <p class="note"><b>2 Choices</b><span class="tag cl">CLIENT</span>Clear choices in the grid, no I NEED bar (Justin, 2 Nov).<span class="tag hy">HYPOTHESIS</span>Replaces the What do you need? form. Lower row smaller: Investors stay not prominent.</p>
+  <div class="g row-r choice" style="margin-top:var(--g)">
+    <a class="f c6 tile bg-red" href="#main"><div class="ph"><span>Photo, crane in the Netherlands</span></div><div class="t"><h2 class="caps h-m t-w">Crane rental</h2><p>Rent a crane in the Netherlands.</p></div></a>
+    <a class="f c6 tile bg-black" href="#projects"><div class="ph"><span>Photo, project near you</span></div><div class="t"><h2 class="caps h-m t-r">Projects</h2><p>Projects near you and worldwide.</p></div></a>
+  </div>
+  <div class="g row-h choice" style="margin-top:var(--g)">
+    <a class="f h c6 tile-h bg-off" href="#main"><div class="ph"><span>Machine</span></div><div class="t"><h2 class="caps h-s">Used equipment</h2><p>Machines for sale, your region first.</p><span class="lnk ext">See machines</span></div></a>
+    <a class="f h c6 tile-h bg-silver" href="#main"><div class="ph"><span>Photo</span></div><div class="t"><h2 class="caps h-s">Investors</h2><p>Financial information.</p><span class="lnk">Go to investors</span></div></a>
+  </div>
+
+  <!-- 3. Project stories near you -->
+  <p class="note"><b>3 Project stories near you</b><span class="tag cl">CLIENT</span>Country first, each ends in a next step. Vertical formats from the brand book. Local contact can sit next to any block.</p>
+  <section class="group" id="projects" style="margin-top:var(--fm)">
+    <div class="head"><h2 class="caps h-l">Happening near you</h2><a class="lnk" href="#main">All projects</a></div>
+    <div class="g rail">
+      <a class="f c3 card bg-red" href="#main"><div class="ph"><span>Photo</span></div><div class="t"><div><p class="meta">[sector] · [location]</p><h3 class="caps h-s t-w" style="margin-top:6px">[Project name, two lines at most]</h3></div><span class="lnk">See the project</span></div></a>
+      <a class="f c3 card bg-black" href="#main"><div class="ph"><span>Video, play</span></div><div class="t"><div><p class="meta">[sector] · [location]</p><h3 class="caps h-s t-r" style="margin-top:6px">[Project name, two lines at most]</h3></div><span class="lnk">Watch the video</span></div></a>
+      <a class="f c3 card bg-off" href="#main"><div class="ph"><span>Photo</span></div><div class="t"><div><p class="meta">[sector] · [location]</p><h3 class="caps h-s" style="margin-top:6px">[Project name, two lines at most]</h3></div><span class="lnk">See the project</span></div></a>
+      <a class="f c3 card bg-silver" href="#contact"><div class="ph"><span>Portrait</span></div><div class="t"><div><p class="meta">Your local contact</p><h3 class="caps h-s" style="margin-top:6px">[Name]</h3><p class="meta">[role] · [local phone]</p></div><span class="lnk">Talk to [name]</span></div></a>
+    </div>
+  </section>
+
+  <!-- 4. Social posts -->
+  <p class="note"><b>4 Social posts</b><span class="tag cl">CLIENT</span>Instead of news. Read on the site, without leaving it (Justin, 29 Oct). Effort to check with developers.</p>
+  <section class="group" style="margin-top:var(--fm)">
+    <div class="head"><h2 class="caps h-l">Latest from our sites</h2><a class="lnk" href="#main">All news</a></div>
+    <div class="g rail row-r">
+      <article class="f c3 bg-off"><div class="ph"><span>Post image</span></div><div class="t"><p>[post text, two lines at most]</p><p class="meta" style="font-size:14px">[date]</p></div></article>
+      <article class="f c3 bg-off"><div class="ph"><span>Post video</span></div><div class="t"><p>[post text, two lines at most]</p><p class="meta" style="font-size:14px">[date]</p></div></article>
+      <article class="f c3 bg-off"><div class="ph"><span>Post image</span></div><div class="t"><p>[post text, two lines at most]</p><p class="meta" style="font-size:14px">[date]</p></div></article>
+      <article class="f c3 bg-off"><div class="ph"><span>Post image</span></div><div class="t"><p>[post text, two lines at most]</p><p class="meta" style="font-size:14px">[date]</p></div></article>
+    </div>
+  </section>
+
+  <!-- 5. Flexible block -->
+  <p class="note"><b>5 Flexible block for this market</b><span class="tag cl">CLIENT</span>Editors choose per country: a campaign, a sector such as nuclear in Canada, a seasonal Academy note. Industries for your country when nothing runs.</p>
+  <div class="g row-r" style="margin-top:var(--fm)">
+    <a class="f h c12 bg-red" href="#main"><div class="t" style="flex:5 1 0"><h2 class="caps h-l t-w">Campaign at Adipack</h2><p>[short text, four lines at most]</p><span class="btn">Read more</span></div><div class="ph" style="flex:7 1 0"><span>Photo, campaign or market highlight</span></div></a>
+  </div>
+
+  <!-- 6 and 7. Quick quote, one line -->
+  <p class="note"><b>6 Quick quote</b><span class="tag cl">CLIENT</span>A push for people who skipped the choices. <b>7 One line</b><span class="tag hy">HYPOTHESIS</span>Wording is an example.</p>
+  <div class="g" style="margin-top:var(--fm)" id="contact">
+    <form class="qq c6 bg-off" onsubmit="return false">
+      <h2 class="caps h-s">Get a quick quote</h2>
+      <label>What do you need to lift or move?<input type="text" autocomplete="off"></label>
+      <div class="two"><label>Where?<input type="text" value="Netherlands" autocomplete="off"></label><label>Email or phone<input type="text" autocomplete="off"></label></div>
+      <div style="display:flex;gap:var(--g);align-items:center;flex-wrap:wrap;margin-top:auto"><button class="btn" type="submit">Send</button><span style="font-size:14px">A reply within 24 hours, and a copy to you.</span></div>
+    </form>
+    <div class="f c6 bg-black" style="justify-content:flex-end"><p class="caps h-l t-r">From first move to final position.</p></div>
+  </div>
+
+  <!-- 8. Careers -->
+  <p class="note"><b>8 Careers</b><span class="tag cl">CLIENT</span>Small, not at the top. Leads to the recruitment site. Only where open roles exist.</p>
+  <div class="g row-h" style="margin-top:var(--fm)">
+    <a class="f h c12 tile-h bg-off" href="#main"><div class="ph" style="flex:5 1 0"><span>Photo or moving image</span></div><div class="t" style="flex:7 1 0"><h2 class="caps h-m">We need riggers, mechanics and crane operators in the Netherlands.</h2><span class="lnk ext">See open roles</span></div></a>
+  </div>
+
+  <!-- Mammoet in country -->
+  <p class="note"><b>Mammoet in the Netherlands</b><span class="tag hy">HYPOTHESIS</span>Directly above the footer. Half and half with the photo in a frame (Justin, 3 Nov, on Concept 1). Figures are empty on purpose.</p>
+  <div class="g row-r" style="margin-top:var(--fm)">
+    <div class="f c6 bg-black fig-block"><h2 class="caps h-m">Mammoet in the Netherlands, at a glance</h2><div class="figs"><div><b>[year]</b><span>First project here</span></div><div><b>[number]</b><span>People here</span></div><div><b>[number]</b><span>Projects delivered</span></div><div><b class="t-r">[tonnes]</b><span>Heaviest lift here</span></div></div></div>
+    <div class="f c6 bg-off"><div class="ph"><span>Photo of the local team</span></div></div>
+  </div>
+  <div class="g" style="margin-top:var(--g)">
+    <div class="c12 bg-off f"><div class="local"><b>[office]</b><span style="font-weight:700">[local phone]</span><a class="lnk" href="#contact">Locations</a><a class="lnk" href="#main">Change location</a></div></div>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="cols">
+    <div><h3>Crane rental</h3></div>
+    <div><h3>Projects</h3><ul><li><a href="#main">Case studies</a></li><li><a href="#main">Heavy lifting</a></li><li><a href="#main">Heavy transport</a></li><li><a href="#main">Industrial solutions</a></li></ul></div>
+    <div><h3>Equipment</h3><ul><li><a href="#main">Fleet by capacity</a></li></ul></div>
+    <div><h3>Sectors</h3><ul><li><a href="#main">Oil and gas</a></li><li><a href="#main">Offshore</a></li><li><a href="#main">Onshore wind</a></li><li><a href="#main">Offshore wind</a></li><li><a href="#main">Civil engineering</a></li><li><a href="#main">Ports and shipyards</a></li><li><a href="#main">Mining and metals</a></li><li><a href="#main">Power grid</a></li><li><a href="#main">Nuclear power</a></li><li><a href="#main">Data centres</a></li></ul></div>
+    <div><h3>About us</h3><ul><li><a href="#main">About Mammoet</a></li><li><a href="#main">Safety</a></li><li><a href="#main">Sustainability</a></li><li><a href="#main">Investors</a></li></ul></div>
+    <div><h3>News</h3></div>
+    <div><h3>Contact</h3><ul><li><a href="#contact">Contact</a></li><li><a href="#contact">Locations</a></li></ul></div>
+    <div><h3>Other Mammoet sites</h3><ul><li><a class="ext" href="#main">Used equipment</a></li><li><a class="ext" href="#main">Academy</a></li><li><a class="ext" href="#main">Careers</a></li><li><a class="ext" href="#main">Store</a></li></ul></div>
+  </div>
+  <div class="legal"><span>Location</span><span>Language</span><span>Social links</span><span>Disclaimer</span><span>Terms and conditions</span><span>Privacy statement</span><span>Anti-slavery statement</span><span>UK Gender Pay Gap Report</span><span>Workers Welfare Statement</span><span>Site map</span></div>
+</footer>
+
+<div class="rv" role="group" aria-label="Review controls">
+  <button type="button" id="rvA" aria-pressed="true">Hero A</button>
+  <button type="button" id="rvB" aria-pressed="false">Hero B</button>
+  <button type="button" id="rvC" aria-pressed="false">Hero C</button>
+  <button type="button" id="rvGrid" aria-pressed="false">Grid</button>
+  <button type="button" id="rvNotes" aria-pressed="true">Notes</button>
+</div>
+<div class="ov" aria-hidden="true"><div id="ovg"></div></div>
+
+<script>
+(function () {
+  var body = document.body, hd = document.getElementById('hd'), mn = document.getElementById('mn');
+  var btn = document.getElementById('menuBtn'), lbl = document.getElementById('menuLbl'), ico = document.getElementById('menuIco');
+  var items = [].slice.call(document.querySelectorAll('#l1>li')), panels = [].slice.call(document.querySelectorAll('.panel'));
+  var phone = window.matchMedia('(max-width:767px)'), wide = window.matchMedia('(min-width:1200px)');
+  var rowBtns = [].slice.call(document.querySelectorAll('.hd [data-p]')), activeBtn = null;
+
+  function setOn(li) {
+    items.forEach(function (x) { x.removeAttribute('data-on'); var s = x.querySelector('.mslot'); if (s) s.remove(); });
+    panels.forEach(function (p) { p.classList.remove('on'); });
+    if (!li) return;
+    li.setAttribute('data-on', '');
+    var p = document.querySelector('.panel[data-panel="' + li.dataset.p + '"]');
+    if (!p) return;
+    if (phone.matches) {
+      var slot = document.createElement('div');
+      slot.className = 'mslot';
+      var c = p.cloneNode(true); c.classList.add('on'); slot.appendChild(c); li.appendChild(slot);
+    } else { p.classList.add('on'); }
+  }
+  items.forEach(function (li) {
+    li.addEventListener('mouseenter', function () { if (!phone.matches) setOn(li); });
+    var b = li.querySelector('button');
+    if (!b) return;
+    b.addEventListener('focus', function () { if (!phone.matches) setOn(li); });
+    b.addEventListener('click', function () {
+      if (phone.matches && li.hasAttribute('data-on')) { setOn(null); return; }
+      setOn(li);
+    });
+  });
+  function setMenu(open) {
+    mn.classList.toggle('open', open);
+    hd.classList.toggle('on-menu', open);
+    body.classList.toggle('locked', open && !wide.matches);
+    btn.setAttribute('aria-expanded', String(open));
+    lbl.textContent = open ? 'Close' : 'Menu';
+    ico.setAttribute('d', open ? 'M5 5l14 14M19 5L5 19' : 'M3 7h18M3 12h18M3 17h18');
+    if (open && !wide.matches) setOn(phone.matches ? null : items[0]);
+    if (!open) { setRow(null); setOn(null); }
+  }
+  function setRow(b) {
+    activeBtn = b;
+    rowBtns.forEach(function (x) { x.setAttribute('aria-expanded', String(x === b)); });
+    panels.forEach(function (p) { p.classList.toggle('on', !!b && p.dataset.panel === b.dataset.p); });
+  }
+  rowBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (activeBtn === b) { setMenu(false); return; }
+      setMenu(true); setRow(b);
+    });
+  });
+  btn.addEventListener('click', function () { setMenu(!mn.classList.contains('open')); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || !mn.classList.contains('open')) return;
+    var back = activeBtn || btn;
+    setMenu(false); back.focus();
+  });
+  document.addEventListener('click', function (e) {
+    if (wide.matches && mn.classList.contains('open') && !mn.contains(e.target) && !hd.contains(e.target)) setMenu(false);
+  });
+  mn.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+  hd.addEventListener('click', function (e) { if (wide.matches && e.target.closest('a')) setMenu(false); });
+  wide.addEventListener('change', function () { setMenu(false); });
+  window.addEventListener('scroll', function () { if (wide.matches && mn.classList.contains('open')) setMenu(false); }, { passive: true });
+
+  function onScroll() {
+    var h = document.getElementById(body.classList.contains('hero-2') ? 'heroB' : body.classList.contains('hero-3') ? 'heroC' : 'heroA').offsetHeight;
+    hd.classList.toggle('solid', window.scrollY > h - hd.offsetHeight);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+
+  var a = document.getElementById('rvA'), b = document.getElementById('rvB'), g = document.getElementById('rvGrid'), n = document.getElementById('rvNotes');
+  var c = document.getElementById('rvC');
+  function hero(k) { body.classList.toggle('hero-2', k === 'b'); body.classList.toggle('hero-3', k === 'c'); a.setAttribute('aria-pressed', String(k === 'a')); b.setAttribute('aria-pressed', String(k === 'b')); c.setAttribute('aria-pressed', String(k === 'c')); onScroll(); }
+  a.onclick = function () { hero('a'); };
+  b.onclick = function () { hero('b'); };
+  c.onclick = function () { hero('c'); };
+  g.onclick = function () { g.setAttribute('aria-pressed', String(body.classList.toggle('grid'))); };
+  n.onclick = function () { n.setAttribute('aria-pressed', String(!body.classList.toggle('no-notes'))); };
+  var ov = document.getElementById('ovg');
+  for (var i = 0; i < 12; i++) { var c = document.createElement('i'); if (i > 5) c.className = 'wide'; ov.appendChild(c); }
+  var st = document.createElement('style'); st.textContent = '@media (max-width:767px){.ov i.wide{display:none}}'; document.head.appendChild(st);
+  onScroll();
+})();
+</script>
+</body>
+</html>

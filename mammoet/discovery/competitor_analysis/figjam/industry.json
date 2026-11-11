@@ -1,0 +1,504 @@
+{
+ "intro": "",
+ "tiers": [
+  {
+   "name": "Two global leaders",
+   "note": "About 1% apart on the IC100 2026",
+   "items": [
+    "Mammoet",
+    "Sarens"
+   ]
+  },
+  {
+   "name": "Regional crane rental groups",
+   "note": "Win crane rental and mid-size lifts",
+   "items": [
+    "Maxim (US)",
+    "Bigge (US)",
+    "Barnhart (US, Canada)",
+    "Sanghvi (India, Saudi)",
+    "Al Faris (UAE, Saudi)",
+    "BMS (Nordics)"
+   ]
+  },
+  {
+   "name": "Transport specialists",
+   "note": "Often beat Mammoet in transport and SPMT awards",
+   "items": [
+    "Wagenborg Nedlift (NL)",
+    "Collett (UK)",
+    "Allelys (UK)",
+    "Hareket (TR)"
+   ]
+  },
+  {
+   "name": "Whole-chain forwarders",
+   "note": "Sell factory to foundation in one contract",
+   "items": [
+    "CEVA with Fagioli",
+    "DSV",
+    "Kuehne+Nagel",
+    "Maersk Project Logistics"
+   ]
+  },
+  {
+   "name": "Partners at sea",
+   "note": "Own installation at sea; Mammoet works the quay",
+   "items": [
+    "Heerema",
+    "DEME",
+    "Cadeler",
+    "Jumbo"
+   ]
+  },
+  {
+   "name": "Substitutes",
+   "note": "Remove the need to hire Mammoet",
+   "items": [
+    "Contractors with own cranes",
+    "Crane makers selling to local renters",
+    "MYCRANE marketplace"
+   ]
+  }
+ ],
+ "segments": [
+  {
+   "name": "Power grid, transformers, data centres",
+   "demand": "Fast growth",
+   "level": 4,
+   "moved": "Transformers of 50 to over 200 t, HVDC platforms",
+   "mammoet": "BorWin6 jacket, TenneT 2 GW substations",
+   "rivals": "Forwarders, regional hauliers",
+   "site": "Needs its own entry. Data centres are missing from the menu today"
+  },
+  {
+   "name": "Nuclear and SMR",
+   "demand": "Active",
+   "level": 3,
+   "moved": "Steam generators, reactor vessels, modules",
+   "mammoet": "Bruce Power refurbishment, ISO 19443",
+   "rivals": "Sarens (Hinkley Point C, Darlington SMR)",
+   "site": "Lead with refurbishment proof and certification"
+  },
+  {
+   "name": "Oil, gas, LNG",
+   "demand": "Strong, but less of Mammoet's mix",
+   "level": 3,
+   "moved": "Modules, refinery turnarounds",
+   "mammoet": "UAE module loadouts, Aramco turnaround case",
+   "rivals": "Sarens, Deep South, Al Faris",
+   "site": "Keep visible for the US Gulf and Middle East, not as the lead"
+  },
+  {
+   "name": "Offshore wind",
+   "demand": "Uneven",
+   "level": 2,
+   "moved": "Monopiles, jackets, substations at the quay",
+   "mammoet": "Eemshaven marshalling, Baltic Power",
+   "rivals": "Sarens at the quay; vessel owners at sea",
+   "site": "Show quayside and yard work, not installation at sea"
+  },
+  {
+   "name": "Onshore wind",
+   "demand": "Strong in Germany and India",
+   "level": 3,
+   "moved": "Turbine components, crane rental",
+   "mammoet": "Crane rental, WTA climbing crane",
+   "rivals": "Sarens, Sanghvi, Guay",
+   "site": "A crane rental story more than a project story"
+  },
+  {
+   "name": "Civil infrastructure",
+   "demand": "Steady",
+   "level": 2,
+   "moved": "Bridges, heritage buildings, plants",
+   "mammoet": "Amsterdam Centraal bridges, Kiruna Church",
+   "rivals": "Sarens, Wagenborg, Marr",
+   "site": "Bridges as the signature proof"
+  },
+  {
+   "name": "Mining, ports",
+   "demand": "Little data",
+   "level": 1,
+   "moved": "Crushers, port cranes",
+   "mammoet": "Codelco crusher in Chile",
+   "rivals": "Conpax, Corssen (Chile)",
+   "site": "Regional proof for Chile and Australia"
+  }
+ ],
+ "regions": [
+  {
+   "name": "Netherlands and Benelux",
+   "why": "Home market, 10 to 15 percent of business, the most crowded field",
+   "rivals": "Sarens, Wagenborg Nedlift, Aertssen, Felbermayr"
+  },
+  {
+   "name": "North America",
+   "why": "US Gulf LNG and crane rental; Canada nuclear and Alberta rental; Quebec in French",
+   "rivals": "Maxim, Bigge, Barnhart, Lampson, Buckner, Sterling, Guay"
+  },
+  {
+   "name": "Middle East",
+   "why": "New Saudi fleet of 8 cranes and 60 axle lines at Al Jubail",
+   "rivals": "Sarens Nass, Al Faris, Sanghvi, Roll FTE"
+  },
+  {
+   "name": "Japan",
+   "why": "New local company Mammoet Japan, agreement with Tokyo Juki",
+   "rivals": "DENZAI, partnered with Vestas"
+  },
+  {
+   "name": "Rest of Europe",
+   "why": "German onshore wind, UK nuclear, Baltic offshore wind",
+   "rivals": "Collett, Allelys, Ainscough, Felbermayr, BMS"
+  },
+  {
+   "name": "Chile and Australia",
+   "why": "Mining and wind proof; Chile page already brings leads",
+   "rivals": "Conpax, Corssen; Marr, Freo"
+  }
+ ],
+ "blocks": [
+  {
+   "block": "Industry research: four questions we answered",
+   "rows": [
+    {
+     "row": "1. Which sectors should the menu show first?",
+     "stickies": [
+      {
+       "title": "Answer",
+       "text": "Project work is moving from oil and gas to power grid, data centres, nuclear, wind and civil. Data centres are missing from the menu today.",
+       "colour": "yellow",
+       "support": "",
+       "source": "SHV annual report 2025; Breakbulk, 22 Sep 2026; mammoet.com menu, checked 22 Oct"
+      },
+      {
+       "title": "For the site",
+       "text": "An Industries entry in the menu, with data centres in it. See the sitemap, hypothesis H1.",
+       "colour": "grey",
+       "support": "",
+       "source": "Our hypothesis, to confirm"
+      }
+     ]
+    },
+    {
+     "row": "2. Who are the buyers?",
+     "stickies": [
+      {
+       "title": "Answer",
+       "text": "Four kinds of visitors: the project buyer, the crane rental customer, the used equipment buyer and the investor. Crane rental is growing. Project buyers decide in a group, and start their research with search and AI tools.",
+       "colour": "yellow",
+       "support": "",
+       "source": "SHV annual report 2025; Forrester 2026, via Digital Commerce 360; kickoff, 19 Oct"
+      },
+      {
+       "title": "For the site",
+       "text": "The four draft user profiles. We test them with you on 26 Oct, and with your Used Equipment and Academy teams on 27 and 28 Oct.",
+       "colour": "grey",
+       "support": "",
+       "source": "Our hypothesis, to confirm"
+      }
+     ]
+    },
+    {
+     "row": "3. Which competitors really matter?",
+     "stickies": [
+      {
+       "title": "Answer",
+       "text": "Four rivals from your list matter most, one for each role. Some now sell the whole chain: CEVA bought Fagioli in March 2026. We added a fifth, Sanghvi, because it grows fast.",
+       "colour": "yellow",
+       "support": "",
+       "source": "Your competitor list; CEVA press release, 31 Mar 2026; IC100 2026"
+      },
+      {
+       "title": "For the site",
+       "text": "Show that Mammoet covers the whole job end to end: engineering, transport, lifting and installation. The five competitor boards show what to copy and what to avoid.",
+       "colour": "grey",
+       "support": "",
+       "source": "Our hypothesis, to confirm"
+      }
+     ]
+    },
+    {
+     "row": "4. What proof must the site show?",
+     "stickies": [
+      {
+       "title": "Answer",
+       "text": "IC100 ranks the world's largest crane fleets. Mammoet and Sarens are almost the same size, less than 1% apart. So being big does not make Mammoet stand out.",
+       "colour": "yellow",
+       "support": "",
+       "source": "IC100 2026 table, checked 21 Oct"
+      },
+      {
+       "title": "For the site",
+       "text": "The home page and case pages lead with proof, not size: local people, projects near the visitor, records and certificates.",
+       "colour": "grey",
+       "support": "",
+       "source": "Our hypothesis, to confirm"
+      }
+     ]
+    }
+   ],
+   "note": "Why it matters: these four answers shape the menu, the user profiles, the competitor boards and the home page. Yellow: the answer, with its source. Grey: what it means for the new site, our hypothesis."
+  },
+  {
+   "block": "Trends",
+   "rows": [
+    {
+     "row": "Quick rental",
+     "stickies": [
+      {
+       "title": "Rivals make rental quick",
+       "text": "Wagenborg has a page in its main menu, WagenborgOnline, that leads to its own online tool. Customers pick a crane there and send a request. Barnhart puts a quote link on every branch.",
+       "colour": "yellow",
+       "support": "",
+       "source": "wagenborgnedlift.nl/wagenborgonline, checked 23 Oct; barnhartcrane.com, checked 20 Oct",
+       "chg2": true
+      },
+      {
+       "title": "Rental is a short action",
+       "text": "The nearest branch and a quick quote request, one or two clicks from any page. We make rental easy to find, not something to buy online.",
+       "colour": "grey",
+       "support": "",
+       "source": "Our hypothesis",
+       "chg2": true
+      }
+     ]
+    },
+    {
+     "row": "AI shortlists",
+     "stickies": [
+      {
+       "title": "Research starts with AI",
+       "text": "B2B buyers now start research with AI tools, then check the answers with experts and providers.",
+       "colour": "yellow",
+       "support": "",
+       "source": "Forrester 2026, via Digital Commerce 360"
+      },
+      {
+       "title": "Facts AI tools can read",
+       "text": "Clear facts, specs and cases on every page, and a named expert at the end of every path.",
+       "colour": "grey",
+       "support": "",
+       "source": "Our hypothesis"
+      }
+     ]
+    },
+    {
+     "row": "Scarce people",
+     "stickies": [
+      {
+       "title": "Engineers are hard to hire",
+       "text": "SHV names a competitive labour market for engineers and operators.",
+       "colour": "yellow",
+       "support": "",
+       "source": "SHV annual report 2025"
+      },
+      {
+       "title": "Skills as a selling point",
+       "text": "The Academy and careers sell Mammoet as an employer and as proof of skill.",
+       "colour": "grey",
+       "support": "",
+       "source": "Our hypothesis"
+      }
+     ]
+    }
+   ],
+   "note": "Why it matters: trends show what buyers will expect in the next few years, so the new site does not age fast. Each trend turns into one requirement for the site."
+  },
+  {
+   "block": "Competitors we studied, and why these five",
+   "note": "Why it matters: we learn from rivals who serve the same buyers, so we copy what works and avoid what doesn't. We studied four from your list, one for each role, and added one fast-growing rival. Each card links to the site we analysed.",
+   "rows": [
+    {
+     "row": "Competitors we studied",
+     "stickies": [
+      {
+       "title": "Sarens · global heavy lift",
+       "text": "https://www.sarens.com/\nYour biggest global competitor.",
+       "colour": "white",
+       "support": "",
+       "source": "From your competitor list"
+      },
+      {
+       "title": "CEVA, formerly Fagioli · project logistics",
+       "text": "https://www.cevalogistics.com/en/what-we-do/project-logistics\nFagioli became part of CEVA in March 2026, so we study CEVA project logistics.",
+       "colour": "white",
+       "support": "",
+       "source": "From your competitor list; CEVA press release, 31 Mar 2026"
+      },
+      {
+       "title": "Wagenborg Nedlift · home market",
+       "text": "https://www.wagenborgnedlift.nl/\nTransport and crane rental in your home market, the Netherlands.",
+       "colour": "white",
+       "support": "",
+       "source": "From your competitor list"
+      },
+      {
+       "title": "Barnhart · crane rental, North America",
+       "text": "https://www.barnhartcrane.com/\nCrane rental in North America, where Mammoet also rents cranes.",
+       "colour": "white",
+       "support": "",
+       "source": "From your competitor list"
+      },
+      {
+       "title": "Sanghvi · fast riser, added by us",
+       "text": "https://sanghvicranes.com/\nNot on your list. Number three on the IC100 2026, up from five, with its own company in Saudi Arabia.",
+       "colour": "yellow",
+       "support": "",
+       "source": "IC100 2026 table, checked 21 Oct; sanghvicranes.com, checked 22 Oct"
+      },
+      {
+       "title": "The rest of your list · references",
+       "text": "Al Faris, Al Jaber, Denzai, BMS, Ainscough, Felbermayr, Bigge and Guay. We use them as references, not full boards.",
+       "colour": "white",
+       "support": "",
+       "source": "From your competitor list"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "What the site should lead with",
+   "rows": [
+    {
+     "row": "Our proposal",
+     "stickies": [
+      {
+       "title": "Audiences",
+       "text": "Two main buyers: the project buyer and the crane rental customer. See the draft user profiles.",
+       "colour": "grey",
+       "support": "",
+       "source": "From you: Justin at the kickoff (crane rental, short path; project business, a year or more). SHV annual report 2025. Our proposal, to confirm"
+      },
+      {
+       "title": "Segments",
+       "text": "Power grid and data centres, nuclear, offshore wind at the quay, then civil. Oil and gas stays visible but does not lead.",
+       "colour": "grey",
+       "support": "",
+       "source": "From you: Jana, marketing feedback (new markets such as data centres). SHV annual report 2025. Our proposal, to confirm"
+      },
+      {
+       "title": "Markets",
+       "text": "Benelux, North America and the Middle East first. Lead with sustainability in Europe and Canada, keep it quiet in Texas.",
+       "colour": "grey",
+       "support": "",
+       "source": "From you: Justin at the kickoff (Benelux 10 to 15%; sustainability, not in the US). mammoet.com/crane-rental, checked 22 Oct. Our proposal, to confirm"
+      },
+      {
+       "title": "Proof, not size",
+       "text": "Size alone is not enough. Let the fleet prove itself through projects, records and local people, with a source on the page.",
+       "colour": "grey",
+       "support": "",
+       "source": "From you: Justin at the kickoff (biggest, newest fleet as a strength); Audi F1 as the reference. IC100 2026. Our proposal, to confirm"
+      }
+     ]
+    }
+   ],
+   "note": "Why it matters: this sets what the home page and the menu say first. Our proposal, to confirm with you."
+  },
+  {
+   "block": "Questions for you",
+   "rows": [
+    {
+     "row": "To confirm",
+     "stickies": [
+      {
+       "title": "Real rivals",
+       "text": "What we did: we studied Sarens, CEVA, Wagenborg Nedlift and Barnhart from your list, and added Sanghvi.\n\nOur hypothesis: you meet Sarens worldwide, Wagenborg Nedlift in the Netherlands and Barnhart in North America.\n\nQuestion: when you compete for a project, which companies usually compete against you, and in which regions?\n\nWhy we ask: if your real rivals are different, we study them instead.",
+       "colour": "white",
+       "support": "",
+       "source": "IC100 2026; ESTA and SC&RA awards 2025 to 2026"
+      },
+      {
+       "title": "Lead sectors",
+       "text": "What we found: power grid and data centres, nuclear, wind and civil are growing. Oil and gas is still large, but a smaller part of your mix.\n\nOur hypothesis: the Industries menu starts with power and data centres, then nuclear, offshore wind and civil.\n\nQuestion: which sectors should visitors see first? Is any sector missing, such as data centres or semiconductors?\n\nWhy we ask: the order sets what the menu and the home page show first.",
+       "colour": "white",
+       "support": "",
+       "source": "SHV annual report 2025; Jana, marketing feedback",
+       "chg2": true
+      },
+      {
+       "title": "Regions",
+       "text": "What we found: the site has country pages for Australia, UAE and Taiwan, filed under About us. Crane rental lists 7 markets, each with its own phone number. The contact form sends enquiries to named people by country.\n\nQuestion: which countries or regions have a local team that should take enquiries from the website?\n\nWhy we ask: it tells us where each customer can find a local person, which is a step in every journey.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com, checked 22 and 23 Oct; Justin at the kickoff",
+       "chg2": true
+      },
+      {
+       "title": "Rental",
+       "text": "What we found: crane rental sits under About us, then Core services. Each of the 7 markets shows a phone number and an email link. The contact form has no crane rental option.\n\nQuestion: how do rental enquiries reach you today, mostly by phone or by form? Do most customers call a branch they already know?\n\nWhy we ask: it tells us how the crane rental customer really gets in touch, so we draw the right journey.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com, checked 22 and 23 Oct; Patricia's deck, p. 5 and 7",
+       "chg2": true
+      },
+      {
+       "title": "Used equipment",
+       "text": "What we found: the Equipment page has a good block, Looking for used equipment?, but it sits far down the page. In the menu, the link hides under About us. Nothing says it opens a separate site.\n\nOur proposal: a clear link from the Equipment menu and the top bar, marked as a separate site. The block on the Equipment page moves higher.\n\nQuestion: who should mammoet.com send to the used equipment site? Only people looking at your fleet, or also rental and project customers who might buy a crane?\n\nWhy we ask: this decides how visible the link is: only on the Equipment page, or also in the top bar and on the home page. The used equipment site itself we discuss with your team on 28 Oct.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/equipment and menu, checked 23 Oct",
+       "chg2": true
+      }
+     ]
+    }
+   ],
+   "note": "Why it matters: your answers confirm or change what we learned above.",
+   "chg2_note": true
+  }
+ ],
+ "shaped": [
+  {
+   "title": "Rankings and awards show who really competes",
+   "text": "The IC100 crane ranking and the ESTA and SC&RA awards show which companies win the same work as Mammoet. Sarens, Wagenborg Nedlift and Barnhart appear next to Mammoet again and again.",
+   "colour": "white",
+   "support": "",
+   "source": "IC100 2026; ESTA 2026; SC&RA 2025 and 2026"
+  },
+  {
+   "title": "How we found Sanghvi",
+   "text": "Sanghvi was not on the client's list. The IC100 2026 shows it as number three in the world, up from five. It runs a Saudi-headquartered company where Mammoet is adding a fleet, and puts wind energy in its main menu.",
+   "colour": "white",
+   "support": "",
+   "source": "IC100 2026; sanghvicranes.com, checked 20 Oct"
+  },
+  {
+   "title": "Fagioli became CEVA",
+   "text": "The market research showed CEVA bought Fagioli in March 2026. So we analyse it as the rival that sells the whole chain, not as a lifting company.",
+   "colour": "white",
+   "support": "",
+   "source": "CEVA press release, 31 Mar 2026"
+  },
+  {
+   "title": "Who we left out, and why",
+   "text": "Heerema works with Mammoet, not against it, so it is a reference only. Maxim duplicates Barnhart's role in US crane rental. BMS and Al Jaber have almost no website to study.",
+   "colour": "white",
+   "support": "",
+   "source": "offshoreWIND.biz, Jul 2025; ACT100 2026; bms-hc.com and aljaber.com, checked 20 Oct"
+  }
+ ],
+ "title": "Where Mammoet's market is going",
+ "seg_note": "Why it matters: it shows where demand grows and what Mammoet can already prove there. This feeds the menu in session 2.",
+ "legend": "Yellow stickies are what we found, each with its source. Grey stickies are our hypotheses: what we think it means for the site. Please confirm or correct them. White stickies explain our approach or ask you a question.",
+ "session2_questions": [
+  {
+   "title": "Lead sectors",
+   "text": "Which sectors should visitors see first? Is any sector missing, such as data centres or semiconductors? Our hypothesis: power and data centres, then nuclear, offshore wind and civil."
+  },
+  {
+   "title": "Used equipment",
+   "text": "Who should mammoet.com send to the used equipment site? Only people looking at your fleet, or also rental and project customers who might buy a crane?"
+  },
+  {
+   "title": "Regions, pages",
+   "text": "Which countries need their own page, and which can share a regional page? If a visitor comes from a country without a local team, who should get their enquiry? Should the site suggest a location automatically? Should the case filter show only countries that have cases?"
+  },
+  {
+   "title": "Rental page",
+   "text": "What should a customer see on the rental page before they call? What does a customer need to tell you before you can give a quote?"
+  }
+ ]
+}

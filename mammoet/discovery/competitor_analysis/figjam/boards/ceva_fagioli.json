@@ -1,0 +1,1252 @@
+{
+ "company": "CEVA Logistics | Fagioli",
+ "url": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations",
+ "type": "Indirect, global",
+ "why_chosen": "On the client's list as Fagioli. Since CEVA completed the purchase on 31 March 2026, the rival is a global forwarder that sells the whole chain, from factory release to final positioning on site, in one contract.",
+ "scores": {
+  "D1 IA": 2,
+  "D3 Locale": 2,
+  "D4 Geo content": 0,
+  "D5 Local routing": 1,
+  "D6 Content": 1,
+  "D7 Fresh": 1,
+  "D8 Social": 1,
+  "D10 Projects": 1,
+  "D12 Equipment": 1,
+  "D13 Proof": 1,
+  "D15 Satellites": 1,
+  "Search": 1,
+  "Filters": 1
+ },
+ "checked": "20 Oct 2026, from Ukraine, logged out; fagioli.com redirects to the CEVA Site Operations page, read in a real browser because automated requests are blocked",
+ "blocks": [
+  {
+   "block": "1. Value proposition",
+   "rows": [
+    {
+     "row": "Who is the site for?",
+     "stickies": [
+      {
+       "title": "EPCs and project owners",
+       "text": "The page names its partners: \"Our teams work closely with EPCs, site managers and subcontractors\". It opens on industrial and EPC projects.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Pieter, project buyer",
+       "text": "Find a similar project near me: not supported; Understand the service and engineering: poorly supported; Reach the right local person: poorly supported; Search the site for my problem: poorly supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Dana, crane rental",
+       "text": "Find the nearest branch and a phone: not supported; Check crane specs: not supported; Ask for a quote: not supported; Filter cranes by capacity near me: not supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Omar, used equipment",
+       "text": "Find a unit near me with specs: not supported; Ask for a price: not supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Claire, investor",
+       "text": "Find results, reports, governance: poorly supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "A CEVA page, not a Fagioli site",
+       "text": "fagioli.com now redirects to one CEVA page at level 3: CEVA Logistics > What We Do > Project logistics > Site Operations.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.fagioli.com/, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "The rival is now a global forwarder. Its site speaks to freight buyers first; the heavy lift buyer gets one page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What job does it solve?",
+     "stickies": [
+      {
+       "title": "Everything after delivery to site",
+       "text": "Site Operations \"combines logistics, engineering and on site execution to manage what happens next: storage, internal movements, sequencing and final positioning\".",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Four steps in one offer",
+       "text": "Sub-tabs: Feasibility Study, Project Freight Forwarding, Site Operations, Material Management.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Pieter (project buyer)",
+     "stickies": [
+      {
+       "title": "One contract for the whole chain",
+       "text": "\"We take responsibility from factory release through transport, on-site logistics and final positioning.\"",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Proof is thin",
+       "text": "No Fagioli project story on the page. The three case studies shown are breakbulk machinery, an air charter and helicopters by multimodal transport.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "No crane rental",
+       "text": "Crane rental is not offered as a service. Cranes appear only as a line in the Site Operations equipment list.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Mammoet has the crane rental audience to itself against this rival. The new site should make rental fast and visible.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Value for Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "Not offered",
+       "text": "No used equipment sales found on the site.",
+       "colour": "white",
+       "support": "",
+       "source": "Not present on the pages checked, 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Claire (investor)",
+     "stickies": [
+      {
+       "title": "Group level only",
+       "text": "No Fagioli financials. The newsroom has an Investors filter and the menu links to the CMA CGM group. Fagioli figures appear only in trade press.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/news-and-media, desk review notes 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Main advantage, as the site tells it",
+     "stickies": [
+      {
+       "title": "Scale in four numbers",
+       "text": "Facts and Figures: 2000+ SPMT axle lines, 64,000 ton skidding and jacking capacity, 3,000 ton capacity crawler cranes, 170 countries served worldwide.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Equipment range",
+       "text": "SPMT up to about 60 tons per axle line, strand jacks 15 to 750 t per jack, tower lift and gantry systems, crawler cranes up to 3,000 t, skidding and jacking.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "What it tries to do better than alternatives",
+     "stickies": [
+      {
+       "title": "No hand-over between suppliers",
+       "text": "\"One execution chain, from origin to final positioning.\" The page promises \"true end to end project execution, from factory release to final positioning on site\".",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "This is the pitch Mammoet must answer: show its own end-to-end projects, from transport to set, with proof, not only a claim.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Segments it pushes (e.g. wind, nuclear, power, oil and gas, data centres)",
+     "stickies": [
+      {
+       "title": "Generic industrial and EPC",
+       "text": "The Site Operations page names industrial and EPC projects, not segments such as wind, nuclear or power.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Six sectors one level up",
+       "text": "The Project logistics page lists 6 sectors next to its 4 solutions.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "Energy focus in the press",
+       "text": "Trade press describes Fagioli's focus as heavy hauling and lifting for oil and gas, energy and industrial construction.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.freightwaves.com/news/ceva-snaps-up-record-setting-heavy-haul-firm-fagioli [snippet]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "2. User jobs and needs",
+   "rows": [
+    {
+     "row": "Pieter (project)",
+     "stickies": [
+      {
+       "title": "1. Find a similar project near me",
+       "text": "Case study library has 108 links and one sector facet, no country facet. The Site Operations page shows 3 case studies, none heavy lift.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.cevalogistics.com/en/who-we-are/case-studies, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "2. Understand the service and engineering",
+       "text": "Clear capability copy, an equipment list, four figures and four sister solutions. Text only; the video is hidden until cookies are accepted.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "3. Reach the right local person",
+       "text": "One \"CONTACT US\" button. The office finder filters by region, country and activity, but project logistics is not an activity. No named person.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.cevalogistics.com/en/contact-us, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "4. Search the site for my problem",
+       "text": "Keyword search returns a plain list of titles and URLs. No grouping or suggestions.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.cevalogistics.com/en/search?q=Fagioli, checked 20 Oct"
+      },
+      {
+       "title": "Variant 1b: transformer move",
+       "text": "No power, grid or data centre story on the page. A developer moving a transformer finds no matching proof.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "1. Find the nearest branch and a phone",
+       "text": "Office finder with a map exists, but no crane rental activity. No phone number on the Site Operations page.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.cevalogistics.com/en/contact-us, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "2. Check crane specs",
+       "text": "One line: crawler cranes up to 3,000 t. No fleet page, no specs, no photos of equipment.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "3. Ask for a quote",
+       "text": "Quote and Services opens a generic picker; Project Logistics is 1 of 11 tiles. Crane rental is not offered.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://www.cevalogistics.com/en/request-a-quote?step=product_interest, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "4. Filter cranes by capacity near me",
+       "text": "No fleet page. One line: crawler cranes up to 3,000 t.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "CEVA Site Operations page, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "1. Find a unit near me with specs",
+       "text": "Not present: no used equipment sales found on the site.",
+       "colour": "white",
+       "support": "not supported",
+       "source": ""
+      },
+      {
+       "title": "2. Ask for a price",
+       "text": "Not present: no used equipment offer, so no price path.",
+       "colour": "white",
+       "support": "not supported",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Claire (investor)",
+     "stickies": [
+      {
+       "title": "1. Find results, reports, governance",
+       "text": "No Investors link on the CEVA homepage. The newsroom has an Investors filter and the menu links About CMA CGM Group. No Fagioli financials on the site.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://www.cevalogistics.com/en/news-and-media, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "Figures only in trade press",
+       "text": "Fagioli had 2024 revenue of 216m EUR and about 450 staff, including 40+ specialist engineers.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://breakbulk.news/ceva-moves-up-the-project-logistics-value-chain-by-acquiring-e216-million-heavy-lift-leader-fagioli/, checked 20 Oct"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "3. Journey: from the first screen to the enquiry",
+   "rows": [
+    {
+     "row": "First screen",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "The home page above the fold does not show what we do well enough at a glance. I am missing the wow factor.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: David, Ilse"
+      },
+      {
+       "title": "Lands on a level 3 page",
+       "text": "Every fagioli.com URL tested goes to Site Operations. Hero: \"CEVA Logistics | Fagioli : From first move to final positioning.\" with a CEVA | Fagioli co-logo.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_01_site-operations_hero_desktop.jpg"
+      },
+      {
+       "title": "Old deep links break",
+       "text": "Old paths such as /en/projects, /en/equipment and /en/contacts return 404. /it/ also lands on the English page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.fagioli.com/, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Former Fagioli customers arrive without projects, equipment or contacts. Mammoet can win the \"who do I call now\" moment.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "fagioli_01_site-operations_hero_desktop.jpg"
+     ]
+    },
+    {
+     "row": "Menu and wayfinding",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Core services sit under About us. A user should never get lost.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira; Justin at kickoff 58:09"
+      },
+      {
+       "title": "Services first",
+       "text": "Top nav: SERVICES, CAREERS, CONTACT US. The Menu puts What We Do (11 services) before Your Industry (8).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Breadcrumb and sub-tabs",
+       "text": "Breadcrumb in the hero plus a tab bar for the four project logistics solutions, with the current tab underlined in red.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_01_site-operations_hero_desktop.jpg",
+       "for": "Pieter"
+      },
+      {
+       "title": "Fagioli is hard to find",
+       "text": "The CEVA homepage HTML has 0 mentions of Fagioli.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/, checked 20 Oct (desk review notes)"
+      }
+     ],
+     "screenshots": [
+      "fagioli_01_site-operations_hero_desktop.jpg"
+     ]
+    },
+    {
+     "row": "Search",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Search treats the search bar too literally. It needs filters for projects, services, equipment, industries and locations.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia, Damira, Jana"
+      },
+      {
+       "title": "Keyword search only",
+       "text": "Search returns a plain list of titles and URLs. \"Fagioli\" gives 7 results: 2 press releases on the deal and 1 Breakbulk Europe 2026 event page. No AI.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/search?q=Fagioli, checked 20 Oct (desk review notes)"
+      }
+     ],
+     "screenshots": [
+      "fagioli_s1_search_list.jpg"
+     ]
+    },
+    {
+     "row": "Filter projects",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Select your industry for relevant case studies, filtered to the visitor's country. Case studies need better structure and filtering.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "Large library, one facet",
+       "text": "108 case studies with one facet, \"What Sectors?\", 16 tags including Project logistics. No country or equipment facet.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/who-we-are/case-studies, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Cases filter by sector, expertise, benefit and country, but the country list shows every country in the world, so most choices return nothing.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/cases, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "fagioli_f1_case_studies_filter.jpg"
+     ]
+    },
+    {
+     "row": "Filter equipment",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Better categorisation and filtering by equipment type, capacity and application. Equipment pages are outdated.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira, Wesley"
+      },
+      {
+       "title": "One line of equipment",
+       "text": "One line: crawler cranes up to 3,000 t. No fleet page, no specs, no photos of equipment.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Fleet filters by Cranes, Transport and Special equipment with sub-types. No capacity filter, no link from a machine to its projects.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/equipment, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "fagioli_02_facts-figures_desktop.jpg"
+     ]
+    },
+    {
+     "row": "Compare and choose",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Link equipment to cases and industries. More technical depth, real project challenges and solutions.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "Not present",
+       "text": "Nothing on this site for this step.",
+       "colour": "white",
+       "support": "",
+       "source": "Checked 20 Oct"
+      }
+     ],
+     "screenshots": []
+    },
+    {
+     "row": "Contact and quote",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "You get to the contact section but still need a lot of clicking to fill out the form. Enquiries end up in info@.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia; kickoff 18:26"
+      },
+      {
+       "title": "One generic CTA",
+       "text": "\"Get in touch with our experts\" with one CONTACT US button, on a dark band with a call centre photo.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_03_contact-and-cases_desktop.jpg"
+      },
+      {
+       "title": "Top nav goes to a product picker",
+       "text": "Quote and Services opens a picker of 11 products; Project Logistics is one tile. Not opened further, not submitted.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/request-a-quote?step=product_interest, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Mammoet today reaches named people after 5 to 6 steps. CEVA reaches no named person at all. Both leave room for a direct expert route.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "Mammoet today",
+       "text": "5 to 6 steps to named local people; no crane rental option in the service list.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/contact, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "fagioli_03_contact-and-cases_desktop.jpg"
+     ]
+    },
+    {
+     "row": "After enquiry",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Form to the right team, reply in 24 hours. Today nobody knows what happens after a form is sent.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; kickoff 18:26"
+      },
+      {
+       "title": "Not checked",
+       "text": "Form not opened past the product tiles and not submitted.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": []
+    }
+   ]
+  },
+  {
+   "block": "4. Local first",
+   "rows": [
+    {
+     "row": "Languages",
+     "stickies": [
+      {
+       "title": "Five languages, no Italian",
+       "text": "English, French, Spanish, Portuguese (Brazil) and Chinese, with translated URLs and hreflang. No Italian for an Italian brand.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Country or region pages",
+     "stickies": [
+      {
+       "title": "None on the landing page",
+       "text": "No country content, local projects or people on Site Operations.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Houston hub off the page",
+       "text": "Trade press says Fagioli runs a major US hub in Houston for Gulf Coast energy work. The Site Operations page does not mention it.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.freightwaves.com/news/ceva-snaps-up-record-setting-heavy-haul-firm-fagioli [snippet]"
+      },
+      {
+       "title": "Not checked",
+       "text": "CEVA country pages and whether they show Fagioli work were not checked.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Location suggestion",
+     "stickies": [
+      {
+       "title": "None seen",
+       "text": "No geo suggestion from a Ukrainian IP. Other countries not checked.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Office finder",
+     "stickies": [
+      {
+       "title": "Map with filters",
+       "text": "\"FIND YOUR LOCAL OFFICE\" has a map, region and country select and activity checkboxes. Project logistics and heavy lift are not activities.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/contact-us, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "A good base for an office map, which Mammoet lacks. Mammoet's version should filter by service: crane rental and project services.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Named local people",
+     "stickies": [
+      {
+       "title": "Not present",
+       "text": "No named person on the Site Operations page or the contact path checked.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Where the enquiry goes",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Form routing not visible; the form was not opened past the product tiles.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "5. Content and proof",
+   "rows": [
+    {
+     "row": "Project library and filters",
+     "stickies": [
+      {
+       "title": "Large library, one facet",
+       "text": "108 case studies with one facet, \"What Sectors?\", 16 tags including Project logistics. No country or equipment facet.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/who-we-are/case-studies, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "Fagioli barely in it",
+       "text": "Only one case study mentions Fagioli, as a subcontractor on a ship-to-shore crane relocation.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/who-we-are/case-studies/relocating-two-ship-to-shore-cranes, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "Wrong proof on the page",
+       "text": "Cases shown: Intercontinental Breakbulk Logistics for Heavy Food-Processing Machinery, Rapid Full Air Charter from China to Abu Dhabi, Rapid Multimodal Transport for Airbus Helicopters to Mongolia.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_03_contact-and-cases_desktop.jpg"
+      },
+      {
+       "title": "So what for Mammoet",
+       "text": "Generic cases on a specialist page break trust. Mammoet should show only projects that match the service and the visitor's region.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Video on site",
+     "stickies": [
+      {
+       "title": "Hidden behind cookies",
+       "text": "One video on the page, shown only after cookies are accepted.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Social on site",
+     "stickies": [
+      {
+       "title": "Footer links only",
+       "text": "Footer \"FOLLOW US #CEVALOGISTICS\" links CEVA accounts on LinkedIn, Instagram, X, Facebook, YouTube and TikTok. No Fagioli channel, no embedded feed.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Freshness and dates",
+     "stickies": [
+      {
+       "title": "Deal closed 31 March 2026",
+       "text": "Press release dated 3/31/2026: \"CEVA Logistics Completes Purchase of Global Project Logistics Specialist Fagioli\".",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/news-and-media/newsroom/press-release/ceva-completes-purchase-of-global-project-logistics-specialist-fagioli, checked 20 Oct"
+      },
+      {
+       "title": "Few Fagioli items since",
+       "text": "Newsroom is current (latest 10/15/2026), but no Fagioli project news after the deal was found.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/news-and-media, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "Combined brand at events",
+       "text": "Breakbulk Europe 2026 page presents \"CEVA Logistics | Fagioli\".",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/news-and-media/newsroom/breakbulk-europe2026, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "Awards in trade media",
+       "text": "Fagioli is a 2026 ESTA finalist in SPMT and Innovation. Our industry report records the SPMT win; the winner was not confirmed today.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://estaeurope.eu/awards/2026-awards-shortlist/ [snippet]"
+      }
+     ]
+    },
+    {
+     "row": "Safety and sustainability",
+     "stickies": [
+      {
+       "title": "One text section",
+       "text": "\"Visibility, safety and governance on site\" is text only. No certifications or safety figures on the page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Not checked",
+       "text": "Content of CEVA CSR and governance pages not checked.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "6. Enquiry and CTA",
+   "rows": [
+    {
+     "row": "Label",
+     "stickies": [
+      {
+       "title": "",
+       "text": "\"Get in touch with our experts\" and a CONTACT US button. Top nav also has CONTACT US and Quote and Services.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_03_contact-and-cases_desktop.jpg",
+       "for": "Pieter"
+      }
+     ]
+    },
+    {
+     "row": "Placement",
+     "stickies": [
+      {
+       "title": "",
+       "text": "One CTA band near the bottom, above the case studies. Quote and Services sits in the header on every page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_03_contact-and-cases_desktop.jpg"
+      }
+     ]
+    },
+    {
+     "row": "Paths (rental vs project)",
+     "stickies": [
+      {
+       "title": "One path",
+       "text": "No rental path. Project Logistics is 1 of 11 tiles in a generic product picker.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/request-a-quote?step=product_interest, checked 20 Oct (desk review notes)"
+      }
+     ]
+    },
+    {
+     "row": "Form",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Fields after the Project Logistics tile were not opened.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Routing",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Routing not visible on the page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Alternatives (phone, WhatsApp, chat, app)",
+     "stickies": [
+      {
+       "title": "Customer tools, no phone",
+       "text": "Header has myCEVA and Track and trace for freight customers. No phone, WhatsApp or chat seen on Site Operations.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_01_site-operations_hero_desktop.jpg"
+      }
+     ]
+    },
+    {
+     "row": "After submit",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Form not submitted.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "7. Patterns for Mammoet",
+   "rows": [
+    {
+     "row": "End-to-end promise in one line",
+     "stickies": [
+      {
+       "title": "",
+       "text": "\"From first move to final positioning\" and \"One execution chain, from origin to final positioning\".",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Adapt",
+       "text": "Mammoet needs its own end-to-end line on the homepage and Services, backed by projects that show each step.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Facts and figures block",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Four tiles: 2000+ SPMT axle lines, 64,000 t skidding and jacking, 3,000 t crawler cranes, 170 countries.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_02_facts-figures_desktop.jpg"
+      },
+      {
+       "title": "Adopt",
+       "text": "Four numbers say fleet scale faster than prose. Feeds the homepage and Equipment pages; use only figures Mammoet can source.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Solution sub-tabs on a service page",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Tab bar: Feasibility Study, Project Freight Forwarding, Site Operations, Material Management.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_01_site-operations_hero_desktop.jpg"
+      },
+      {
+       "title": "Adopt",
+       "text": "Lets a visitor move between sister services without the menu. Feeds Mammoet's services pages, now hidden under About us.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Office finder with activity filter",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Map plus region, country and activity checkboxes.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/contact-us, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "Adapt",
+       "text": "Mammoet has no office map. Its version should filter by service, such as crane rental, and end at a named person. Feeds Contact.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Translated URLs with hreflang",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Five languages with translated URLs, such as /fr/... operations-sur-site.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.cevalogistics.com/en/what-we-do/project-logistics/site-operations, checked 20 Oct"
+      },
+      {
+       "title": "Adopt",
+       "text": "Proper per-locale URLs help search and local visitors. Feeds the locale set-up of all pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Generic case carousel on a specialist page",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Air charter and helicopter cases on a heavy lift page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_03_contact-and-cases_desktop.jpg"
+      },
+      {
+       "title": "Avoid",
+       "text": "Unrelated proof breaks trust. Mammoet's case blocks should filter by the service and sector of the page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Brand domain redirected to one deep page",
+     "stickies": [
+      {
+       "title": "",
+       "text": "fagioli.com 301s to Site Operations; old deep links 404.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://www.fagioli.com/, checked 20 Oct (desk review notes)"
+      },
+      {
+       "title": "Avoid",
+       "text": "Visitors lose projects, equipment and contacts. Relevant if Mammoet ever merges or retires a domain or satellite site.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "8. Visual quality",
+   "rows": [
+    {
+     "row": "Visual hierarchy",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Strong hero: very large white uppercase title over a dark photo, then a centred tab bar. Body text below is small and dense.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_01_site-operations_hero_desktop.jpg"
+      }
+     ]
+    },
+    {
+     "row": "Typography",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Heavy uppercase headings; small sans body text in a narrow column. Equipment list text is very small at desktop width.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_02_facts-figures_desktop.jpg"
+      }
+     ]
+    },
+    {
+     "row": "Content design",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Equipment is a bullet list and four figure tiles. No photos of equipment, no project images in this part of the page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_02_facts-figures_desktop.jpg"
+      }
+     ]
+    },
+    {
+     "row": "Brand expression",
+     "stickies": [
+      {
+       "title": "",
+       "text": "CEVA | Fagioli co-logo appears twice near the top. Navy and red CEVA palette; Fagioli shows only as a logo.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_01_site-operations_hero_desktop.jpg"
+      }
+     ]
+    },
+    {
+     "row": "UI consistency",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Headings switch between red (FACTS AND FIGURES, CASE STUDIES) and navy (OUR SOLUTIONS) on the same page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_02_facts-figures_desktop.jpg"
+      }
+     ]
+    },
+    {
+     "row": "Interaction details",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Active sub-tab underlined in red; breadcrumb inside the hero. Header icons for myCEVA, Track and trace, Quote and Services.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_01_site-operations_hero_desktop.jpg"
+      }
+     ]
+    },
+    {
+     "row": "Motion and micro-interactions",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Static screenshots only.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Imagery and video",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Hero photo of gantry cranes at dusk works. Solution cards and case studies show empty grey or blank image areas in the screenshots.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_03_contact-and-cases_desktop.jpg"
+      },
+      {
+       "title": "",
+       "text": "CTA band uses a stock call centre photo, unrelated to heavy lift.",
+       "colour": "yellow",
+       "support": "",
+       "source": "fagioli_03_contact-and-cases_desktop.jpg"
+      }
+     ]
+    },
+    {
+     "row": "Mobile",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "No mobile screenshot taken.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Overall perceived quality",
+     "stickies": [
+      {
+       "title": "",
+       "text": "A corporate forwarder template. The hero feels premium; below it the page is text-heavy with empty image slots, which weakens the specialist promise.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "9. Questions after the analysis",
+   "rows": [
+    {
+     "row": "What does everyone already have, without which Mammoet would not be competitive?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Services before sectors in the menu.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "A quote or contact entry point in the header on every page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "An office finder with a map.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What does this competitor do especially well?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "A clear end-to-end promise in one line, backed by four capability numbers.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Wayfinding: breadcrumb plus sub-tabs between sister solutions, and proper translated URLs.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What does the market solve poorly?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Projects filtered by country and service, linked to the equipment used.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Routing a heavy lift enquiry to a named person instead of a generic picker.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Where can Mammoet create a better experience?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Prove the whole chain with real heavy lift projects, each with equipment and a named contact. CEVA claims the chain but shows air charter stories.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Serve the crane rental and used equipment buyers CEVA ignores, with a fast local path.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Catch former Fagioli customers whose links now break, with clear project and contact pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

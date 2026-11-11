@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mammoet: who does what</title>
+<style>
+:root{
+  --bg:#F7F6F4;--paper:#FFFFFF;--ink:#16181C;--muted:#5E636B;--line:#E4E2DE;
+  --sasha:#1F4FD8;--sasha-bg:#E8EEFD;--vic:#0F7A55;--vic-bg:#E2F4EC;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141518;--paper:#1C1E22;--ink:#ECEDEF;--muted:#A3A8B0;--line:#34373D;--sasha:#9DB8FF;--sasha-bg:#1F2B4D;--vic:#6AD9AE;--vic-bg:#123326;}}
+:root[data-theme="dark"]{--bg:#141518;--paper:#1C1E22;--ink:#ECEDEF;--muted:#A3A8B0;--line:#34373D;--sasha:#9DB8FF;--sasha-bg:#1F2B4D;--vic:#6AD9AE;--vic-bg:#123326;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 32px 80px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:32px}
+h1{font-size:34px;line-height:1.15;margin:0;letter-spacing:-.01em}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--paper);flex:none}
+.lang button{font:inherit;font-size:14px;font-weight:600;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.lang button:focus-visible{outline:2px solid var(--sasha);outline-offset:2px}
+.part{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:48px 0 16px}
+.part.first{margin-top:0}
+h2{font-size:20px;line-height:1.25;margin:0 0 16px}
+h3{font-size:16px;margin:24px 0 8px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-top:4px solid;border-radius:12px;padding:24px 28px 20px}
+.card.s{border-top-color:var(--sasha)}
+.card.v{border-top-color:var(--vic)}
+.card h2{margin:0 0 4px}
+.role{color:var(--muted);font-size:15px;margin:0 0 16px}
+ul{margin:0;padding-left:20px}
+li{margin:8px 0}
+section{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin-bottom:20px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none;counter-reset:st}
+.flow li{margin:0;border:1px solid var(--line);border-radius:10px;padding:14px 16px;counter-increment:st}
+.flow li::before{content:counter(st);display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:6px}
+.flow b{display:block;margin-top:8px}
+.flow .who + .who{margin-left:4px}
+.flow span.t{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.who{display:inline-block;font-size:12px;font-weight:600;line-height:1;padding:5px 8px;border-radius:999px;white-space:nowrap;vertical-align:1px}
+.who.s{color:var(--sasha);background:var(--sasha-bg)}
+.who.v{color:var(--vic);background:var(--vic-bg)}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th{text-align:left;font-size:13px;font-weight:600;color:var(--muted);padding:8px 12px 8px 0;border-bottom:1px solid var(--line)}
+td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;width:22%}
+td.d{white-space:nowrap;color:var(--muted)}
+.check{list-style:none;padding:0}
+.check li{position:relative;padding-left:30px;margin:10px 0}
+.check li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border:1.5px solid var(--muted);border-radius:4px}
+.lvl{border-top:1px solid var(--line);padding-top:20px;margin-top:20px}
+.lvl:first-of-type{border-top:0;padding-top:0;margin-top:0}
+.lvl h3{margin:0 0 4px}
+.when{color:var(--muted);font-size:15px;margin:0 0 8px}
+.rule{margin:16px 0 0;font-weight:600}
+[data-l]{display:none}
+html[lang="en"] [data-l="en"],html[lang="uk"] [data-l="uk"]{display:block}
+@media(max-width:899px){.flow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:767px){
+  .wrap{padding:24px 16px 56px}
+  h1{font-size:26px}
+  .top{align-items:flex-start}
+  .cols{grid-template-columns:minmax(0,1fr)}
+  .card,section{padding:20px 16px}
+}
+@page{size:A4;margin:12mm}
+@media print{
+  body{background:#fff;font-size:12.5px}
+  .wrap{max-width:none;padding:0}
+  h1{font-size:26px}
+  .top{margin-bottom:16px}
+  .part{margin:20px 0 10px}
+  h2{font-size:16px;margin-bottom:10px}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+  .card,section{padding:14px 16px;margin-bottom:12px;border-radius:8px}
+  .flow{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+  .flow li{padding:8px}
+  li{margin:4px 0}
+  .check li{margin:5px 0;padding-left:24px}
+  .check li::before{width:12px;height:12px;top:2px}
+  .tw{overflow:visible}
+  table{min-width:0;font-size:11.5px}
+  td{padding:7px 8px 7px 0}
+  tr,.card,.flow li,.check li,h2,h3{break-inside:avoid}
+  h2,h3{break-after:avoid}
+  .lang{display:none}
+  .part:not(.first){break-before:page;margin-top:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="top">
+  <h1><span data-l="en">Mammoet: who does what</span><span data-l="uk">Mammoet: хто що робить</span></h1>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-set="en" aria-pressed="true">EN</button>
+    <button type="button" data-set="uk" aria-pressed="false">UA</button>
+  </div>
+</div>
+
+<!-- ============ ENGLISH ============ -->
+<div data-l="en">
+
+<p class="part first">Summary</p>
+
+<div class="cols">
+  <div class="card s">
+    <h2>Sasha</h2>
+    <p class="role">Project design lead</p>
+    <ul>
+      <li>Discovery: user profiles, journeys, sitemap</li>
+      <li>Analytics: success metrics and Contentsquare setup</li>
+      <li>Page structure: a wireframe for new or complex pages, a section list for the rest</li>
+      <li>Flow logic for filters and Contact us</li>
+      <li>Client questions and process updates, with Anya</li>
+      <li>Technical questions to FocusReactive and analysis of the answers</li>
+      <li>Section control, together with Vic: within 50, reused, not duplicated</li>
+      <li>Review of every page before the client</li>
+      <li>Used Equipment and Academy: brainstorm summary and sitemap</li>
+      <li>Handoff: flows and page logic, with Mammoet's marketing team</li>
+    </ul>
+  </div>
+  <div class="card v">
+    <h2>Vic</h2>
+    <p class="role">Senior web designer</p>
+    <ul>
+      <li>Visual concepts</li>
+      <li>Visual solution of every page: layout, composition, presentation, his own proposals. Desktop, tablet, mobile</li>
+      <li>Navigation, header and footer: design and his own proposals</li>
+      <li>Design system and sections library. Section control, together with Sasha</li>
+      <li>Accessibility, WCAG 2.2 AA: contrast, colour versions, sizes and states in every design</li>
+      <li>Takes part in the review of Sasha's page structures before design starts</li>
+      <li>Shows his pages to the client when he feels ready and we agree in advance</li>
+      <li>Handoff: design specs</li>
+    </ul>
+  </div>
+</div>
+
+<section>
+  <h2>How a page moves</h2>
+  <ol class="flow">
+    <li><span class="who s">Sasha</span><b>Structure</b><span class="t">Wireframe or section list</span></li>
+    <li><span class="who s">Sasha</span><span class="who v">Vic</span><b>Structure review</b><span class="t">Vic's input before design</span></li>
+    <li><span class="who v">Vic</span><b>Design</b><span class="t">His visual solution, level 1</span></li>
+    <li><span class="who s">Sasha</span><b>Review</b><span class="t">One round</span></li>
+    <li><span class="who v">Vic</span><b>Fixes</b><span class="t">Level 2, then the client</span></li>
+    <li><span class="who v">Vic</span><b>Client fixes</b><span class="t">Level 3, then developers</span></li>
+  </ol>
+</section>
+
+<p class="part">In detail</p>
+
+<section>
+  <h2>Communication</h2>
+  <div class="tw"><table>
+    <thead><tr><th></th><th><span class="who s">Sasha</span></th><th><span class="who v">Vic</span></th></tr></thead>
+    <tbody>
+      <tr><td>Client call, Mondays 14:00</td><td>Leads the call: agenda, decisions, questions</td><td>Shows his pages when agreed in advance</td></tr>
+      <tr><td>Written questions and process updates to the client</td><td>With Anya: write, send, follow up</td><td>Sends his questions to Sasha</td></tr>
+      <tr><td>Client feedback</td><td>Splits it into decisions and fixes. Resolves conflicts with Discovery or other pages</td><td>Makes the fixes</td></tr>
+      <tr><td>FocusReactive</td><td>Technical questions, what is possible, analysis of the answers. Page logic and flows</td><td>Answers on his components and specs</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Now</h2>
+  <ul>
+    <li><span class="who v">Vic</span> Navigation. The client chose the option</li>
+    <li><span class="who s">Sasha</span> Success metrics and Contentsquare setup</li>
+    <li><span class="who s">Sasha</span> Sector page structure, after the analytics</li>
+    <li>Home page: block structure handed over ✓, design waiting for client feedback</li>
+  </ul>
+  <p class="when" style="margin-top:12px">Dates for every page are in the Notion Timeline.</p>
+</section>
+
+<section>
+  <h2>Deliverables</h2>
+  <p class="when">Structure: a wireframe in Figma for new or complex pages, a section list for pages built from existing sections. Reviewed with Vic before design. Structure says what goes on the page and in which order. Design is how it looks and works: layout, composition, presentation, interactions, Vic's own proposals, including changes to the structure. Review: one round against the structure and level 1, comments in Figma.</p>
+  <div class="tw"><table>
+    <thead><tr><th></th><th><span class="who s">Sasha</span></th><th><span class="who v">Vic</span></th></tr></thead>
+    <tbody>
+      <tr><td>Sitemap, main site</td><td>Finish in FigJam: every page, menu order, what changes by country</td><td></td></tr>
+      <tr><td>Analytics</td><td>Success metrics tied to the user profiles. Tracking plan: pages, clicks and forms to measure. Contentsquare setup. Baseline from today's site</td><td></td></tr>
+      <tr><td>Home page</td><td>Block structure ✓ handed over. Review of each version. Client decisions in writing</td><td>Design, all sizes</td></tr>
+      <tr><td>Navigation, header, footer</td><td>Structure of every menu panel: links, order, where each link goes (all panels in the 4 Nov wireframe, Projects updated 11 Nov). What changes by country. Review</td><td>Design, all sizes, and his own proposals</td></tr>
+      <tr><td>Sector or industry page</td><td>Wireframe from Justin's answer on the short sector page: intro, local projects, equipment used, local expert, next step. Review</td><td>Design, all sizes</td></tr>
+      <tr><td>Equipment, Equipment inside</td><td>Wireframe: fleet by capacity, ask about availability, link to used equipment. Review</td><td>Design, all sizes</td></tr>
+      <tr><td>Services main, Services inside</td><td>Wireframe: what the service is, local projects, next step. Linked from the Projects menu. Review</td><td>Design, all sizes</td></tr>
+      <tr><td>Industry use-case</td><td>Wireframe after the sector page is agreed. Review</td><td>Design, all sizes</td></tr>
+      <tr><td>Investors</td><td>Section list: a quiet page under About us. Review</td><td>Design, all sizes</td></tr>
+      <tr><td>Case study main, Case study article</td><td>Wireframe: country first, filters, equipment used linked, a local contact at the end of every case. Review</td><td>Design, all sizes</td></tr>
+      <tr><td>Filters</td><td>Logic: which filters, country filter, order of results, no results. Questions to FocusReactive on tags</td><td>Design, all sizes</td></tr>
+      <tr><td>Resources or blog, Blog inside</td><td>Section list, review</td><td>Design, all sizes</td></tr>
+      <tr><td>About us and history, Safety and life saving rules</td><td>Section list: safety and sustainability inside About content. Review</td><td>Design, all sizes</td></tr>
+      <tr><td>Environment and inside page</td><td>Section list, review</td><td>Design, all sizes</td></tr>
+      <tr><td>Contact us</td><td>Logic: where a request goes by need and country, what the visitor sees after sending, the copy they receive. Check with FocusReactive what the form can route</td><td>Design, all sizes</td></tr>
+      <tr><td>Locations, Cookies banner, Legal, System, Error, Meta image</td><td>Section list: locations as a map. Short notes for the rest. Review</td><td>Design, all sizes</td></tr>
+      <tr><td>Used Equipment</td><td>Summary of the 28 Oct brainstorm, sitemap, navigation structure. Wireframes for home, category, detail. Section lists for the rest. Review</td><td>Navigation and pages, all sizes</td></tr>
+      <tr><td>Academy</td><td>Summary of the 29 Oct session, sitemap, navigation structure. Wireframe for home. Section lists for detail pages. Review</td><td>Navigation and pages, all sizes</td></tr>
+      <tr><td>Design system, sections library</td><td>Section control, together with Vic: within 50, reused, not duplicated</td><td>Builds and keeps it. Section control, together with Sasha: new sections agreed between them</td></tr>
+      <tr><td>Accessibility, WCAG 2.2 AA</td><td>The requirement from the contract. Colour decisions with the client. Spot checks at review</td><td>Owner: checks contrast, colour versions, sizes and states in every design, proposes fixes</td></tr>
+      <tr><td>Handoff documentation</td><td>Flows and page logic, with Mammoet's marketing team (rules by country)</td><td>Design specs</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Done: page structure <span class="who s">Sasha</span></h2>
+  <p class="when">Ready before Vic starts the page.</p>
+  <ul class="check">
+    <li>Wireframe in Figma for new or complex pages, section list for the rest: sections in order, real headings where known. Blocks only, no layout or visual decisions</li>
+    <li>For each block: its job and where the content comes from</li>
+    <li>Sections reused from the library named</li>
+    <li>Next step on the page and where it leads</li>
+    <li>What changes by country</li>
+    <li>Client decisions it relies on, open questions with the date sent</li>
+    <li>Links to the Discovery material behind it</li>
+    <li>Reviewed with Vic before he starts the design</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Done: page design <span class="who v">Vic</span></h2>
+
+  <div class="lvl">
+    <h3>Level 1. Ready for review</h3>
+    <ul class="check">
+      <li>Every block from the structure is there, or the change is noted on the frame</li>
+      <li>Frames at 1440, 768 and 375 px</li>
+      <li>Mobile checked at 320 px: nothing cut off, no sideways scroll</li>
+      <li>Body text at least 16 px on mobile, no text below 12 px</li>
+      <li>Brand book: Helvetica Neue LT Pro, brand colours, yellow only for CTAs and hover, Material icons. Where a choice is still open with the client, it is marked on the frame</li>
+      <li>Library components, text styles and colour variables only. No detached instances</li>
+      <li>Library checked before any new section. A new section is agreed with Sasha, with a reason and the running total out of 50</li>
+      <li>Components look and work the same as on earlier pages</li>
+      <li>Contrast 4.5:1 for text and 3:1 for large text, including text on photos</li>
+      <li>Contrast 3:1 for focus rings, field borders and icons</li>
+      <li>Client copy where it exists, examples marked. No typos, one capitalisation style for buttons</li>
+      <li>This list ticked on the page cover in Figma, link sent to Sasha</li>
+    </ul>
+    <p class="rule">A page that misses a level 1 item goes back to Vic without review.</p>
+  </div>
+
+  <div class="lvl">
+    <h3>Level 2. Ready for the client</h3>
+    <ul class="check">
+      <li>All review comments fixed or answered in Figma</li>
+      <li>Each section with one, typical and maximum items, and with optional fields empty</li>
+      <li>A country version where the structure says the page changes by country</li>
+      <li>Long title, short title, missing image</li>
+      <li>Open states: menus, filters, forms. Empty and error states where the page has them</li>
+      <li>Prototype links for anything that opens or moves</li>
+    </ul>
+  </div>
+
+  <div class="lvl">
+    <h3>Level 3. Ready for developers</h3>
+    <ul class="check">
+      <li>Client comments fixed</li>
+      <li>Hover, focus, pressed and disabled states in the library components</li>
+      <li>Tap targets at least 24 px (WCAG 2.2 AA), 44 px on mobile</li>
+      <li>Scaling between frames noted: everything scales down together, text never below the minimum</li>
+      <li>Frames and layers named, auto layout in place</li>
+    </ul>
+  </div>
+</section>
+
+
+</div>
+
+<!-- ============ UKRAINIAN ============ -->
+<div data-l="uk">
+
+<p class="part first">Коротко</p>
+
+<div class="cols">
+  <div class="card s">
+    <h2>Саша</h2>
+    <p class="role">Лід-дизайнер проєкту</p>
+    <ul>
+      <li>Discovery: профілі користувачів, джорні, сайтмап</li>
+      <li>Аналітика: метрики успіху і налаштування Contentsquare</li>
+      <li>Структура сторінок: вайрфрейм для нових або складних сторінок, список секцій для решти</li>
+      <li>Логіка фільтрів і Contact us</li>
+      <li>Питання клієнту й оновлення по процесу, разом з Анею</li>
+      <li>Технічні питання до FocusReactive і аналіз відповідей</li>
+      <li>Контроль секцій разом з Віктором: у межах 50, перевикористані, без дублів</li>
+      <li>Рев'ю кожної сторінки до показу клієнту</li>
+      <li>Used Equipment і Academy: підсумок брейншторму і сайтмап</li>
+      <li>Хендоф: флоу і логіка сторінок, разом з маркетинг-командою Mammoet</li>
+    </ul>
+  </div>
+  <div class="card v">
+    <h2>Віктор</h2>
+    <p class="role">Senior вебдизайнер</p>
+    <ul>
+      <li>Візуальні концепти</li>
+      <li>Візуальне рішення кожної сторінки: лейаут, композиція, подача, власні пропозиції. Десктоп, планшет, мобайл</li>
+      <li>Навігація, хедер і футер: дизайн і власні пропозиції</li>
+      <li>Дизайн-система і бібліотека секцій. Контроль секцій разом із Сашею</li>
+      <li>Доступність, WCAG 2.2 AA: контраст, версії кольорів, розміри і стани в кожному дизайні</li>
+      <li>Бере участь у рев'ю структур сторінок Саші до початку дизайну</li>
+      <li>Показує свої сторінки клієнту, коли готовий і ми домовились заздалегідь</li>
+      <li>Хендоф: специфікації дизайну</li>
+    </ul>
+  </div>
+</div>
+
+<section>
+  <h2>Шлях сторінки</h2>
+  <ol class="flow">
+    <li><span class="who s">Саша</span><b>Структура</b><span class="t">Вайрфрейм або список секцій</span></li>
+    <li><span class="who s">Саша</span><span class="who v">Віктор</span><b>Рев'ю структури</b><span class="t">Віктор додає своє до дизайну</span></li>
+    <li><span class="who v">Віктор</span><b>Дизайн</b><span class="t">Його візуальне рішення, рівень 1</span></li>
+    <li><span class="who s">Саша</span><b>Рев'ю</b><span class="t">Один раунд</span></li>
+    <li><span class="who v">Віктор</span><b>Правки</b><span class="t">Рівень 2, потім клієнт</span></li>
+    <li><span class="who v">Віктор</span><b>Правки клієнта</b><span class="t">Рівень 3, потім розробники</span></li>
+  </ol>
+</section>
+
+<p class="part">Детально</p>
+
+<section>
+  <h2>Комунікація</h2>
+  <div class="tw"><table>
+    <thead><tr><th></th><th><span class="who s">Саша</span></th><th><span class="who v">Віктор</span></th></tr></thead>
+    <tbody>
+      <tr><td>Дзвінок з клієнтом, понеділок 14:00</td><td>Веде дзвінок: порядок, рішення, питання</td><td>Показує свої сторінки, якщо домовились заздалегідь</td></tr>
+      <tr><td>Письмові питання й оновлення по процесу для клієнта</td><td>Разом з Анею: пише, надсилає, нагадує</td><td>Передає свої питання Саші</td></tr>
+      <tr><td>Фідбек клієнта</td><td>Ділить на рішення і правки. Знімає конфлікти з Discovery та іншими сторінками</td><td>Робить правки</td></tr>
+      <tr><td>FocusReactive</td><td>Технічні питання, що можливо зробити, аналіз відповідей. Логіка сторінок і флоу</td><td>Відповідає на питання про свої компоненти і специфікації</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Зараз</h2>
+  <ul>
+    <li><span class="who v">Віктор</span> Навігація. Клієнт обрав варіант</li>
+    <li><span class="who s">Саша</span> Метрики успіху і налаштування Contentsquare</li>
+    <li><span class="who s">Саша</span> Структура сторінки сектора, після аналітики</li>
+    <li>Головна: блокову структуру віддано ✓, дизайн чекає фідбеку клієнта</li>
+  </ul>
+  <p class="when" style="margin-top:12px">Дати для кожної сторінки в Timeline у Notion.</p>
+</section>
+
+<section>
+  <h2>Результати</h2>
+  <p class="when">Структура: вайрфрейм у Figma для нових або складних сторінок, список секцій для сторінок з уже готових секцій. Переглянута з Віктором до дизайну. Структура визначає, що є на сторінці і в якому порядку. Дизайн визначає, як це виглядає і працює: лейаут, композиція, подача, взаємодія, власні пропозиції Віктора, зокрема зміни до структури. Рев'ю: один раунд проти структури і рівня 1, коментарі у Figma.</p>
+  <div class="tw"><table>
+    <thead><tr><th></th><th><span class="who s">Саша</span></th><th><span class="who v">Віктор</span></th></tr></thead>
+    <tbody>
+      <tr><td>Сайтмап основного сайту</td><td>Завершити у FigJam: усі сторінки, порядок меню, що змінюється залежно від країни</td><td></td></tr>
+      <tr><td>Аналітика</td><td>Метрики успіху, привʼязані до профілів користувачів. План трекінгу: які сторінки, кліки й форми міряємо. Налаштування Contentsquare. Базові цифри з поточного сайту</td><td></td></tr>
+      <tr><td>Головна</td><td>Блокову структуру віддано ✓. Рев'ю кожної версії. Рішення клієнта письмово</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Навігація, хедер, футер</td><td>Структура кожної панелі меню: посилання, порядок, куди веде кожне (усі панелі у вайрфреймі від 4 листопада, Projects оновлено 11 листопада). Що змінюється залежно від країни. Рев'ю</td><td>Дизайн, усі розміри, і власні пропозиції</td></tr>
+      <tr><td>Сторінка сектора або індустрії</td><td>Вайрфрейм за відповіддю Justin про коротку сторінку сектора: вступ, локальні проєкти, обладнання, локальний експерт, наступний крок. Рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Equipment, Equipment inside</td><td>Вайрфрейм: флот за вантажопідйомністю, запит про наявність, посилання на вживане обладнання. Рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Services main, Services inside</td><td>Вайрфрейм: що це за послуга, локальні проєкти, наступний крок. Посилання з меню Projects. Рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Industry use-case</td><td>Вайрфрейм після того, як погодять сторінку сектора. Рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Investors</td><td>Список секцій: тиха сторінка в About us. Рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Case study main, Case study article</td><td>Вайрфрейм: спершу своя країна, фільтри, повʼязане обладнання, локальний контакт у кінці кожного кейсу. Рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Фільтри</td><td>Логіка: які фільтри, фільтр країни, порядок результатів, немає результатів. Питання до FocusReactive щодо тегів</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Resources або blog, Blog inside</td><td>Список секцій, рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>About us і history, Safety і life saving rules</td><td>Список секцій: безпека і сталий розвиток усередині контенту About. Рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Environment і внутрішня сторінка</td><td>Список секцій, рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Contact us</td><td>Логіка: куди йде запит залежно від потреби і країни, що бачить відвідувач після відправки, яку копію отримує. Перевірити з FocusReactive, куди форма вміє направляти запити</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Locations, Cookies banner, Legal, System, Error, Meta image</td><td>Список секцій: локації на мапі. Короткі нотатки для решти. Рев'ю</td><td>Дизайн, усі розміри</td></tr>
+      <tr><td>Used Equipment</td><td>Підсумок брейншторму 28 жовтня, сайтмап, структура навігації. Вайрфрейми для головної, категорії, детальної. Списки секцій для решти. Рев'ю</td><td>Навігація і сторінки, усі розміри</td></tr>
+      <tr><td>Academy</td><td>Підсумок сесії 29 жовтня, сайтмап, структура навігації. Вайрфрейм для головної. Списки секцій для детальних сторінок. Рев'ю</td><td>Навігація і сторінки, усі розміри</td></tr>
+      <tr><td>Дизайн-система, бібліотека секцій</td><td>Контроль секцій разом з Віктором: у межах 50, перевикористані, без дублів</td><td>Будує і підтримує. Контроль секцій разом із Сашею: нові секції погоджують між собою</td></tr>
+      <tr><td>Доступність, WCAG 2.2 AA</td><td>Вимога з контракту. Рішення щодо кольорів разом з клієнтом. Вибіркова перевірка на рев'ю</td><td>Відповідає: перевіряє контраст, версії кольорів, розміри і стани в кожному дизайні, пропонує виправлення</td></tr>
+      <tr><td>Хендоф-документація</td><td>Флоу і логіка сторінок, разом з маркетинг-командою Mammoet (правила для країн)</td><td>Специфікації дизайну</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Готово: структура сторінки <span class="who s">Саша</span></h2>
+  <p class="when">Готово до того, як Віктор починає сторінку.</p>
+  <ul class="check">
+    <li>Вайрфрейм у Figma для нових або складних сторінок, список секцій для решти: секції по порядку, справжні заголовки, де вони відомі. Лише блоки, без рішень щодо лейауту і візуалу</li>
+    <li>Для кожного блоку: його задача і звідки контент</li>
+    <li>Названо секції, які беремо з бібліотеки</li>
+    <li>Наступний крок на сторінці і куди він веде</li>
+    <li>Що змінюється залежно від країни</li>
+    <li>Рішення клієнта, на які спирається сторінка, відкриті питання з датою відправки</li>
+    <li>Посилання на матеріали Discovery</li>
+    <li>Переглянуто з Віктором до початку дизайну</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Готово: дизайн сторінки <span class="who v">Віктор</span></h2>
+
+  <div class="lvl">
+    <h3>Рівень 1. Готово до рев'ю</h3>
+    <ul class="check">
+      <li>Є кожен блок зі структури, або зміна підписана на фреймі</li>
+      <li>Фрейми 1440, 768 і 375 px</li>
+      <li>Мобайл перевірено на 320 px: нічого не обрізано, немає скролу вбік</li>
+      <li>Основний текст на мобайлі від 16 px, жодного тексту менше 12 px</li>
+      <li>Бренд-бук: Helvetica Neue LT Pro, кольори бренду, жовтий лише для CTA і ховера, іконки Material. Якщо вибір ще відкритий з клієнтом, це позначено на фреймі</li>
+      <li>Лише компоненти, текстові стилі та змінні кольорів з бібліотеки. Без відʼєднаних інстансів</li>
+      <li>Перед новою секцією перевірено бібліотеку. Нову секцію погоджено із Сашею, з причиною і поточним лічильником з 50</li>
+      <li>Компоненти виглядають і працюють так само, як на попередніх сторінках</li>
+      <li>Контраст 4.5:1 для тексту і 3:1 для великого тексту, зокрема тексту на фото</li>
+      <li>Контраст 3:1 для фокусу, меж полів та іконок</li>
+      <li>Тексти клієнта, де вони є, приклади позначені. Без помилок, однакові великі літери в кнопках</li>
+      <li>Цей список відмічено на обкладинці сторінки у Figma, посилання надіслано Саші</li>
+    </ul>
+    <p class="rule">Сторінка без хоча б одного пункту рівня 1 повертається Віктору без рев'ю.</p>
+  </div>
+
+  <div class="lvl">
+    <h3>Рівень 2. Готово для клієнта</h3>
+    <ul class="check">
+      <li>Усі коментарі рев'ю виправлено або на них відповіли у Figma</li>
+      <li>Кожна секція з одним, звичайною кількістю і максимумом елементів, а також з порожніми необовʼязковими полями</li>
+      <li>Версія для країни, якщо за структурою сторінка змінюється залежно від країни</li>
+      <li>Довгий заголовок, короткий заголовок, немає фото</li>
+      <li>Відкриті стани: меню, фільтри, форми. Порожні стани і помилки, де вони є</li>
+      <li>Посилання в прототипі для всього, що відкривається або рухається</li>
+    </ul>
+  </div>
+
+  <div class="lvl">
+    <h3>Рівень 3. Готово для розробників</h3>
+    <ul class="check">
+      <li>Коментарі клієнта виправлено</li>
+      <li>Стани hover, focus, pressed і disabled у компонентах бібліотеки</li>
+      <li>Зони натискання від 24 px (WCAG 2.2 AA), на мобайлі 44 px</li>
+      <li>Масштабування між фреймами описано: усе зменшується разом, текст не менший за мінімум</li>
+      <li>Фрейми і шари названо, auto layout на місці</li>
+    </ul>
+  </div>
+</section>
+
+
+</div>
+
+</div>
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll('.lang button');
+  function set(l){
+    root.lang=l;
+    document.title=l==='uk'?'Mammoet: хто що робить':'Mammoet: who does what';
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false')});
+    try{localStorage.setItem('mmt-roles-lang',l)}catch(e){}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
+  var saved=null; try{saved=localStorage.getItem('mmt-roles-lang')}catch(e){}
+  var q=(location.search.match(/[?&]lang=(en|uk)/)||[])[1];
+  if(q)saved=q;
+  if(saved==='uk'||saved==='en')set(saved);
+})();
+</script>
+</body>
+</html>

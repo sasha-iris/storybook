@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mammoet Wireframes</title>
+<style>
+:root{--ink:#222;--mid:#666;--line:#bbb;--box:#e6e6e6;--box2:#d4d4d4;--dark:#9a9a9a;--bg:#fff;--page:#f4f4f4;--accent:#1F5FD0;--client:#B3F4EF;--client-ink:#0B5C56;--hyp:#FFD3A8;--hyp-ink:#8A4508}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.4 Arial,Helvetica,sans-serif}
+main{max-width:1320px;margin:0 auto;padding:32px 24px 80px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:21px;margin:48px 0 4px}
+.lead{margin:0 0 14px;color:var(--mid)}
+h3{font-size:14px;margin:0 0 8px}
+.frame{background:var(--bg);border:1px solid var(--line);padding:0}
+.pad{padding:18px}
+.tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.04em;padding:2px 6px;border-radius:2px;vertical-align:middle;white-space:nowrap}
+.c{background:var(--client);color:var(--client-ink)}
+.h{background:var(--hyp);color:var(--hyp-ink)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mid);margin:10px 0 0}
+.bar{display:flex;align-items:center;gap:22px;padding:14px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.bar>*{white-space:nowrap}
+.logo{width:96px;height:26px;background:var(--box2);display:flex;align-items:center;justify-content:center;font-size:11px}
+.bar .sp{flex:1}
+.it{font-weight:700}
+.it.on{color:var(--accent);border-bottom:3px solid var(--accent);padding-bottom:2px}
+.btn{border:2px solid var(--ink);padding:6px 14px;font-weight:700;background:#fff}
+.btn.sm{padding:3px 9px;font-size:12px;border-width:1px;font-weight:400}
+.ico{border:1px solid var(--line);padding:4px 9px;font-size:13px}
+.notes{padding:12px 18px;display:grid;gap:6px;font-size:13px;border-top:1px solid var(--line);background:#fafafa}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.panel{background:var(--bg);border:1px solid var(--line)}
+.panel .top{padding:9px 12px;border-bottom:1px solid var(--line);font-weight:700;color:var(--accent)}
+.panel .in{padding:12px;display:grid;gap:7px;font-size:14px}
+.tile{background:var(--box);padding:10px;display:grid;gap:7px}
+.mach{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.mach>div{background:#fff;border:1px solid var(--line);padding:6px;font-size:11px;line-height:1.35}
+.x{background:linear-gradient(to top right,transparent 49.6%,#aaa 49.6%,#aaa 50.4%,transparent 50.4%),linear-gradient(to bottom right,transparent 49.6%,#aaa 49.6%,#aaa 50.4%,transparent 50.4%),var(--box2)}
+.mach .x{height:34px;margin-bottom:5px}
+.small{font-size:12px;color:var(--mid)}
+.burger{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px;padding:18px}
+.ft{display:grid;grid-template-columns:repeat(8,1fr);gap:16px;padding:18px;font-size:13px}
+.ft ul,.list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.ft b{display:block;margin-bottom:6px}
+.ftb{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 18px;border-top:1px solid var(--line);font-size:12px;color:var(--mid)}
+.phones{display:grid;grid-template-columns:repeat(3,300px);gap:20px;align-items:start}
+.phone{background:var(--bg);border:1px solid var(--line);font-size:14px}
+.phone .bar{padding:10px;gap:8px;flex-wrap:nowrap}
+.phone .logo{width:70px}
+.rows{display:grid}
+.rows>div{padding:10px 12px;border-bottom:1px solid #e3e3e3;display:flex;justify-content:space-between;gap:8px}
+.block{border-bottom:1px solid var(--line);padding:14px 18px}
+.bh{display:flex;align-items:baseline;gap:9px;margin-bottom:9px;flex-wrap:wrap}
+.num{font-weight:700;font-size:13px;border:1px solid var(--ink);width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.bn{font-weight:700;font-size:16px}
+.bd{color:var(--mid);font-size:13px;width:100%}
+.slots{display:flex;gap:8px;margin-top:9px;font-size:11px;color:var(--mid)}
+.slots span{border:1px dashed var(--dark);padding:2px 7px}
+.hero{height:210px;display:flex;align-items:center;justify-content:center;font-size:13px}
+.quiz{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:8px}
+.f{border:1px solid var(--dark);padding:8px 10px;font-size:13px;background:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.card{background:var(--box);padding:9px;font-size:12px}
+.card .x{height:80px;margin-bottom:7px}
+.fold{border-top:2px dashed var(--accent);color:var(--accent);font-size:12px;font-weight:700;padding:5px 18px;background:#f1f5fd}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+.cmp{display:grid;grid-template-columns:300px 300px 1fr;gap:28px;align-items:start}
+.mini{display:grid;gap:5px}
+.mini div{height:52px;background:var(--box);display:flex;align-items:center;padding:0 10px;font-size:12px;font-weight:700}
+.mini .fx{background:var(--box2);height:30px;font-weight:400}
+.mini .add{background:#666;color:#fff}
+.q{margin:0;padding:18px 18px 18px 36px;display:grid;gap:8px}
+@media(max-width:1000px){.grid3,.burger,.cmp{grid-template-columns:1fr}.ft{grid-template-columns:repeat(2,1fr)}.phones{grid-template-columns:1fr}.quiz,.two{grid-template-columns:1fr}}
+@media print{body{background:#fff}h2{break-before:page}}
+</style>
+</head>
+<body>
+<main>
+<h1>Mammoet: navigation and home page wireframes</h1>
+<p class="lead">Low fidelity. Structure and content only, no visual design. Placeholders in [brackets]. Sample visitor: the Netherlands.</p>
+<div class="legend"><span><span class="tag c">CLIENT</span> You decided this in the sessions</span><span><span class="tag h">HYPOTHESIS</span> Our proposal, please confirm</span></div>
+
+<h2>1. Ribbon</h2>
+<p class="lead">The menu from your card sort on 29 Oct. Everything else moves to the burger and the footer.</p>
+<div class="frame">
+  <div class="bar"><div class="logo">Logo</div><span class="it">Crane rental</span><span class="it">Projects</span><span class="it">Equipment</span><span class="it">About us</span><span class="it">News</span><span class="sp"></span><span class="ico">Search</span><span class="ico">Netherlands · EN</span><span class="btn">Contact</span><span class="ico">☰ Menu</span></div>
+  <div class="notes">
+    <div><span class="tag c">CLIENT</span> Items and order: card sort, 29 Oct. "Project solutions" is now just Projects. Crane rental is never fully hidden.</div>
+    <div><span class="tag c">CLIENT</span> Contact is prominent, like a call us button. Location is suggested and can be changed.</div>
+    <div><span class="tag h">HYPOTHESIS</span> Contact sits as a button at the right end, not as the first menu item.</div>
+  </div>
+</div>
+
+<h2>2. What opens from the ribbon</h2>
+<p class="lead">Short panels. Only what is needed to get to the next page.</p>
+<div class="grid3">
+  <div class="panel"><div class="top">Crane rental</div><div class="in">
+    <div>Rent a crane in [country]</div><div>[nearest branch] · [local phone]</div><div><span class="btn sm">Get a quick quote</span></div>
+    <div class="small">Other markets: Canada West, Canada East, Netherlands, Belgium, Germany, Saudi Arabia, Denmark, Australia</div>
+    <div class="small">No rental in this country: projects come first, and we answer politely.</div>
+    <div><span class="tag c">CLIENT</span></div></div></div>
+  <div class="panel"><div class="top">Projects</div><div class="in">
+    <div>Case studies, your country first</div><div>Filter by sector</div>
+    <div class="small">Is Case studies the right word? Patricia's question.</div>
+    <div class="small">Small link where courses exist: Training for your crew ↗</div>
+    <div><span class="tag c">CLIENT</span> <span class="tag h">HYPOTHESIS training link</span></div></div></div>
+  <div class="panel"><div class="top">Equipment</div><div class="in">
+    <div>Fleet by capacity</div>
+    <div class="tile"><b>Used equipment for sale ↗</b><div class="mach"><div><div class="x"></div>[machine]<br>[location]<br>[price]</div><div><div class="x"></div>[machine]<br>[location]<br>[price]</div><div><div class="x"></div>[machine]<br>[location]<br>[price]</div></div><div class="small">About 3 from your big region. Fills from the catalogue, no manual work.</div></div>
+    <div><span class="tag c">CLIENT fleet</span> <span class="tag h">HYPOTHESIS promo</span></div></div></div>
+  <div class="panel"><div class="top">About us</div><div class="in">
+    <div>About Mammoet</div><div>Safety</div><div>Sustainability</div><div>Investors, not prominent</div>
+    <div class="small">Justin: safety and sustainability can also live in the About us content.</div>
+    <div><span class="tag c">CLIENT</span></div></div></div>
+  <div class="panel"><div class="top">News</div><div class="in">
+    <div>No panel. A direct link to the news page.</div>
+    <div><span class="tag c">CLIENT menu item</span> <span class="tag h">HYPOTHESIS no panel</span></div></div></div>
+  <div class="panel"><div class="top">Contact</div><div class="in">
+    <div>What do you need?</div><div>Locations</div><div>[local phone]</div>
+    <div class="small">A request goes to the team with the right skills, in any country.</div>
+    <div><span class="tag c">CLIENT</span></div></div></div>
+</div>
+
+<h2>3. Burger, desktop</h2>
+<p class="lead">The five cards you left out of the ribbon on 29 Oct: Used equipment, Academy, Careers, Store, Sectors. Reachable, not on the main ribbon.</p>
+<div class="frame">
+  <div class="bar"><div class="logo">Logo</div><span class="it">Crane rental</span><span class="it">Projects</span><span class="it">Equipment</span><span class="it">About us</span><span class="it">News</span><span class="sp"></span><span class="ico">Search</span><span class="ico">Netherlands · EN</span><span class="btn">Contact</span><span class="ico" style="color:var(--accent);border-color:var(--accent)">✕ Close</span></div>
+  <div class="burger">
+    <div class="tile"><b>Used equipment for sale ↗</b><div class="mach"><div><div class="x"></div>[machine]<br>[location]<br>[price]</div><div><div class="x"></div>[machine]<br>[location]<br>[price]</div><div><div class="x"></div>[machine]<br>[location]<br>[price]</div></div><div><span class="btn sm">All used equipment</span></div><div><span class="tag h">HYPOTHESIS</span></div></div>
+    <div class="tile"><b>Mammoet Academy ↗</b><div>Next course: [course name]</div><div>[date] · [location]</div><div><span class="btn sm">All courses</span></div><div class="small">Only in countries with courses.</div><div><span class="tag h">HYPOTHESIS</span></div></div>
+    <div style="display:grid;gap:10px;align-content:start"><div><b>Careers ↗</b></div><div><b>Store ↗</b></div><div><b>Sectors</b><div class="small">Oil and gas · Offshore · Onshore wind · Offshore wind · Civil engineering · Ports and shipyards · Mining and metals · Power grid · Nuclear power · Data centres</div></div><div><span class="tag c">CLIENT reachable</span></div></div>
+  </div>
+  <div class="notes"><div><b>Mammoet in [country]:</b> [office] · [local phone] · Locations · Change location</div></div>
+</div>
+
+<h2>4. Footer</h2>
+<p class="lead">Every entry point, including all sectors. <span class="tag c">CLIENT</span></p>
+<div class="frame">
+  <div class="ft">
+    <div><b>Crane rental</b></div>
+    <div><b>Projects</b><ul><li>Case studies</li></ul></div>
+    <div><b>Equipment</b><ul><li>Fleet by capacity</li></ul></div>
+    <div><b>Sectors</b><ul><li>Oil and gas</li><li>Offshore</li><li>Onshore wind</li><li>Offshore wind</li><li>Civil engineering</li><li>Ports and shipyards</li><li>Mining and metals</li><li>Power grid</li><li>Nuclear power</li><li>Data centres</li></ul></div>
+    <div><b>About us</b><ul><li>About Mammoet</li><li>Safety</li><li>Sustainability</li><li>Investors</li></ul></div>
+    <div><b>News</b></div>
+    <div><b>Contact</b><ul><li>Contact</li><li>Locations</li><li style="border:1px dashed var(--dark);padding:4px;margin-top:6px;font-size:11px">Country office people: here or on the home page, still open</li></ul></div>
+    <div><b>Other Mammoet sites</b><ul><li>Used equipment ↗</li><li>Academy ↗</li><li>Careers ↗</li><li>Store ↗</li></ul></div>
+  </div>
+  <div class="ftb"><span>Location</span><span>Language</span><span>Social links</span><span>Disclaimer</span><span>Terms and conditions</span><span>Privacy statement</span><span>Anti-slavery statement</span><span>UK Gender Pay Gap Report</span><span>Workers Welfare Statement</span><span>Site map</span></div>
+</div>
+
+<h2>5. Mobile navigation</h2>
+<p class="lead">On a phone, everything sits behind the burger. <span class="tag h">HYPOTHESIS</span></p>
+<div class="phones">
+  <div class="phone"><div class="bar"><div class="logo">Logo</div><span class="sp" style="flex:1"></span><span class="ico">NL</span><span class="ico">Call</span><span class="ico">☰</span></div><div class="x" style="height:190px"></div><div class="pad small">Page starts here.</div></div>
+  <div class="phone"><div class="bar"><div class="logo">Logo</div><span style="flex:1"></span><span class="ico">NL</span><span class="ico">Call</span><span class="ico" style="color:var(--accent);border-color:var(--accent)">✕</span></div><div class="pad" style="padding-bottom:8px"><div class="f">Search</div></div><div class="rows"><div>Crane rental <span>+</span></div><div>Projects <span>+</span></div><div>Equipment <span>+</span></div><div>About us <span>+</span></div><div>News</div></div><div class="pad" style="display:grid;gap:8px"><span class="btn" style="text-align:center">Contact</span><div class="small">Used equipment ↗ · Academy ↗ · Careers ↗ · Store ↗ · Sectors</div><div class="small">Mammoet in [country] · [local phone]</div></div></div>
+  <div class="phone"><div class="bar"><div class="logo">Logo</div><span style="flex:1"></span><span class="ico">NL</span><span class="ico">Call</span><span class="ico" style="color:var(--accent);border-color:var(--accent)">✕</span></div><div class="rows"><div style="color:var(--accent);font-weight:700">Equipment <span>−</span></div><div>Fleet by capacity</div><div>Used equipment for sale ↗</div><div>Crane rental <span>+</span></div><div>Projects <span>+</span></div><div>About us <span>+</span></div><div>News</div></div></div>
+</div>
+
+<h2>6. Home page, sections top to bottom</h2>
+<p class="lead">The order from your vote on 29 Oct. Every section can carry a local contact person and ends in a next step.</p>
+<div class="frame">
+  <div class="bar"><div class="logo">Logo</div><span class="it">Crane rental</span><span class="it">Projects</span><span class="it">Equipment</span><span class="it">About us</span><span class="it">News</span><span class="sp"></span><span class="ico">Search</span><span class="ico">Netherlands · EN</span><span class="btn">Contact</span><span class="ico">☰ Menu</span></div>
+  <div class="block"><div class="bh"><span class="num">1</span><span class="bn">Big photo or video clip of a project near you</span><span class="tag c">CLIENT</span><div class="bd">Feels European in Europe and American in the US.</div></div><div class="hero x">[local project, photo or video clip]</div></div>
+  <div class="block"><div class="bh"><span class="num">2</span><span class="bn">What do you need?</span><span class="tag c">CLIENT</span><span class="tag h">HYPOTHESIS answer options</span><div class="bd">A short quiz by need, location and role. It leads to the right place.</div></div><div class="quiz"><div class="f">What do you need?</div><div class="f">Where?</div><div class="f">Who are you?</div><span class="btn">Go</span></div></div>
+  <div class="fold">First screen ends here. You placed five blocks above this line, and they will not fit. Our proposal: 1 and 2 on the first screen, 3 to 5 straight after. <span class="tag h">HYPOTHESIS</span></div>
+  <div class="block"><div class="bh"><span class="num">3</span><span class="bn">Video and project stories near you</span><span class="tag c">CLIENT</span><div class="bd">Case studies from your country, like a case studies feature.</div></div><div class="cards"><div class="card"><div class="x"></div>[video or project story]</div><div class="card"><div class="x"></div>[video or project story]</div><div class="card"><div class="x"></div>[video or project story]</div></div><div class="slots"><span>Local contact person, optional</span><span>Next step</span></div></div>
+  <div class="block"><div class="bh"><span class="num">4</span><span class="bn">Social posts on the site</span><span class="tag c">CLIENT</span><div class="bd">Instead of news on the home page. People read them without leaving the site, like Audi F1. To check with developers.</div></div><div class="cards"><div class="card">[post]</div><div class="card">[post]</div><div class="card">[post]</div></div><div class="slots"><span>Next step</span></div></div>
+  <div class="block"><div class="bh"><span class="num">5</span><span class="bn">Flexible block for this market</span><span class="tag c">CLIENT</span><div class="bd">A campaign such as Adipack, a topic such as nuclear in Canada, or a seasonal Academy note. When nothing is running: industries for your country.</div></div><div class="two"><div class="x" style="height:90px"></div><div>[title]<br>[short text]<br><br><span class="btn sm">[button to a page]</span></div></div></div>
+  <div class="block"><div class="bh"><span class="num">6</span><span class="bn">Quick quote</span><span class="tag c">CLIENT</span><div class="bd">A push for people who skipped What do you need?</div></div><div class="f" style="max-width:520px">[short quote request]</div></div>
+  <div class="block"><div class="bh"><span class="num">7</span><span class="bn">One line on what Mammoet does</span><span class="tag h">HYPOTHESIS</span><div class="bd">The full scope of a project.</div></div><div class="f" style="background:var(--box);border:0">[one line]</div></div>
+  <div class="block"><div class="bh"><span class="num">8</span><span class="bn">Careers</span><span class="tag c">CLIENT</span><div class="bd">Small, not at the top. A link and a good or moving photo. Open roles exist only in major locations, so it may show in few countries.</div></div><div class="two" style="max-width:520px"><div class="x" style="height:64px"></div><div>[link to the recruitment site]</div></div></div>
+  <div class="block" style="border-bottom:0;background:#fafafa"><b>Footer</b> <span class="small">See section 4.</span></div>
+</div>
+
+<h2>7. How long the page gets</h2>
+<p class="lead">Used equipment, Academy and the store each want a place on the home page. Schematic: same block height in both columns.</p>
+<div class="frame pad">
+  <div class="cmp">
+    <div><h3>Our proposal: 8 sections</h3><div class="mini"><div>1 Photo or video</div><div>2 What do you need?</div><div>3 Stories near you</div><div>4 Social posts</div><div>5 Flexible block</div><div>6 Quick quote</div><div>7 One line</div><div>8 Careers</div><div class="fx">Footer</div></div></div>
+    <div><h3>With a section each: 11 sections</h3><div class="mini"><div>1 Photo or video</div><div>2 What do you need?</div><div>3 Stories near you</div><div>4 Social posts</div><div>5 Flexible block</div><div>6 Quick quote</div><div>7 One line</div><div>8 Careers</div><div class="add">9 Used equipment</div><div class="add">10 Academy</div><div class="add">11 Merchandise store</div><div class="fx">Footer</div></div></div>
+    <div><h3>Where they go instead</h3><div style="display:grid;gap:14px">
+      <div><b>Used equipment</b><br>Equipment panel, burger, case studies, equipment page, footer.<br><span class="small">Patricia and Justin, 29 Oct: not on the home page. Bram: a clear link from mammoet.com.</span></div>
+      <div><b>Academy</b><br>Burger, footer, flexible block when seasonal, project pages.<br><span class="small">Promised to Annette as a seasonal note. Justin and Patricia: local, not in many countries.</span></div>
+      <div><b>Store</b><br>Burger, footer, a scale model link in a case study.<br><span class="small">Patricia and Justin, 29 Oct: not needed on the home page.</span></div>
+    </div></div>
+  </div>
+</div>
+
+<h2>8. What we need you to confirm</h2>
+<div class="frame">
+  <ol class="q">
+    <li>Are these six the right ribbon items, with Contact as a button at the right end?</li>
+    <li>Used equipment, Academy, Careers, Store and Sectors in the burger: does that work?</li>
+    <li>Can the Used equipment and Academy promos in the menu replace a home page section?</li>
+    <li>News: its own menu item, as on your board?</li>
+    <li>Sections 1 and 2 on the first screen, 3 to 5 straight after?</li>
+    <li>Is anything missing from the footer?</li>
+  </ol>
+</div>
+</main>
+</body>
+</html>

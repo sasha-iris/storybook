@@ -1,0 +1,1348 @@
+{
+ "company": "Sanghvi Movers",
+ "url": "https://sanghvicranes.com/",
+ "type": "Direct, India and Middle East (our proposal)",
+ "why_chosen": "Not on the client's list. Number three in the world in the IC100 2026, with a Saudi-headquartered company where Mammoet is adding capacity, and wind energy EPC in its main menu.",
+ "scores": {
+  "D1 IA": 1,
+  "D3 Locale": 0,
+  "D4 Geo content": 2,
+  "D5 Local routing": 1,
+  "D6 Content": 1,
+  "D7 Fresh": 2,
+  "D8 Social": 1,
+  "D10 Projects": 0,
+  "D12 Equipment": 1,
+  "D13 Proof": 2,
+  "D15 Satellites": 2,
+  "Search": 0,
+  "Filters": 0
+ },
+ "scores_evidence": {
+  "D1 IA": "Two menu bars mixing corporate and buyer pages; Projects and Pre Used Cranes in the menu open Coming Soon pages; Strengths filed under Products.",
+  "D3 Locale": "English only (en-US), no language switcher, no Arabic even on the Middle East page.",
+  "D4 Geo content": "Dedicated Middle East page with own fleet figures, OEMs, Saudi registrations and Riyadh address; no other country pages.",
+  "D5 Local routing": "Form asks country and state, but one shared inbox and two shared phones; no named sales people; depot map not built.",
+  "D6 Content": "Services page gives short scope lists for rental, project EPC and wind EPC; blog has crane guides; case study decks lead to the contact page.",
+  "D7 Fresh": "News dated 12 Aug 2026, press release 31 Jul 2026, concall 3 Aug 2026; buyer blog last updated Mar 2026.",
+  "D8 Social": "Five social icons in header and footer plus floating WhatsApp; no embedded feeds.",
+  "D10 Projects": "Projects page shows Coming Soon; Middle East project carousel has placeholder captions.",
+  "D12 Equipment": "Crane Fleet gives capacity ranges and fleet totals only; no models, load charts or links to projects.",
+  "D13 Proof": "IC100 rank claim, ISO 9001/14001/45001, zero TRIR, GWO provider, client appreciation letters (e.g. Vestas), Saudi registration certificates.",
+  "D15 Satellites": "Group Companies menu lists five companies; Wind Energy EPC links out to sangreenrenewables.com; Middle East company kept inside the main site."
+ },
+ "checked": "20 Oct 2026, from Ukraine, logged out",
+ "blocks": [
+  {
+   "block": "1. Value proposition",
+   "rows": [
+    {
+     "row": "Who is the site for?",
+     "stickies": [
+      {
+       "title": "Many audiences, one site",
+       "text": "One site serves crane rental and EPC buyers, investors, job seekers and the Middle East market. The top bar mixes Elevate 2030, People, Safety, CSR, Projects and Careers.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "Pieter, project buyer",
+       "text": "Find a similar project near me: not supported; Understand the service and engineering: poorly supported; Reach the right local person: poorly supported; Search the site for my problem: poorly supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Dana, crane rental",
+       "text": "Find the nearest branch and a phone: poorly supported; Check crane specs: poorly supported; Ask for a quote: well supported; Filter cranes by capacity near me: not supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Omar, used equipment",
+       "text": "Find a unit near me with specs: not supported; Ask for a price: poorly supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "Claire, investor",
+       "text": "Find results, reports, governance: well supported.",
+       "colour": "role",
+       "support": "",
+       "source": "Summary of block 2, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "So what for Mammoet: Sanghvi tries to serve buyers and investors from one menu, and buyers lose the thread. Mammoet should keep buyer paths first and park the corporate story lower.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What job does it solve?",
+     "stickies": [
+      {
+       "title": "Rent a crane, or hand over a whole job",
+       "text": "Services page offers Crane Rentals, EPC Solutions and Wind EPC, from engineering to commissioning, as a single-window contract.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/services/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Pieter (project buyer)",
+     "stickies": [
+      {
+       "title": "Wind EPC turnkey",
+       "text": "Wind EPC claims 17 GW+ of wind turbines installed across 100+ projects, from land acquisition to grid energization, all under one contract with zero interface management.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/services/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "No project page backs these numbers: Projects says Coming Soon. The claim is big, the proof is missing.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Value for Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "Fleet scale",
+       "text": "Fleet of 610+ cranes from 40 to 1600 MT, 200+ trailers and axle lines, 15 depots across India, 24/7 mobilization claimed.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/crane-fleet/, checked 20 Oct"
+      },
+      {
+       "title": "Lift plan in 24 hours",
+       "text": "Home contact block says it serves 180+ active project sites and promises a custom lift plan in just 24 hours.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "Promised, not there yet",
+       "text": "Pre Used Cranes says Coming Soon. A footer band on every page, Looking to Buy a Used Crane?, takes a name, phone and crane type.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/pre-used-cranes/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Value for Claire (investor)",
+     "stickies": [
+      {
+       "title": "The best served profile",
+       "text": "Full Investor Relations section: financials, governance, stock exchange announcements, annual reports from FY 2013-14, earnings call recordings to Aug 2026.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/investor/financials/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Main advantage, as the site tells it",
+     "stickies": [
+      {
+       "title": "Size and rank",
+       "text": "Home and Overview say India's and Asia's largest crane rental company and the world's 3rd largest. Strengths page adds 43.2% EBITDA CAGR (3 year).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/overview/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "They lead with rank and financial numbers, the same way an investor deck does. Mammoet can claim rank too, but should tie it to a buyer benefit.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What it tries to do better than alternatives",
+     "stickies": [
+      {
+       "title": "In-house logistics and uptime",
+       "text": "Competitive Edge: in-house trailers and axle lines remove third-party bottlenecks; pan-India depot network; spare parts inventory worth Rs. 5 Crore.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/crane-fleet/, checked 20 Oct"
+      },
+      {
+       "title": "Middle East promise",
+       "text": "Middle East page promises 24/7 rapid deployment, same-day mobilization and quotes, and lump-sum pricing.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/middle-east/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Segments it pushes (e.g. wind, nuclear, power, oil and gas, data centres)",
+     "stickies": [
+      {
+       "title": "Eight sectors on home",
+       "text": "Home lists Power Plants (thermal, hydro, nuclear), Wind Energy, Cement, Steel and Metals, Oil and Gas, Fertilizers and Chemicals, Railways and Metro, Construction and Infrastructure.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "Wind is the lead",
+       "text": "Wind Energy EPC sits in the top bar and links out to a separate site, sangreenrenewables.com.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "No data centre or transformer segment on the pages we checked.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "2. User jobs and needs",
+   "rows": [
+    {
+     "row": "Pieter (project)",
+     "stickies": [
+      {
+       "title": "1. Find a similar project near me",
+       "text": "Projects page says Coming Soon. Home case studies are sector decks whose View Full Deck links go to the contact page. The Middle East page code holds placeholder captions, Caption 1 to 4; they did not show on screen on 25 Oct.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://sanghvicranes.com/projects/, checked 20 Oct",
+       "chg2": true
+      },
+      {
+       "title": "2. Understand the service and engineering",
+       "text": "Services page explains Crane Rentals, Project EPC key offerings and Wind EPC scope (ROW, crane pads, BOP, substations, SCADA). Short lists, no method or engineering detail.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://sanghvicranes.com/services/, checked 20 Oct"
+      },
+      {
+       "title": "3. Reach the right local person",
+       "text": "Only a general email and two shared phone numbers. No named sales contacts; the only named person on Contact is the investor grievance officer.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://sanghvicranes.com/contact-us/, checked 20 Oct"
+      },
+      {
+       "title": "4. Search the site for my problem",
+       "text": "No search box. An AI chat widget sits on every page; we did not test its answers.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Dana (crane rental)",
+     "stickies": [
+      {
+       "title": "1. Find the nearest branch and a phone",
+       "text": "Contact shows Pune head office and Riyadh office only. An Explore Locations button reads Depot markers in and links to #; the map shows only head office.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://sanghvicranes.com/contact-us/, checked 20 Oct"
+      },
+      {
+       "title": "2. Check crane specs",
+       "text": "Crane Fleet gives ranges only (truck mounted 18 to 500 MT, crawler 80 to 1600 MT). No models, load charts or spec sheets.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://sanghvicranes.com/crane-fleet/, checked 20 Oct"
+      },
+      {
+       "title": "3. Ask for a quote",
+       "text": "Request a Quote is in the header on every page and opens a form with crane type (tyre mounted or crawler), industry, country and state. WhatsApp and a chat bubble float on every page.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "4. Filter cranes by capacity near me",
+       "text": "Crane Fleet shows capacity ranges only, such as crawler 80 to 1600 MT. No filter, no models.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://sanghvicranes.com/crane-fleet/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Omar (used equipment)",
+     "stickies": [
+      {
+       "title": "1. Find a unit near me with specs",
+       "text": "Pre Used Cranes page says Coming Soon. No units, no specs.",
+       "colour": "yellow",
+       "support": "not supported",
+       "source": "https://sanghvicranes.com/pre-used-cranes/, checked 20 Oct"
+      },
+      {
+       "title": "2. Ask for a price",
+       "text": "Footer band on every page, Looking to Buy a Used Crane?, takes name, contact number and type or capacity, then Enquire Now.",
+       "colour": "yellow",
+       "support": "poorly supported",
+       "source": "https://sanghvicranes.com/pre-used-cranes/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Claire (investor)",
+     "stickies": [
+      {
+       "title": "1. Find results, reports, governance",
+       "text": "Investor Relations menu with Financials, Corporate Governance, Stock Exchange Announcements and more. Financials has annual reports back to FY 2013-14, concall recordings and transcripts to Aug 2026, press release 31.07.2026.",
+       "colour": "yellow",
+       "support": "well supported",
+       "source": "https://sanghvicranes.com/investor/financials/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Claire is the best served profile on this site. Mammoet has no investor page, but as a private company it needs only a light version: ownership, safety and ESG figures.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "3. Journey: from the first screen to the enquiry",
+   "rows": [
+    {
+     "row": "First screen",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "The home page above the fold does not show what we do well enough at a glance. I am missing the wow factor.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: David, Ilse"
+      },
+      {
+       "title": "Crane slider, then statistics",
+       "text": "Home opens with a six-slide hero of crane photos and video. One slide reads We do it all, from concept to commissioning. Then counters: 610+ cranes, 80+ awards, 1,700+ skilled manpower, 1,100+ clients.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 21 Oct"
+      },
+      {
+       "title": "Two CTAs in header",
+       "text": "Download Brochure (outline) and Request a Quote (red) sit top right on every page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_01_home_desktop.png"
+      },
+      {
+       "title": "",
+       "text": "The first screen does not say what they do or for whom. We do it all is a slogan, not an offer.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "sanghvi_01_home_desktop.png",
+      "sanghvi_01_home_mobile.png"
+     ]
+    },
+    {
+     "row": "Menu and wayfinding",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Core services sit under About us. A user should never get lost.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira; Justin at kickoff 58:09"
+      },
+      {
+       "title": "Two menu bars",
+       "text": "A dark top bar (Group Companies, Elevate 2030, People, Safety, CSR, Projects, Careers, Contact Us) sits above the main bar (About Us, Products, Services, Middle East, Investor Relations).",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "Products vs Services",
+       "text": "Products holds Crane Fleet, Strengths and Pre Used Cranes; Services holds rental and EPC. Strengths is a company page, not a product.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "No what-do-you-need entry",
+       "text": "No selector by need or sector. Home sector tiles link to the case study anchor on the same page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Corporate pages (Elevate 2030, People, CSR) get the same weight as Projects. Mammoet's sector-first menu has the opposite problem; neither starts from the visitor's task.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "sanghvi_01_home_desktop.png",
+      "sanghvi_02_middle_east_desktop.png",
+      "sanghvi_05_crane_fleet_desktop.png"
+     ]
+    },
+    {
+     "row": "Search",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Search treats the search bar too literally. It needs filters for projects, services, equipment, industries and locations.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia, Damira, Jana"
+      },
+      {
+       "title": "AI chatbot, no search",
+       "text": "A Chatling AI chat widget (Hello, we are live!) loads on every page. No site search box in the header.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "They put a chatbot where search would be. Worth watching, but a bot needs project and fleet content to answer from, and Sanghvi's is thin.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": [
+      "sanghvi_s1_no_search_chat.png"
+     ]
+    },
+    {
+     "row": "Filter projects",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Select your industry for relevant case studies, filtered to the visitor's country. Case studies need better structure and filtering.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "Projects: Coming Soon",
+       "text": "Projects page shows only Coming Soon, with no projects and no filters.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/projects/, checked 20 Oct"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Cases filter by sector, expertise, benefit and country, but the country list shows every country in the world, so most choices return nothing.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/cases, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "sanghvi_f1_projects_coming_soon.png"
+     ]
+    },
+    {
+     "row": "Filter equipment",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Better categorisation and filtering by equipment type, capacity and application. Equipment pages are outdated.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Damira, Wesley"
+      },
+      {
+       "title": "Ranges only",
+       "text": "Crane Fleet gives ranges only (truck mounted 18 to 500 MT, crawler 80 to 1600 MT). No models, load charts or spec sheets.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/crane-fleet/, checked 20 Oct"
+      },
+      {
+       "title": "Mammoet today",
+       "text": "Fleet filters by Cranes, Transport and Special equipment with sub-types. No capacity filter, no link from a machine to its projects.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/equipment, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "sanghvi_f2_fleet_ranges.png"
+     ]
+    },
+    {
+     "row": "Compare and choose",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Link equipment to cases and industries. More technical depth, real project challenges and solutions.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; marketing feedback: Damira"
+      },
+      {
+       "title": "Used cranes: Coming Soon",
+       "text": "Pre Used Cranes page says Coming Soon. No units, no specs.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/pre-used-cranes/, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "sanghvi_06_pre_used_cranes_desktop.png"
+     ]
+    },
+    {
+     "row": "Contact and quote",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "You get to the contact section but still need a lot of clicking to fill out the form. Enquiries end up in info@.",
+       "colour": "white",
+       "support": "",
+       "source": "Marketing feedback: Patricia; kickoff 18:26"
+      },
+      {
+       "title": "One form, many doors",
+       "text": "Request a Quote, Enquire Now, Contact Us and the case study download all open the same fields: name, email, phone, company, individual or company, industry, crane type, country, state, zip, how did you find us.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "Contact page",
+       "text": "Email and phone, Pune and Riyadh addresses, Google map of head office, and the Get In Touch form. Two clicks from any page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/contact-us/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Short path to a form, but it ends in a general inbox. Mammoet's 5 to 6 step path reaches named people; Sanghvi's 2 step path reaches nobody named.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "Mammoet today",
+       "text": "5 to 6 steps to named local people; no crane rental option in the service list.",
+       "colour": "white",
+       "support": "",
+       "source": "mammoet.com/contact, checked 20 Oct"
+      }
+     ],
+     "screenshots": [
+      "sanghvi_04_contact_desktop.png",
+      "sanghvi_04_contact_mobile.png"
+     ]
+    },
+    {
+     "row": "After enquiry",
+     "stickies": [
+      {
+       "title": "Client concern",
+       "text": "Form to the right team, reply in 24 hours. Today nobody knows what happens after a form is sent.",
+       "colour": "white",
+       "support": "",
+       "source": "Patricia's deck; kickoff 18:26"
+      },
+      {
+       "title": "Not checked",
+       "text": "No confirmation text or reply time visible in the page HTML. Forms are Contact Form 7 with reCAPTCHA; we did not submit.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ],
+     "screenshots": []
+    }
+   ]
+  },
+  {
+   "block": "4. Local first",
+   "rows": [
+    {
+     "row": "Languages",
+     "stickies": [
+      {
+       "title": "English only",
+       "text": "Page language en-US, no language switcher, including the Middle East page aimed at Saudi buyers.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/middle-east/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "No Arabic for a Saudi-headquartered company. Same gap as Mammoet; an Arabic Middle East landing page would be a cheap lead.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Country or region pages",
+     "stickies": [
+      {
+       "title": "One Middle East page",
+       "text": "Middle East page: Saudi-headquartered extension of SML, own fleet of 150+ cranes, 50 to 600 MT, 66000+ tonne-metres, OEMs Liebherr, Tadano, SANY and XCMG.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/middle-east/, checked 20 Oct"
+      },
+      {
+       "title": "Local trust signals",
+       "text": "Certificates on the page: VAT registration, ISO certificate, address proof, Riyadh Chamber of Commerce, MISA, company registration.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/middle-east/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Showing local registrations is a clear trust move for Saudi buyers. Mammoet's Middle East pages could show the same.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Location suggestion",
+     "stickies": [
+      {
+       "title": "Not present",
+       "text": "No geolocation or suggested branch. Country and state are fields in the form only.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Office finder",
+     "stickies": [
+      {
+       "title": "Head office map only",
+       "text": "Explore Locations label reads Depot markers in, with an empty link. The embedded map shows only Pune head office. Strengths says 15 depots, none listed.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/contact-us/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "They have 15 depots and do not show them. Mammoet also has no office map; a depot map is a clear win for Dana.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Named local people",
+     "stickies": [
+      {
+       "title": "Leaders, not sales contacts",
+       "text": "Overview names the MD, CEO, CSO, CPO and board. No named sales or regional contact for India or the Middle East.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/overview/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Where the enquiry goes",
+     "stickies": [
+      {
+       "title": "One inbox, shared phones",
+       "text": "enquiry@sanghvicranes.com and +91-20-66744700 / +966 59 705 9690 appear together on every page, also on the Middle East page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/middle-east/, checked 20 Oct"
+      },
+      {
+       "title": "Not checked",
+       "text": "Routing behind the form is not visible. The form asks country and state, which suggests regional routing, but we cannot confirm it.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "5. Content and proof",
+   "rows": [
+    {
+     "row": "Project library and filters",
+     "stickies": [
+      {
+       "title": "Coming Soon",
+       "text": "Projects page shows only Coming Soon, with no projects and no filters.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/projects/, checked 20 Oct"
+      },
+      {
+       "title": "Sector decks",
+       "text": "Home lists seven case study decks (Steel, Cement, Cold Box Erection, Infrastructure, Oil and Gas, Power, Safety as a Value); View Full Deck goes to the contact page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Mammoet's filter lists every country; Sanghvi has nothing to filter. Either way Pieter cannot find a project near him.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Video on site",
+     "stickies": [
+      {
+       "title": "Native hero video",
+       "text": "Home hero is a self-hosted MP4 banner video. Middle East page has a Video Gallery heading, but no video was found in its HTML.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Self-hosted video keeps the visitor on the page, unlike Mammoet's YouTube and Vimeo pop-ups.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Social on site",
+     "stickies": [
+      {
+       "title": "Header icons and WhatsApp",
+       "text": "LinkedIn, Facebook, Instagram, X and YouTube icons in the header and footer. A floating WhatsApp button opens chat with an Indian number.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "No social posts embedded on the site. Same level as Mammoet, plus WhatsApp.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Freshness and dates",
+     "stickies": [
+      {
+       "title": "Dated news and blog",
+       "text": "Blog and News shows dates; latest post 12 Aug 2026 (Hurun report), before that 13 Mar 2026 crane guides.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "Investor docs current",
+       "text": "Press release 31.07.2026 and concall recording 03.08.2026 on Financials.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/investor/financials/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Investor content is fresher than buyer content: no project story in 2026.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Safety and sustainability",
+     "stickies": [
+      {
+       "title": "Safety numbers",
+       "text": "Safety page: ISO 9001, 14001 and 45001, zero TRIR in 2023 and 2024, 100% safety training coverage, certified GWO training provider.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/safety/, checked 20 Oct"
+      },
+      {
+       "title": "CSR by name and amount",
+       "text": "CSR page lists each donation by year, recipient, staff name and rupee amount.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/csr/, checked 20 Oct"
+      },
+      {
+       "title": "BRSR reports",
+       "text": "Business Responsibility and Sustainability Reports for FY 2022-23 and FY 2023-24 listed under Annual Reports.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/investor/financials/, checked 20 Oct"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "6. Enquiry and CTA",
+   "rows": [
+    {
+     "row": "Label",
+     "stickies": [
+      {
+       "title": "Three labels, one form",
+       "text": "Request a Quote (header), Enquire Now (Middle East hero, fleet sections, used cranes band), Download Brochure (header). The first two open the same form fields.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "Brochure is gated",
+       "text": "Download Brochure leads to a page that asks for your details before the download.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/get-your-brochures/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Gating a brochure adds friction on a first visit. Better to give it freely and ask for details at quote time.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Placement",
+     "stickies": [
+      {
+       "title": "Header and footer on every page",
+       "text": "Quote and brochure buttons in the header; used crane band and a sales enquiry box in the footer; WhatsApp and chat float bottom right.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_03_projects_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Paths (rental vs project)",
+     "stickies": [
+      {
+       "title": "No split",
+       "text": "One form for all. Crane type offers only Tyre Mounted or Crawler; no option for EPC, transport or wind work.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct",
+       "for": "Pieter"
+      },
+      {
+       "title": "",
+       "text": "A wind EPC buyer must pick a crane type to ask a question. Mammoet's flow lacks crane rental; Sanghvi's lacks projects. Mammoet can split both.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Form",
+     "stickies": [
+      {
+       "title": "About 11 fields",
+       "text": "First and last name, email, phone, company, individual or company, industry (19 options), crane type, country, state, zip, how did you find us. reCAPTCHA.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/contact-us/, checked 20 Oct"
+      }
+     ]
+    },
+    {
+     "row": "Routing",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "No routing rule visible in the page or its HTML.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Alternatives (phone, WhatsApp, chat, app)",
+     "stickies": [
+      {
+       "title": "Phone, WhatsApp, AI chat",
+       "text": "Two phone numbers and an email on every page, floating WhatsApp, and a Chatling AI chat bubble. No app.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct",
+       "for": "Dana"
+      },
+      {
+       "title": "",
+       "text": "Dana prefers phone; Sanghvi gives one, but not a branch number.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "After submit",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "We did not submit a form; no confirmation text visible in the HTML.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "7. Patterns for Mammoet",
+   "rows": [
+    {
+     "row": "Country page with local registrations",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Middle East page shows Riyadh Chamber of Commerce, MISA, VAT and company registration certificates next to fleet numbers.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/middle-east/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adopt: Saudi and Gulf buyers check local registration first. Feeds Mammoet's Middle East country pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Floating WhatsApp and phone",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Floating WhatsApp button and phone numbers on every page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adapt: a click-to-call or WhatsApp per region helps Dana on mobile. Feeds crane rental pages and mobile header.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Fleet scale in one strip",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Crane Fleet shows 610+ cranes, 40 to 1600 MT, 200+ trailers, 1,821,844 tonne-metres in one block.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/crane-fleet/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adapt: a scale strip works, but add models and load charts that Sanghvi lacks. Feeds Mammoet equipment pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Wind EPC as a menu item",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Wind Energy EPC sits in the top bar, linking to the Sangreen site.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adapt: give wind its own clear entry, but keep the visitor on mammoet.com. Feeds the Wind sector page.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Safety in numbers",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Safety page leads with zero TRIR, ISO certificates and GWO training provider status.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/safety/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adopt: concrete safety figures beat safety slogans. Feeds Mammoet Safety and ESG pages.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Investor library by year",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Financials groups annual reports, concalls and press releases by financial year in accordions.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/investor/financials/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Adapt: Mammoet needs a light version for owners and lenders: reports, ESG and governance in one place. Feeds About us.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Coming Soon pages in the menu",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Projects and Pre Used Cranes are menu items that open Coming Soon pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/projects/, checked 20 Oct"
+      },
+      {
+       "title": "",
+       "text": "Avoid: an empty page in the main menu loses trust. Feeds Mammoet's launch plan: ship project library and used equipment complete or not at all.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Placeholder and staging leftovers",
+     "stickies": [
+      {
+       "title": "",
+       "text": "The Middle East page code holds placeholder captions, Caption 1 to 4, and many links point to a staging domain, sanghvicranes.inclotech.com. Checked 25 Oct.",
+       "colour": "yellow",
+       "support": "",
+       "source": "https://sanghvicranes.com/middle-east/, checked 20 Oct",
+       "chg2": true
+      },
+      {
+       "title": "",
+       "text": "Avoid: run a content and link check before launch. Feeds Mammoet's QA checklist.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "8. Visual quality",
+   "rows": [
+    {
+     "row": "Visual hierarchy",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Desktop pages share one pattern: big photo hero, then a heading and short text. Middle East page reads best: hero claim, red fleet strip, then a card grid.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_02_middle_east_desktop.png"
+      },
+      {
+       "title": "",
+       "text": "Home's first screen is a full-width crane slider under a white header with two red buttons. Some slides carry a slogan, others only a photo.",
+       "colour": "white",
+       "support": "",
+       "source": "sanghvi_01_home_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Typography",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Bold sans serif headings in black with red second lines (The impact of our / services worldwide). Body text is small and light grey in places.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_01_home_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Content design",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Projects and Pre Used Cranes show a large stock hero and one line, Coming Soon, then empty white space.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_03_projects_desktop.png"
+      },
+      {
+       "title": "",
+       "text": "Contact page puts the investor grievance officer and CIN above the location map.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_04_contact_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Brand expression",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Strong red and white, red Sanghvi branded cranes in hero shots on Middle East and Crane Fleet pages.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_05_crane_fleet_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "UI consistency",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Same header, used crane band and black footer on every page. Buttons vary: rounded pill in header, square red Enquire Now in content.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_07_investor_financials_desktop.png"
+      },
+      {
+       "title": "",
+       "text": "Footer link reads Locate Use, a typo, on every page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_06_pre_used_cranes_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Interaction details",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Financials uses side tabs and year accordions with plus icons; clear and scannable.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_07_investor_financials_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Motion and micro-interactions",
+     "stickies": [
+      {
+       "title": "Not checked",
+       "text": "Static screenshots only. HTML shows fade-in animations and animated counters; we did not judge them.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Imagery and video",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Own crane photos on Middle East and Fleet pages. Projects, Pre Used and Financials share the same stock photo of three workers with a tablet.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_03_projects_desktop.png"
+      }
+     ]
+    },
+    {
+     "row": "Mobile",
+     "stickies": [
+      {
+       "title": "",
+       "text": "At phone width the pages fit the screen. Download Brochure and Request a Quote stay on top, the logo and a menu button below. The WhatsApp button, the chat bubble and its Hello, we are live! note cover text on every page.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_04_contact_mobile.png"
+      },
+      {
+       "title": "",
+       "text": "Middle East mobile hero puts the headline over the crane photo, and the WhatsApp button covers part of it.",
+       "colour": "yellow",
+       "support": "",
+       "source": "sanghvi_02_middle_east_mobile.png"
+      }
+     ]
+    },
+    {
+     "row": "Overall perceived quality",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Polished in parts (Middle East, Financials), unfinished in others (Coming Soon pages, placeholder captions, typo). Reads as a site launched before all content was ready.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "block": "9. Questions after the analysis",
+   "rows": [
+    {
+     "row": "What does everyone already have, without which Mammoet would not be competitive?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "A quote button visible on every page, a phone number in the header or footer, and safety certificates with figures.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "A dedicated page for each key region, with local office address and phone.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What does this competitor do especially well?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Investor transparency: years of reports, call recordings and transcripts, easy to find.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "A Middle East page that proves local presence with registrations and an own fleet count.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "What does the market solve poorly?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Proof by project near the buyer: Sanghvi has no project library at all, Mammoet's filter is too broad.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Named local contacts and a depot or branch map.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    },
+    {
+     "row": "Where can Mammoet create a better experience?",
+     "stickies": [
+      {
+       "title": "",
+       "text": "Split the enquiry by need (crane now, project, used equipment) and route to a named regional person.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Show wind, power and transformer moves as filterable projects with equipment used, the proof Sanghvi promises and does not show.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      },
+      {
+       "title": "",
+       "text": "Arabic content for Saudi and Gulf buyers, which neither site has.",
+       "colour": "white",
+       "support": "",
+       "source": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
