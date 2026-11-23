@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal entries</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/iris-tokens.css">
+  <link rel="stylesheet" href="assets/iris-components.css">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/panorama-match.css">
+  <link rel="stylesheet" href="assets/jp/accounting-layout.css">
+</head>
+<body class="pm-journal ac ds" style="margin:0;background:var(--color-bg-default);font-family:'Inter',sans-serif;">
+<div style="display:flex;min-height:100vh;">
+  <aside class="sidebar sidebar--collapsed" aria-label="Main navigation" style="height:auto;"></aside>
+  <main id="app" style="flex:1;min-width:0;box-sizing:border-box;"></main>
+</div>
+<div id="toastHost" role="status" aria-live="polite"></div>
+<div id="modalHost"></div>
+
+<script>window.PM_RAIL_EXTRA = "Accounting"; window.PM_RAIL_ACTIVE = "Accounting";</script>
+<script src="assets/panorama-match.js"></script>
+<script src="assets/jp/accounting-data.js"></script>
+<script src="assets/jp/accounting-shell.js"></script>
+<script>
+/* Journal entries, three steps: review the proposed entries, post them to the ledger, audit what was posted.
+   Iris proposes one entry per week from that week's payouts. At month end it proposes a true-up that brings the month
+   to the processor totals, and a deferral that reverses on the first day of the next month. */
+(function () {
+  const esc = AC.esc;
+  const r2 = AC.round2;
+  const LEDGER = AC.LEDGER;
+  const TODAY = 'Oct 1';
+  const FAIL = new URLSearchParams(location.search).get('fail') === '1';
+  const CHEVRON = '<svg class="ac-chev" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 0 1 .02-1.06L11.17 10 7.23 6.29a.75.75 0 1 1 1.04-1.08l4.5 4.25a.75.75 0 0 1 0 1.08l-4.5 4.25a.75.75 0 0 1-1.06-.02Z" clip-rule="evenodd"/></svg>';
+  const money = (n, cur) => AC.money(n, cur);
+  const plural = (n, one, many) => n + ' ' + (n === 1 ? one : many || one + 's');
+  /* Only months with entries can be picked here. */
+  AC.MONTH_OPTIONS = ['Sep 2026', 'Oct 2026'];
+
+  /* ---------- Entries ---------- */
+  /* Weeks run Monday to Sunday. A week's entry is proposed, and was posted, the Monday after. */
+  const WEEKS = [
+    { n:1, from:'Sep 1', to:'Sep 6', posted:'Sep 7' },
+    { n:2, from:'Sep 7', to:'Sep 13', posted:'Sep 14' },
+    { n:3, from:'Sep 14', to:'Sep 20', posted:'Sep 21' },
+    { n:4, from:'Sep 21', to:'Sep 27', posted:'Sep 28' },
+    { n:5, from:'Sep 28', to:'Sep 30', posted:null },
+  ];
+  const day = d => Number(String(d).replace('Sep ', ''));
+  const onDay = d => (String(d).startsWith('Oct') ? 30 + Number(String(d).slice(4)) : day(d));
+  const weekOf = d => WEEKS.find(w => day(d) >= day(w.from) && day(d) <= day(w.to));
+  const clearingOf = r => (r.cur === 'CAD' ? 'PayPal CAD' : r.name) + ' clearing';
+  const bankOf = cur => (cur === 'CAD' ? 'Bank CAD' : 'Bank');
+  const FEES = 'Fees in COGS';
+  /* Accounts the ledger has, for the CAD failure demo. */
+  const LEDGER_CAD = ['Other CAD clearing'];
+
+  /* A line: the group it shows under, its account, the detail shown in the list, the memo that posts to the ledger,
+     and a debit or a credit. A negative amount goes to the other side. */
+  const ln = (group, account, detail, memo, amount, side) => {
+    const v = r2(amount);
+    if (!v) return null;
+    const dr = side === 'dr' ? v > 0 : v < 0;
+    return Object.assign({ group, account, detail, memo }, dr ? { dr:Math.abs(v) } : { cr:Math.abs(v) });
+  };
+  const totals = e => ({ dr:r2(e.lines.reduce((n, l) => n + (l.dr || 0), 0)), cr:r2(e.lines.reduce((n, l) => n + (l.cr || 0), 0)) });
+
+  const paid = AC.SETTLEMENTS.filter(s => s.status === 'paid' || s.status === 'break');
+
+  function weekEntry(w, cur) {
+    const list = paid.filter(s => (s.cur || 'USD') === cur && weekOf(s.date) === w);
+    if (!list.length) return null;
+    const lines = [];
+    AC.railsIn(cur).forEach(r => {
+      const own = list.filter(s => s.rail === r.id);
+      if (!own.length) return;
+      const g = AC.railLabel(r);
+      const sum = f => r2(own.reduce((n, s) => n + f(s), 0));
+      const span = `${w.from} to ${w.to}`;
+      own.forEach(s => lines.push(ln(g, bankOf(cur), `${s.id}, ${s.date}`, `${g} payout ${s.id}, ${s.date}`, s.reportedNet, 'dr')));
+      own.filter(s => s.diff).forEach(s => lines.push(ln(g, clearingOf(r), `Short paid on ${s.id}`, `${g} short paid on ${s.id}`, s.expectedNet - s.reportedNet, 'dr')));
+      lines.push(
+        ln(g, 'Refunds and returns', '', `${g} refunds in payouts ${span}`, sum(s => s.refunds), 'dr'),
+        ln(g, FEES, 'Fees and tax on fees', `${g} fees and tax on fees in payouts ${span}`, sum(s => s.fees + s.tax), 'dr'),
+        ln(g, 'Sales', '', `${g} sales in payouts ${span}`, sum(s => s.gross), 'cr'),
+      );
+    });
+    return {
+      id:`JE-2026-09-W${w.n}${cur === 'CAD' ? '-CAD' : ''}`, kind:'week', cur, week:w.n,
+      name:`Week of ${w.from}`, period:`${w.from} to ${w.to}`, date:w.to,
+      lines:lines.filter(Boolean), payouts:list.length,
+      short:list.filter(s => s.diff).map(s => ({ rail:s.channel, amount:Math.abs(s.diff) })),
+      proposed:w.posted || TODAY, state:w.posted ? 'posted' : 'ready', postedOn:w.posted,
+    };
+  }
+
+  /* True-up: the month's processor totals minus what the weekly entries posted, plus the month's other activity. */
+  function trueUp(cur, gone) {
+    const lines = [];
+    const isGone = s => (gone || []).includes(weekOf(s.date).n);
+    const kept = paid.filter(s => !isGone(s));
+    AC.railsIn(cur).forEach(r => {
+      const own = kept.filter(s => s.rail === r.id);
+      /* With a reversed week, this processor's line also carries its payouts from that week, if it had any. */
+      const back = paid.filter(s => s.rail === r.id && isGone(s));
+      const backWeeks = [...new Set(back.map(s => weekOf(s.date)))].map(w => `Week of ${w.from}`).join(', ');
+      const backSum = r2(back.reduce((n, s) => n + s.reportedNet, 0));
+      const plus = back.length ? `, plus ${money(backSum, r.cur)} payouts of ${backWeeks} (reversed)` : '';
+      const bsum = f => r2(back.reduce((n, s) => n + f(s), 0));
+      const bG = bsum(s => s.gross), bR = bsum(s => s.refunds), bF = bsum(s => s.fees + s.tax);
+      const plusOf = (v, what) => (back.length && v ? `, plus ${money(v, r.cur)} ${what} in payouts of ${backWeeks} (reversed)` : '');
+      const detailOf = v => (back.length && v ? `Pending payouts, plus ${money(v, r.cur)} reversed` : 'Pending payouts');
+      const sum = f => r2(own.reduce((n, s) => n + f(s), 0));
+      const dG = r2(r.gross - sum(s => s.gross)), dR = r2(r.refunds - sum(s => s.refunds)), dF = r2(r.fees + r.tax - sum(s => s.fees + s.tax));
+      const name = AC.railLabel(r);
+      const g = name;
+      const short = r2(own.reduce((n, s) => n + (s.expectedNet - s.reportedNet), 0));
+      const bal = `${money(r.start, r.cur)} to ${money(r.end, r.cur)}`;
+      const less = short ? `, less ${money(short, r.cur)} short paid` : '';
+      lines.push(
+        ln(g, clearingOf(r), `${bal}${less}${back.length ? `, plus ${money(backSum, r.cur)} reversed` : ''}`, `${name} balance ${bal}, Aug 31 to Sep 30${less}${plus}`, dG - dR - dF, 'dr'),
+        ln(g, 'Sales', detailOf(bG), `${name} sales: change in pending payouts Aug 31 to Sep 30${plusOf(bG, 'sales')}`, dG, 'cr'),
+        ln(g, 'Refunds and returns', detailOf(bR), `${name} refunds: change in pending payouts Aug 31 to Sep 30${plusOf(bR, 'refunds')}`, dR, 'dr'),
+        ln(g, FEES, detailOf(bF), `${name} fees: change in pending payouts Aug 31 to Sep 30${plusOf(bF, 'fees')}`, dF, 'dr'),
+      );
+    });
+    if (cur === 'USD') {
+      const O = AC.OTHER_PAYMENTS, G = AC.MONTH_END.gratis;
+      /* Payments with no payout data, one group per source: its clearing account against Sales. */
+      O.parts.forEach(p => lines.push(
+        ln(p[0], p[0] + ' clearing', plural(p[1], 'payment'), `${p[0]}, ${plural(p[1], 'payment')} with no payout data, Sep 2026`, p[2], 'dr'),
+        ln(p[0], 'Sales', '', `${p[0]} sales, ${plural(p[1], 'payment')} with no payout data, Sep 2026`, p[2], 'cr'),
+      ));
+      const gg = 'Gratis and replacement';
+      lines.push(ln(gg, 'Discounts', '', `Gratis and replacement, ${plural(G.orders, 'order')}, Sep 2026`, G.retail, 'dr'), ln(gg, 'Sales', 'Retail value', `Gratis and replacement, retail value, Sep 2026`, G.retail, 'cr'));
+      lines.forEach(l => { if (l && l.group === gg) l.sub = plural(G.orders, 'order'); });
+    }
+    return { id:`JE-2026-09-TU${cur === 'CAD' ? '-CAD' : ''}`, kind:'trueup', cur, name:'Month-end true-up', period:'Sep 2026', date:'Sep 30', lines:lines.filter(Boolean), proposed:TODAY, state:'ready', gone:(gone || []).slice() };
+  }
+  function deferral() {
+    const D = AC.MONTH_END.deferred, on = plural(D.orders, 'order') + ' unfulfilled at Sep 30', g = 'Unfulfilled orders';
+    return { id:'JE-2026-09-DEF', kind:'deferral', cur:'USD', name:'Month-end deferral', period:'Sep 2026', date:'Sep 30', reverses:'Oct 1',
+      lines:[ln(g, 'Sales', '', 'Revenue on ' + on, D.revenue, 'dr'), ln(g, 'Deferred revenue', '', 'Revenue on ' + on, D.revenue, 'cr'), ln(g, 'Deferred COGS', '', 'Cost of ' + on, D.cogs, 'dr'), ln(g, 'COGS', '', 'Cost of ' + on, D.cogs, 'cr')].map(l => Object.assign(l, { sub:plural(D.orders, 'order') + ' at Sep 30' })),
+      proposed:TODAY, state:'ready' };
+  }
+
+  function build() {
+    const list = [];
+    ['USD', 'CAD'].forEach(cur => {
+      if (!AC.railsIn(cur).length) return;
+      WEEKS.forEach(w => { const e = weekEntry(w, cur); if (e) list.push(e); });
+      list.push(trueUp(cur));
+      if (cur === 'USD') list.push(deferral());
+    });
+    list.forEach(e => { e.trail = [['Proposed by Iris', e.proposed]]; if (e.state === 'posted') e.trail.push(['Posted by you', e.postedOn]); });
+    return list;
+  }
+
+  const monthOf = d => (String(d).startsWith('Oct') ? 'Oct 2026' : 'Sep 2026');
+  const S = { entries:build(), open:{}, picked:{}, groups:{}, pgroups:{}, sel:{} };
+  let seq = 0;
+  S.entries.filter(e => e.postedOn).sort((a, b) => day(a.postedOn) - day(b.postedOn) || (a.cur === 'CAD') - (b.cur === 'CAD')).forEach(e => { seq += 1; e.seq = seq; });
+  S.entries.filter(e => e.state === 'ready').forEach(e => { S.picked[e.id] = true; });
+  const entry = id => S.entries.find(e => e.id === id);
+  /* Everything not yet posted, whatever month is picked: the weekly cadence crosses months. */
+  const toPost = () => S.entries.filter(e => ['ready', 'posting', 'failed'].includes(e.state));
+  /* Post history lists the entries dated in the picked month, newest entry date first. */
+  const posted = () => S.entries.filter(e => e.postedOn && monthOf(e.date) === AC.month()).sort((a, b) => onDay(b.date) - onDay(a.date) || a.seq - b.seq);
+  /* The true-up assumes every weekly entry of its currency is in the ledger: it posts with them or after them. */
+  const waitingFor = e => (e.kind === 'trueup' ? toPost().filter(x => x.kind === 'week' && x.cur === e.cur && !S.picked[x.id]) : []);
+  /* A reversed week drops out of the true-up, which then carries those payouts in clearing. */
+  const refreshTrueUps = () => S.entries.filter(e => e.kind === 'trueup' && e.state !== 'posted' && e.state !== 'reversed' && e.state !== 'posting').forEach(e => {
+    const gone = S.entries.filter(x => x.kind === 'week' && x.cur === e.cur && x.state === 'reversed').map(x => x.week);
+    if (gone.join() === e.gone.join()) return;
+    const fresh = trueUp(e.cur, gone);
+    e.lines = fresh.lines;
+    gone.filter(n => !e.gone.includes(n)).forEach(n => { const w = S.entries.find(x => x.kind === 'week' && x.cur === e.cur && x.week === n); e.trail.push([`Recalculated by Iris after ${w.id} was reversed`, TODAY]); });
+    e.gone = gone;
+    if (e.fixed) { const l = e.lines.find(x => x.account === e.missing); if (l) l.account = e.fixed; }
+  });
+  /* Posting counts as posted: a week cannot leave a true-up that is on its way to the ledger. */
+  const trueUpPosted = cur => S.entries.some(x => x.kind === 'trueup' && x.cur === cur && (x.state === 'posted' || x.state === 'posting'));
+  const curText = e => (e.cur === 'CAD' ? ' CAD' : '');
+  const failedLine = e => (e.state === 'failed' && !e.fixed ? e.lines.find(l => l.account === e.missing) : null);
+  const unfixed = e => e.state === 'failed' && !e.fixed;
+  const blocked = e => waitingFor(e).length > 0 || (e.state === 'failed' && !e.fixed);
+
+  /* ---------- Lines ---------- */
+  /* Account and memo on one line each; the processor or source heads its group. */
+  /* Lines roll up by source: one row per processor with its debits and credits, its lines one click away. */
+  const LOGOS = { 'Shopify Payments':'shopify.svg', 'Stripe':'stripe.svg', 'PayPal':'paypal.svg', 'PayPal CAD':'paypal.svg', 'Amazon':'amazon.svg', 'TikTok Shop':'tiktok.svg', 'Afterpay':'afterpay.svg' };
+  const logoOf = g => (LOGOS[g] ? `<img class="ac-logo" src="assets/logos/${LOGOS[g]}" alt="" width="20" height="20">` : `<span class="ac-logo ac-logo--letter" aria-hidden="true">${esc(g.charAt(0))}</span>`);
+  const groupsOf = e => { const m = new Map(); e.lines.forEach(l => { if (!m.has(l.group)) m.set(l.group, []); m.get(l.group).push(l); }); return [...m]; };
+  const groupSub = ls => {
+    if (ls[0].sub) return ls[0].sub;
+    const bank = ls.filter(l => l.account.startsWith('Bank')).length;
+    if (bank) return plural(bank, 'payout');
+    const clr = ls.find(l => l.account.endsWith('clearing') && l.detail);
+    return clr ? clr.detail : '';
+  };
+  const lineRows = (e, o) => groupsOf(e).map(([g, ls]) => {
+    const key = e.id + '|' + g;
+    const bad = ls.includes(failedLine(e));
+    const open = !!S.groups[key] || bad;
+    const dr = r2(ls.reduce((n, l) => n + (l.dr || 0), 0)), cr = r2(ls.reduce((n, l) => n + (l.cr || 0), 0));
+    const head = o.group({ g, key, open, sub:groupSub(ls), dr:dr ? money(dr, e.cur) : '', cr:cr ? money(cr, e.cur) : '', toggle:`<button type="button" class="ac-rowlink ac-group-toggle" data-group="${esc(key)}" data-key="group:${esc(key)}" aria-expanded="${open}">${CHEVRON}${logoOf(g)}<span>${esc(g)}</span></button>` });
+    const rows = ls.map(l => {
+      const acct = `<span class="${failedLine(e) === l ? 'ac-fault' : ''}">${esc(l.account)}</span>`;
+      const text = o.full ? l.memo : l.detail;
+      return o.row(acct, text ? `<span class="ac-line-memo" title="${esc(text)}">${esc(text)}</span>` : '', l.dr !== undefined ? money(l.dr, e.cur) : '', l.cr !== undefined ? money(l.cr, e.cur) : '', key, open);
+    }).join('');
+    return head + (o.always || open ? rows : '');
+  }).join('');
+  const carried = e => r2(paid.filter(s => (s.cur || 'USD') === e.cur && e.gone.includes(weekOf(s.date).n)).reduce((n, s) => n + s.reportedNet, 0));
+  const tieText = e => {
+    if (e.kind === 'week') return e.short.length && e.state !== 'reversed' ? null : `Tied to ${plural(e.payouts, 'payout')}`;
+    if (e.kind === 'trueup') return e.gone && e.gone.length ? `Carries ${money(carried(e), e.cur)}` : 'Tied to month totals';
+    if (e.kind === 'deferral') return `Reverses ${e.reverses}`;
+    return '';
+  };
+  const tieHtml = e => {
+    const t = tieText(e);
+    if (t === null) return e.short.map(s => `<span class="badge badge-yellow badge-sm">${esc(s.rail)} short paid ${money(s.amount, e.cur)}</span>`).join('');
+    return t ? `<span class="ac-muted">${esc(t)}</span>` : '';
+  };
+
+  /* ---------- Shared pieces ---------- */
+  const fullDate = d => d + ', 2026';
+  const focusKey = key => { const el = document.querySelector(`[data-key="${key}"]`); if (el) { el.focus(); return true; } return false; };
+  /* Status: a neutral pill with a coloured dot; colour only says what kind of state it is. */
+  const pill = (word, tone) => `<span class="ac-pill"><span class="ac-pill__dot ac-pill__dot--${tone}" aria-hidden="true"></span>${esc(word)}</span>`;
+  function statusOf(e) {
+    if (e.state === 'posting') return e.queued ? pill('Queued', 'gray') : pill('Posting', 'indigo');
+    if (unfixed(e)) return pill('Failed', 'red');
+    const w = waitingFor(e);
+    if (w.length) return pill('Needs ' + w.map(x => x.name).join(', '), 'gray');
+    if (e.state === 'failed') return pill('Ready to retry', 'green');
+    if (e.state === 'reversed') return pill('Reversed ' + e.reversedOn, 'gray');
+    if (e.state === 'posted') return pill('Posted ' + e.postedOn, 'green');
+    return pill('Ready', 'green');
+  }
+  const sourcesOf = e => groupsOf(e).map(([g]) => g);
+  const logos = e => `<span class="ac-logos" aria-hidden="true">${sourcesOf(e).map(logoOf).join('')}</span>`;
+  const subOf = e => {
+    if (e.kind === 'week') return `${plural(e.payouts, 'payout')} · ${e.period}`;
+    if (e.kind === 'deferral') return `${plural(AC.MONTH_END.deferred.orders, 'order')} unfulfilled · reverses ${e.reverses}`;
+    if (e.kind === 'reversal') return `Reverses ${e.reversalOf}`;
+    return `${plural(sourcesOf(e).length, 'source')} · ${e.period}`;
+  };
+  const nameCell = (e, attr) => `<div class="ac-entry"><div class="ac-entry__top">${attr === null ? `<span class="ac-entry__name">${esc(e.name)}</span>` : `<button type="button" class="ac-rowlink" ${attr} aria-label="${esc(e.name)}${curText(e)}">${esc(e.name)}</button>`}${e.cur === 'CAD' ? '<span class="ac-muted">CAD</span>' : ''}</div><div class="ac-entry__sub">${logos(e)}<span>${esc(subOf(e))}</span></div></div>`;
+  const byOf = e => { const t = e.trail.filter(x => /^Posted by /.test(x[0])).pop(); return t ? t[0].replace('Posted by ', '') : ''; };
+  const person = who => `<span class="ac-person"><span class="ac-avatar" aria-hidden="true">${who === 'Iris' ? 'I' : 'Y'}</span>${esc(who === 'you' ? 'You' : who)}</span>`;
+  const EMPTY_ICON = '<svg class="ac-empty__icon" width="24" height="24" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M1 11.27c0-.246.033-.492.099-.73l1.523-5.521A2.75 2.75 0 0 1 5.273 3h9.454a2.75 2.75 0 0 1 2.651 2.019l1.523 5.52c.066.239.099.485.099.732V15.25A2.75 2.75 0 0 1 16.25 18H3.75A2.75 2.75 0 0 1 1 15.25v-3.98Zm3.068-5.852A1.25 1.25 0 0 1 5.273 4.5h9.454a1.25 1.25 0 0 1 1.205.918l1.523 5.52c.006.02.01.041.015.062H14a1 1 0 0 0-.86.49l-.606 1.02a1 1 0 0 1-.86.49H8.236a1 1 0 0 1-.894-.553l-.448-.894A1 1 0 0 0 6 11H2.53l.015-.062 1.523-5.52Z" clip-rule="evenodd"/></svg>';
+  const sumDr = l => r2(l.reduce((n, e) => n + totals(e).dr, 0));
+  const moneyByCur = l => ['USD', 'CAD'].filter(c => l.some(e => (e.cur || 'USD') === c)).map(c => money(sumDr(l.filter(e => (e.cur || 'USD') === c)), c)).join(' · ');
+  /* What is posted for a month: one list for the Posted tab, its counter and the summary tile. */
+  const postedFor = m => S.entries.filter(e => e.postedOn && monthOf(e.date) === m && !(S.run && S.run.has(e.id)) && !(S.run && e.reversalOf && S.run.has(e.reversalOf))).sort((a, b) => onDay(b.date) - onDay(a.date) || a.seq - b.seq);
+  const inEffect = l => l.filter(e => e.state === 'posted' && e.kind !== 'reversal');
+  /* The next weekly entry: the Monday after the first week that has not ended yet. */
+  const nextWeekly = () => {
+    const d = new Date('Oct 1, 2026');
+    const start = new Date(d); const monday = new Date(d); monday.setDate(d.getDate() + ((8 - d.getDay()) % 7 || 7));
+    const f = x => x.toLocaleDateString('en-US', { month:'short', day:'numeric' });
+    return { on:f(monday), week:f(start) };
+  };
+
+  /* ---------- Summary above every tab ---------- */
+  function summary() {
+    const mine = S.entries.filter(e => e.postedOn && byOf(e) === 'you').sort((a, b) => b.seq - a.seq)[0];
+    const next = nextWeekly();
+    const parts = [mine ? `Last posted ${mine.postedOn} by you` : '', `Next weekly entry ${next.on}`].filter(Boolean);
+    return `<p class="ac-summary-line">${parts.map(esc).join('<span class="ac-summary-line__dot" aria-hidden="true">·</span>')}</p>`;
+  }
+
+  /* ---------- Steps 1 and 2: review in a master-detail view, then post ---------- */
+  const tab = () => { const h = location.hash.replace('#', '').split('/')[0]; return h === 'history' ? 'history' : h === 'failed' ? 'failed' : 'post'; };
+  const hashSel = () => decodeURIComponent(location.hash.split('/')[1] || '');
+  const failedList = () => S.entries.filter(e => e.state === 'failed' || (e.wasFailed && (e.state === 'posting' || (S.run && S.run.has(e.id)))));
+  /* While a run is going, its rows stay in place and change their pill; they leave when the run ends. */
+  const queueList = () => S.entries.filter(e => (['ready', 'posting'].includes(e.state) && !e.wasFailed) || (S.run && S.run.has(e.id) && !e.wasFailed));
+  const reviewList = () => (tab() === 'failed' ? failedList() : queueList());
+  /* The entry on the right: the one in the address, else the one picked before, else the first. */
+  function selected() {
+    const list = reviewList();
+    const asked = hashSel();
+    const gone = asked && entry(asked) && entry(asked).postedOn && !list.some(e => e.id === asked);
+    if (gone && !S.run) { const t = entry(asked); setTimeout(() => { AC.setMonth(monthOf(t.date)); pendingOpen = t.id; location.hash = 'history'; }, 0); }
+    const want = asked || S.sel[tab()];
+    const cur = list.find(e => e.id === want) || list.find(e => e.id === S.sel[tab()]) || list[0] || null;
+    const h = '#' + tab() + (cur ? '/' + encodeURIComponent(cur.id) : '');
+    if (!gone && location.hash !== h) history.replaceState(null, '', location.pathname + location.search + h);
+    return cur;
+  }
+  function queueRow(e, sel) {
+    const busy = e.state === 'posting' || (S.run && S.run.has(e.id)), wait = waitingFor(e);
+    const off = busy || wait.length || unfixed(e) || !!S.run;
+    const check = `<input type="checkbox" class="form-check-input" data-pick="${e.id}" data-key="pick:${e.id}" aria-label="Select ${esc(e.name)}${curText(e)}"${(S.picked[e.id] || busy) && !wait.length && !unfixed(e) ? ' checked' : ''}${off ? ' disabled' : ''}>`;
+    return `<li class="ac-q${sel ? ' ac-q--sel' : ''}" data-q="${e.id}">
+      <div class="ac-q__check">${check}</div>
+      <button type="button" class="ac-q__main" data-sel="${e.id}" data-key="sel:${e.id}" aria-current="${sel ? 'true' : 'false'}" aria-label="${esc(e.name)}${curText(e)}, ${esc(money(totals(e).dr, e.cur))}">
+        <span class="ac-q__top"><span class="ac-q__name">${esc(e.name)}${e.cur === 'CAD' ? ' <span class="ac-muted">CAD</span>' : ''}</span><span class="ac-q__amt">${money(totals(e).dr, e.cur)}</span></span>
+        <span class="ac-q__bottom">${logos(e)}${statusOf(e)}</span>
+        <span class="ac-q__caption">${esc(subOf(e))}</span>
+      </button></li>`;
+  }
+  function reviewView() {
+    const failedTab = tab() === 'failed';
+    const list = reviewList();
+    if (!list.length && location.hash !== '#' + tab()) history.replaceState(null, '', location.pathname + location.search + '#' + tab());
+    if (!list.length) return emptyCard(failedTab ? 'Failed' : 'Proposed', failedTab ? 'Nothing failed' : 'Nothing to post', failedTab ? '' : '<a class="btn btn-neutral btn-sm" href="#history" data-key="toHistory">View posted entries</a>');
+    const cur = selected();
+    S.sel[tab()] = cur.id;
+    const can = list.filter(e => e.state !== 'posting' && !(S.run && S.run.has(e.id)) && !waitingFor(e).length && !unfixed(e));
+    const picked = can.filter(e => S.picked[e.id]);
+    const posting = !!S.run;
+    const ok = picked.length > 0 && !posting;
+    const verb = failedTab ? 'Retry' : 'Post';
+    const label = posting ? `Posting ${Math.min(S.progress.done + 1, S.progress.total)} of ${S.progress.total}` : picked.length ? `${verb} ${picked.length} to QuickBooks` : `${verb} to QuickBooks`;
+    const allBox = `<input type="checkbox" class="form-check-input" id="pickAll" data-key="pickAll" aria-label="Select all entries"${!can.length || posting ? ' disabled' : ''}>`;
+    const bar = posting ? `<span class="ac-progress__bar" aria-hidden="true"><span style="width:${Math.round(100 * S.progress.done / S.progress.total)}%"></span></span>` : '';
+    const body = entryBody(cur, { inDrawer:false });
+    return `<div class="ac-md">
+      <section class="card ac-md__list" aria-labelledby="postTitle">
+        <div class="card-header ac-md__head"><div class="ac-md__head-left">${allBox}<h2 class="card-header-title" id="postTitle" tabindex="-1" data-key="postTitle" style="margin:0;">${failedTab ? 'Failed' : 'Proposed'}</h2></div><button type="button" class="btn ${ok ? 'btn-primary' : 'btn-neutral'} btn-sm ac-post-btn" id="postBtn" data-key="postBtn"${ok ? '' : ' disabled'}>${label}</button></div>
+        ${bar ? `<div class="ac-md__progress">${bar}</div>` : ''}
+        <ul class="ac-q-list" aria-label="${failedTab ? 'Failed entries' : 'Proposed entries'}">${list.map(e => queueRow(e, e.id === cur.id)).join('')}</ul>
+      </section>
+      <section class="card ac-md__detail" aria-labelledby="detailTitle">
+        <div class="ac-md__detail-head"><h2 class="ac-md__title" id="detailTitle">${esc(cur.name)}${cur.cur === 'CAD' ? ' <span class="ac-md__cur">CAD</span>' : ''} <span class="ac-md__id">${esc(cur.id)}</span></h2></div>
+        <div class="ac-md__detail-body ac-post-panel">${body.html}</div>
+        <div class="ac-md__detail-foot"><span class="ac-md__foot-what">${esc(cur.name)}${curText(cur)} · ${money(totals(cur).dr, cur.cur)}</span>${body.act}</div>
+      </section></div>`;
+  }
+  const cardHead = (title, sub, right) => AC.cardTitle('postTitle', title, sub, right).replace('id="postTitle"', 'id="postTitle" tabindex="-1" data-key="postTitle"');
+  const emptyCard = (title, text, more) => `<section class="card ac-post-card" aria-labelledby="postTitle">${cardHead(title)}<div class="ac-empty">${EMPTY_ICON}<h2 class="ac-empty__title ac-empty__title--strong">${esc(text)}</h2>${more || ''}</div></section>`;
+
+  /* A true-up goes to the ledger with or after the weeks it completes: posting it alone brings them along. */
+  const withWeeks = list => {
+    const out = list.slice();
+    list.filter(e => e.kind === 'trueup').forEach(t => toPost().filter(x => x.kind === 'week' && x.cur === t.cur && x.state !== 'posting').forEach(w => { if (!out.includes(w)) out.unshift(w); }));
+    return out;
+  };
+  /* The drawer's foot: pinned to the bottom of the drawer, outside its scroll. */
+  const setFoot = html => {
+    const d = document.querySelector('#modalHost .pm-drawer');
+    if (!d) return;
+    const old = d.querySelector('.ac-drawer-foot');
+    if (old) old.remove();
+    if (html) d.insertAdjacentHTML('beforeend', `<div class="ac-drawer-foot">${html}</div>`);
+  };
+  /* Review before posting: a side panel that lists exactly what goes to the ledger, the action at its foot. */
+  function reviewPost(ids) {
+    if (S.run) return;
+    const base = (ids ? ids.map(entry) : toPost().filter(e => S.picked[e.id] && !waitingFor(e).length)).filter(e => e && e.state !== 'posting' && !unfixed(e));
+    const list = withWeeks(base);
+    if (!list.length) return;
+    const n = plural(list.length, 'entry', 'entries');
+    const rows = list.map(e => `<tr>${AC.td(nameCell(e, null), { head:true })}${AC.td(esc(fullDate(e.date)) + (e.reverses ? `<div class="ac-entry__sub">Reverses ${esc(fullDate(e.reverses))}</div>` : ''))}${AC.td(money(totals(e).dr, e.cur), { num:true })}</tr>`).join('');
+    panelId = null;
+    AC.openPanel({
+      title:`Post ${n} to ${LEDGER}`,
+      body:`<div class="ac-post-panel ac-panel-table">
+        <div class="ac-entry-head"><div class="ac-entry-head__amount">${esc(moneyByCur(list))}</div><div class="ac-entry-head__meta"><span>Debits · ${esc(plural(list.length, 'entry', 'entries'))}</span></div></div>
+        <div class="ac-boxed ac-post-box"><table class="ac-dst ac-dst--fin ac-dst--queue"><caption class="ac-sr">Entries to post</caption>
+          <colgroup><col><col style="width:160px"><col style="width:150px"></colgroup>
+          <thead><tr>${AC.th('Entry')}${AC.th('Entry date')}${AC.th('Debits', { right:true })}</tr></thead>
+          <tbody>${rows}</tbody></table></div></div>`,
+    });
+    setFoot(`<span></span><div class="ac-drawer-foot__act"><button type="button" class="btn btn-neutral btn-md" id="cancelPost">Cancel</button><button type="button" class="btn btn-primary btn-md" id="confirmPost" data-key="confirmPost">Post ${n}</button></div>`);
+    document.getElementById('confirmPost').onclick = ev => { if (ev.detail > 1) return; AC.closePanel(); post(list.map(e => e.id)); };
+    document.getElementById('cancelPost').onclick = () => AC.closePanel();
+    focusKey('confirmPost');
+  }
+  function focusAfterPost() {
+    if (tab() === 'history') return;
+    const a = document.activeElement;
+    if (a && a !== document.body && document.contains(a)) return;
+    if (!focusKey('postTitle')) focusKey('tab:' + tab());
+  }
+  function post(ids) {
+    if (S.run) return;
+    /* Weekly entries go first, so a true-up never lands before the weeks it completes. */
+    const order = ids.map(entry).sort((a, b) => (a.kind === 'week' ? 0 : 1) - (b.kind === 'week' ? 0 : 1));
+    order.forEach((e, i) => { if (e.state === 'failed') e.wasFailed = true; e.state = 'posting'; e.queued = i > 0; });
+    S.run = new Set(order.map(e => e.id));
+    S.progress = { done:0, total:order.length };
+    render();
+    focusAfterPost();
+    AC.announce('Posting ' + plural(ids.length, 'entry', 'entries'));
+    let ok = 0, bad = 0, sched = 0;
+    const step = i => setTimeout(() => {
+      const e = order[i];
+      e.queued = false;
+      if (order[i + 1]) order[i + 1].queued = false;
+      if (FAIL && !S.failedOnce && e.cur === 'CAD' && e.kind === 'trueup') {
+        S.failedOnce = true; bad += 1;
+        e.state = 'failed'; e.missing = 'PayPal CAD clearing'; e.error = `${LEDGER} has no account named PayPal CAD clearing.`;
+        e.trail.push(['Post failed: ' + e.error, TODAY]);
+      } else {
+        ok += 1;
+        e.state = 'posted'; e.postedOn = TODAY; seq += 1; e.seq = seq;
+        e.trail.push(['Posted by you', TODAY]);
+        delete S.picked[e.id];
+        if (e.kind === 'deferral') {
+          sched += 1;
+          const rev = flip(e, { id:e.id + '-R', name:`Reversal of ${e.name}`, period:'Oct 2026', date:e.reverses, reason:'Scheduled reversal', by:'Iris' });
+          e.reversedBy = rev.id; e.trail.push(['Reversal posted by Iris', TODAY]);
+        }
+      }
+      S.progress.done = i + 1;
+      if (i + 1 < order.length) { render(); step(i + 1); return; }
+      S.run = null; S.progress = null;
+      order.forEach(x => { if (x.state === 'posted') delete x.wasFailed; });
+      render();
+      focusAfterPost();
+      const done = ok ? `${plural(ok, 'entry', 'entries')}${sched ? ' and the deferral\'s Oct 1 reversal' : ''} posted to ${LEDGER}.` : '';
+      if (bad) AC.toast(`${done}${done ? ' ' : ''}${plural(bad, 'entry', 'entries')} failed.`, { view:() => { document.getElementById('toastHost').innerHTML = ''; go('failed'); } });
+      else AC.toast(done, { view:() => { document.getElementById('toastHost').innerHTML = ''; AC.setMonth(AC.MONTH); go('history'); } });
+    }, 600);
+    step(0);
+  }
+  AC.onMenuPick = (name, value) => {
+    if (!name.startsWith('fix|') || !value) return;
+    const e = entry(name.slice(4));
+    if (value === e.fixed) { focusKey('menu:fix|' + e.id); return; }
+    const l = e.lines.find(x => x.account === (e.fixed || e.missing));
+    l.account = value; e.fixed = value; S.picked[e.id] = true;
+    e.trail.push([`${value} used instead of ${e.missing}`, TODAY]);
+    render();
+    if (panelId === e.id && document.querySelector('#modalHost .pm-drawer')) openEntry(e.id, 'menu:fix|' + e.id);
+    else focusKey('menu:fix|' + e.id);
+  };
+
+  /* ---------- Step 3: posted entries ---------- */
+  function historyView() {
+    const list = postedFor(AC.month());
+    if (!list.length) return emptyCard('Posted entries', `No entries for ${AC.month()}`);
+    const rows = list.map(e => {
+      const gone = e.state === 'reversed';
+      return `<tr class="ac-row ac-row--two" data-drill data-hist="${e.id}">
+      ${AC.td(esc(e.date))}
+      ${AC.td(nameCell(e, `data-open="${e.id}" data-key="open:${e.id}"`), { head:true, cls:'ac-wrap-cell' })}
+      ${AC.td(`<span class="${gone ? 'ac-dim' : ''}">${money(totals(e).dr, e.cur)}</span>`, { num:true })}
+      ${AC.td(`<span class="ac-ref">${esc(e.id)}</span>`)}
+      ${AC.td(statusOf(e))}</tr>`;
+    }).join('');
+    return `<section class="card ac-post-card" aria-labelledby="postTitle">
+      ${cardHead('Posted entries')}
+      <div class="ac-wrap-scroll"><table class="ac-dst ac-dst--fin ac-dst--queue ac-dst--hist"><caption class="ac-sr">Posted entries</caption>
+      <colgroup><col style="width:108px"><col><col style="width:136px"><col style="width:208px"><col style="width:172px"></colgroup>
+      <thead><tr>${AC.th('Entry date')}${AC.th('Entry')}${AC.th('Debits', { right:true })}${AC.th('Entry no.')}${AC.th('Status')}</tr></thead>
+      <tbody>${rows}</tbody></table></div></section>`;
+  }
+
+  /* ---------- One entry: the same content on the right of the review and in the Posted drawer ---------- */
+  const linkTo = id => `<button type="button" class="btn-link btn-link-semibold btn-sm ac-kv-link" data-open="${esc(id)}">${esc(id)}</button>`;
+  const dotText = (text, tone) => `<span class="ac-dot-text"><span class="ac-pill__dot ac-pill__dot--${tone}" aria-hidden="true"></span>${esc(text)}</span>`;
+  function entryBody(e, o = { inDrawer:true }) {
+    const weekBlocked = e.kind === 'week' && e.state === 'posted' && trueUpPosted(e.cur);
+    const tuPostedNow = S.entries.some(x => x.kind === 'trueup' && x.cur === e.cur && x.state === 'posted');
+    const canReverse = o.inDrawer && e.state === 'posted' && e.kind !== 'reversal' && e.kind !== 'deferral' && !weekBlocked;
+    const canPost = ['ready', 'failed'].includes(e.state);
+    const t = totals(e);
+    const tie = e.kind === 'week' ? (e.short.length ? e.short.map(s => dotText(`${s.rail} short paid ${money(s.amount, e.cur)}`, 'yellow')).join('') : `<span>Tied to ${plural(e.payouts, 'payout')}</span>`)
+      : e.kind === 'trueup' ? `<span>${esc(e.gone.length ? `Carries ${money(carried(e), e.cur)} reversed` : 'Tied to month totals')}</span>`
+      : e.kind === 'deferral' ? `<span>Reverses ${esc(fullDate(e.reverses))}</span>` : '';
+    const sep = '<span class="ac-sep" aria-hidden="true"></span>';
+    const head = `<div class="ac-entry-head">
+      <div class="ac-entry-head__amount${e.state === 'reversed' ? ' ac-dim' : ''}">${money(t.dr, e.cur)}</div>
+      <div class="ac-entry-head__meta">${statusOf(e)}${sep}<span>Entry date ${esc(fullDate(e.date))}</span>${tie ? sep + tie : ''}</div></div>`;
+    let banner = '';
+    if (e.state === 'failed' || (e.wasFailed && e.state === 'posting')) {
+      let pick = AC.filterMenu({ name:'fix|' + e.id, end:true, label:`Account in ${LEDGER} for ${e.missing}${e.fixed ? ', ' + e.fixed : ''}`, value:e.fixed || '', always:true, options:LEDGER_CAD.map(a => [a, a]) });
+      if (!e.fixed) pick = pick.replace(`<span>${esc(LEDGER_CAD[0])}</span>`, '<span>Choose account</span>').replace(' active"', '"');
+      if (e.state === 'posting') pick = pick.replace('data-menu-btn', 'data-menu-btn disabled');
+      banner = e.fixed
+        ? `<div class="ac-banner"><div class="ac-banner__text"><strong>Account replaced</strong><span>${esc(e.fixed)} used instead of ${esc(e.missing)}</span></div><div class="ac-banner__act">${pick}</div></div>`
+        : `<div class="ac-banner ac-banner--error" role="alert"><div class="ac-banner__text"><strong>Could not post to ${esc(LEDGER)}</strong><span>${esc(e.error)}</span></div><div class="ac-banner__act">${pick}</div></div>`;
+    }
+    const facts = [
+      e.reversalOf ? ['Reverses', linkTo(e.reversalOf), { num:false }] : null,
+      e.reason ? ['Reason', esc(e.reason), { num:false }] : null,
+      e.reversedBy ? ['Reversed by', linkTo(e.reversedBy), { num:false }] : null,
+      e.kind === 'trueup' && e.gone.length ? ['Carries', esc(`${money(carried(e), e.cur)} from ${e.gone.map(n => 'Week of ' + WEEKS.find(w => w.n === n).from).join(', ')} (reversed)`), { num:false }] : null,
+      weekBlocked && tuPostedNow ? ['Can reverse', `After ${linkTo(S.entries.find(x => x.kind === 'trueup' && x.cur === e.cur && x.state === 'posted').id)} is reversed`, { num:false }] : null,
+    ].filter(Boolean);
+    /* Lines open by default: the account, its memo underneath, the amounts. A group row opens and closes as a whole. */
+    const lines = groupsOf(e).map(([g, ls]) => {
+      const key = e.id + '|' + g;
+      const open = S.pgroups[key] !== false;
+      const dr = r2(ls.reduce((n, l) => n + (l.dr || 0), 0)), cr = r2(ls.reduce((n, l) => n + (l.cr || 0), 0));
+      const sub = e.kind === 'trueup' && !ls[0].sub ? plural(ls.length, 'line') : groupSub(ls);
+      const head_ = `<tr class="ac-group-row" data-pgroup-row="${esc(key)}">${AC.td(`<button type="button" class="ac-rowlink ac-group-toggle" data-pgroup="${esc(key)}" data-key="pg:${esc(key)}" aria-expanded="${open}">${CHEVRON}${logoOf(g)}<span>${esc(g)}</span></button>${sub ? `<span class="ac-group-sub">${esc(sub)}</span>` : ''}`, { head:true, row:'noncoll' })}${AC.td(dr ? money(dr, e.cur) : '', { num:true, row:'noncoll' })}${AC.td(cr ? money(cr, e.cur) : '', { num:true, row:'noncoll' })}</tr>`;
+      const rows = ls.map(l => `<tr data-of="${esc(key)}"${open ? '' : ' hidden'}>${AC.td(`<div class="ac-line2"><span class="${failedLine(e) === l ? 'ac-fault' : ''}">${esc(l.account)}</span><span class="ac-line2__memo">${esc(l.memo)}</span></div>`, { head:true, cls:'ac-pline ac-wrap-cell' })}${AC.td(l.dr !== undefined ? money(l.dr, e.cur) : '', { num:true })}${AC.td(l.cr !== undefined ? money(l.cr, e.cur) : '', { num:true })}</tr>`).join('');
+      return head_ + rows;
+    }).join('');
+    const timeline = `<ol class="ac-timeline">${e.trail.map(x => `<li><span class="ac-timeline__dot${/failed/i.test(x[0]) ? ' ac-timeline__dot--red' : /^Posted|^Reversal posted/.test(x[0]) ? ' ac-timeline__dot--green' : ''}" aria-hidden="true"></span><span class="ac-timeline__what">${esc(x[0])}</span><span class="ac-timeline__when">${esc(fullDate(x[1]))}</span></li>`).join('')}</ol>`;
+    const wait = e.kind === 'trueup' ? toPost().filter(x => x.kind === 'week' && x.cur === e.cur && x.state !== 'posting') : [];
+    const off = !!S.run || unfixed(e);
+    /* In the review the batch button is the primary; the entry's own action is secondary and says its scope. In the drawer it is the only action. */
+    const tone = o.inDrawer ? 'btn-primary' : 'btn-neutral';
+    const one = e.state === 'failed' ? (o.inDrawer ? 'Retry post' : 'Retry this entry only') : wait.length ? `Post with ${esc(wait.map(x => x.name).join(', '))}` : (o.inDrawer ? 'Post to QuickBooks' : 'Post this entry only');
+    const act = canPost ? `<button type="button" class="btn ${off ? 'btn-neutral' : tone} btn-md" data-post-one="${e.id}" data-key="postOne"${off ? ' disabled' : ''}>${one}</button>`
+      : !o.inDrawer && (e.state === 'posting' || (S.run && S.run.has(e.id))) ? `<button type="button" class="btn btn-neutral btn-md" data-key="postOne" disabled>${e.state === 'posting' ? (e.queued ? 'Queued' : 'Posting') : 'Posted'}</button>`
+      : canReverse ? `<button type="button" class="btn btn-md pm-danger ac-reverse" data-reverse="${e.id}" data-key="reverseBtn">Reverse in QuickBooks</button>` : '';
+    const html = `${banner}${head}
+        ${facts.length ? AC.kv(facts, { caption:'Reversal' }) : ''}
+        <h3 class="ac-panel-h">Lines</h3><div class="ac-boxed ac-post-box"><table class="ac-dst ac-dst--fin ac-dst--lines"><caption class="ac-sr">Lines of ${esc(e.name)}</caption>
+          <colgroup><col><col style="width:136px"><col style="width:136px"></colgroup>
+          <thead><tr>${AC.th('Account')}${AC.th('Debit', { right:true })}${AC.th('Credit', { right:true })}</tr></thead>
+          <tbody>${lines}<tr>${AC.td('Total', { head:true, row:'total' })}${AC.td(money(t.dr, e.cur), { num:true, row:'total' })}${AC.td(money(t.cr, e.cur), { num:true, row:'total' })}</tr></tbody></table></div>
+        <h3 class="ac-panel-h">Activity</h3>${timeline}`;
+    return { html, act };
+  }
+
+  /* ---------- Posted: the entry in a side drawer ---------- */
+  let panelId = null, panelState = null;
+  const panelList = () => postedFor(AC.month());
+  function drawerFoot(e) {
+    const all = panelList(), at = all.findIndex(x => x.id === e.id);
+    const nav = at < 0 || all.length < 2 ? '<span></span>' : `<div class="ac-stepper"><button type="button" class="btn btn-neutral btn-md" data-step="-1" data-key="stepPrev"${at > 0 ? '' : ' disabled'}>Previous</button><span class="ac-stepper__at">${at + 1} of ${all.length}</span><button type="button" class="btn btn-neutral btn-md" data-step="1" data-key="stepNext"${at < all.length - 1 ? '' : ' disabled'}>Next</button></div>`;
+    setFoot(`${nav}<div class="ac-drawer-foot__act">${entryBody(e).act}</div>`);
+    document.querySelectorAll('#modalHost [data-step]').forEach(b => { b.onclick = () => {
+      const live = panelList(), i = live.findIndex(x => x.id === e.id), to = live[i + Number(b.dataset.step)];
+      if (!to) return;
+      openEntry(to.id, b.dataset.key);
+      const f = document.querySelector(`#modalHost [data-key="${b.dataset.key}"]`);
+      if (!f || f.disabled) focusKey(b.dataset.key === 'stepNext' ? 'stepPrev' : 'stepNext');
+    }; });
+  }
+  function openEntry(id, focusKeyAfter) {
+    const e = entry(id);
+    if (tab() !== 'history') { select(id); return; }
+    panelId = id;
+    panelState = e.state;
+    const own = document.querySelector(`[data-key="open:${CSS.escape(id)}"]`);
+    if (own && document.getElementById('modalBackdrop')) AC.keepReturnFocus(own);
+    onEscape = null;
+    document.querySelectorAll('tr[data-drill]').forEach(r => r.classList.toggle('ac-row--sel', r.dataset.hist === id));
+    AC.openPanel({ title:e.name + curText(e), meta:e.id, body:`<div class="ac-post-panel ac-panel-table">${entryBody(e).html}</div>` });
+    drawerFoot(e);
+    const body = document.getElementById('panelBody');
+    if (body) { body.tabIndex = 0; body.setAttribute('aria-label', 'Entry details'); }
+    if (focusKeyAfter) { const f = document.querySelector(`#modalHost [data-key="${CSS.escape(focusKeyAfter)}"]`); if (f && !f.disabled) f.focus(); }
+  }
+  /* Picking an entry in the review list shows it on the right and keeps its address. */
+  function select(id, keepFocus) {
+    S.sel[tab()] = id;
+    const h = '#' + tab() + '/' + encodeURIComponent(id);
+    if (location.hash !== h) history.replaceState(null, '', location.pathname + location.search + h);
+    render();
+    if (!keepFocus) focusKey('sel:' + id);
+  }
+  /* Escape, the X and Cancel all go back to the entry. An open menu closes first, and only the menu. */
+  let onEscape = null;
+  window.addEventListener('keydown', ev => {
+    if (ev.key !== 'Escape') return;
+    const menu = document.querySelector('[data-menu] > .dropdown-menu:not([hidden])');
+    if (menu && document.getElementById('modalBackdrop')) { ev.preventDefault(); ev.stopImmediatePropagation(); menu.hidden = true; const t = menu.parentNode.querySelector('[data-menu-btn]'); t.setAttribute('aria-expanded', 'false'); t.focus(); return; }
+    if (onEscape && document.getElementById('modalBackdrop')) { ev.preventDefault(); ev.stopImmediatePropagation(); onEscape(); }
+  }, true);
+  function confirmReverse(e) {
+    const inDrawer = !!document.querySelector('#modalHost .pm-drawer');
+    const back = () => { onEscape = null; AC.closeDialog(); if (inDrawer) openEntry(e.id, 'reverseBtn'); else if (!focusKey('reverseBtn')) focusKey('postTitle'); };
+    /* An entry reverses on its own date, so a month never holds a true-up built on a week it no longer has. */
+    AC.openDialog({
+      title:`Reverse ${e.name}${curText(e)}`,
+      body:`${AC.kv([['Entry', esc(e.id), { num:false }], ['Debits', money(totals(e).dr, e.cur), { num:false }], ['Reversal date', esc(fullDate(e.date)), { num:false }], ['Posts to', esc(LEDGER), { num:false }]], { caption:'Entry' })}
+        <div class="ac-field ac-field--gap"><label class="form-label" for="revReason">Reason</label><textarea class="form-input" id="revReason" rows="3" required aria-describedby="revReasonError" data-autofocus></textarea><p class="form-feedback-error ac-feedback" id="revReasonError" aria-live="polite"></p></div>`,
+      actions:[
+        { label:'Cancel', onClick:back },
+        { label:'Post reversal', kind:'danger', onClick:() => {
+          const reason = document.getElementById('revReason').value.trim();
+          const box = document.getElementById('revReason');
+          if (!reason) { document.getElementById('revReasonError').textContent = 'Enter a reason'; box.setAttribute('aria-invalid', 'true'); box.classList.add('is-error'); box.focus(); return; }
+          if (e.kind === 'week' && trueUpPosted(e.cur)) { back(); return; }
+          onEscape = null; AC.closeDialog(); reverse(e, reason, e.date);
+        } },
+      ],
+    });
+    onEscape = back;
+    document.getElementById('modalClose').onclick = back;
+    const bd = document.getElementById('modalBackdrop');
+    bd.addEventListener('mousedown', ev => { if (ev.target === bd) { ev.stopImmediatePropagation(); ev.preventDefault(); back(); } }, true);
+    const box = document.getElementById('revReason');
+    box.addEventListener('input', () => { if (!box.value.trim()) return; box.classList.remove('is-error'); box.removeAttribute('aria-invalid'); document.getElementById('revReasonError').textContent = ''; });
+  }
+  /* A reversal: every line on the other side, posted today. */
+  function flip(e, o) {
+    const rev = { id:o.id, kind:'reversal', cur:e.cur, name:o.name, period:o.period, date:o.date, reversalOf:e.id, reason:o.reason,
+      lines:e.lines.map(l => Object.assign({ group:l.group, account:l.account, detail:l.detail, sub:l.sub, memo:'Reversal: ' + l.memo }, l.dr !== undefined ? { cr:l.dr } : { dr:l.cr })),
+      state:'posted', postedOn:TODAY, trail:[['Posted by ' + o.by, TODAY]] };
+    seq += 1; rev.seq = seq;
+    S.entries.push(rev);
+    return rev;
+  }
+  function reverse(e, reason, date) {
+    const rev = flip(e, { id:e.id + '-R', name:`Reversal of ${e.name}`, period:monthOf(date) === 'Oct 2026' ? 'Oct 2026' : e.period, date, reason, by:'you' });
+    e.state = 'reversed'; e.reversedBy = rev.id; e.reversedOn = TODAY; e.trail.push(['Reversed by you: ' + reason, TODAY]);
+    render();
+    focusKey('open:' + rev.id);
+    AC.toast(`Reversal posted to ${LEDGER}.`, { view:() => { document.getElementById('toastHost').innerHTML = ''; AC.setMonth(monthOf(rev.date)); if (tab() === 'history') { render(); if (!focusKey('open:' + rev.id)) focusKey('tab:history'); openEntry(rev.id); } else { pendingOpen = rev.id; go('history'); } } });
+  }
+
+  /* ---------- Page ---------- */
+  function go(t) { if (t !== 'history') AC.setMonth(AC.MONTH); const h = '#' + t; if (location.hash.split('/')[0] !== h) location.hash = h; else render(); focusKey('tab:' + t); }
+  AC.pageHead = () => {
+    document.title = 'Journal entries · Accounting';
+    const t = tab();
+    const nFail = failedList().length;
+    const item = (id, label, count, tone) => `<a class="iris-tab ac-nav__item${t === id ? ' iris-tab--active' : ''}" href="#${id}" data-tab="${id}" data-key="tab:${id}"${t === id ? ' aria-current="page"' : ''}>${label}${count !== undefined ? `<span class="iris-tab__counter${tone ? ' ac-counter--' + tone : ''}"${count ? '' : ' style="visibility:hidden"'}><span class="ac-sr">, </span>${count}</span>` : ''}</a>`;
+    return `<div class="ac-head"><div class="ac-head__titles"><h1 tabindex="-1" data-key="pageTitle">Journal entries</h1>${summary()}</div>${t === 'history' ? AC.monthControl() : ''}</div>
+      <nav class="iris-tab-bar pm-section-nav ac-nav" aria-label="Journal entries">${item('post', 'To post', queueList().length)}${nFail || t === 'failed' ? item('failed', 'Failed', nFail, 'red') : ''}${item('history', 'Posted', postedFor(t === 'history' ? AC.month() : AC.MONTH).length)}</nav>`;
+  };
+  const render = () => {
+    refreshTrueUps(); AC.rerender();
+    if (document.getElementById('modalBackdrop') && panelId && document.querySelector('.pm-drawer') && entry(panelId).state !== panelState) { const k = document.activeElement && document.activeElement.closest('#modalHost') ? document.activeElement.dataset.key : null; const top = document.getElementById('panelBody') ? document.getElementById('panelBody').scrollTop : 0; openEntry(panelId, k); const pb = document.getElementById('panelBody'); if (pb) pb.scrollTop = top; return; }
+    if (document.getElementById('modalBackdrop') && panelId && document.querySelector('.pm-drawer') && tab() === 'history') {
+      const b = document.querySelector(`[data-key="open:${CSS.escape(panelId)}"]`);
+      if (b) AC.keepReturnFocus(b);
+      document.querySelectorAll('tr[data-drill]').forEach(r => r.classList.toggle('ac-row--sel', r.dataset.hist === panelId));
+      const k = document.activeElement && document.activeElement.closest('.ac-drawer-foot') ? document.activeElement.dataset.key : null;
+      drawerFoot(entry(panelId));
+      if (k) focusKey(k);
+    }
+  };
+  AC.beforeMonth = () => AC.closePanel();
+
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-tab]');
+    if (t) { e.preventDefault(); if (t.dataset.tab !== tab()) go(t.dataset.tab); return; }
+    if (e.target.closest('[data-key="toHistory"]')) { e.preventDefault(); go('history'); return; }
+    const pgRow = e.target.closest('tr[data-pgroup-row]');
+    if (pgRow && !e.target.closest('a, input, select, textarea')) {
+      const btn = pgRow.querySelector('[data-pgroup]'), key = btn.dataset.pgroup, open = btn.getAttribute('aria-expanded') !== 'true';
+      S.pgroups[key] = open; btn.setAttribute('aria-expanded', open);
+      document.querySelectorAll(`tr[data-of="${CSS.escape(key)}"]`).forEach(r => { r.hidden = !open; });
+      if (!e.target.closest('button')) btn.focus();
+      return;
+    }
+    if (e.target.closest('#postBtn')) { if (e.detail > 1) return; reviewPost(); return; }
+    const sel = e.target.closest('[data-sel]');
+    if (sel) { select(sel.dataset.sel); return; }
+    const p1 = e.target.closest('[data-post-one]');
+    if (p1) { if (e.detail > 1) return; const inDrawer = !!p1.closest('#modalHost'); if (inDrawer) AC.closePanel(); reviewPost([p1.dataset.postOne]); return; }
+    const rv = e.target.closest('[data-reverse]');
+    if (rv) { confirmReverse(entry(rv.dataset.reverse)); return; }
+    const o = e.target.closest('[data-open]');
+    if (o && o.closest('#modalHost') && tab() === 'history') { const target = entry(o.dataset.open); if (target.postedOn && monthOf(target.date) !== AC.month()) { AC.setMonth(monthOf(target.date)); render(); } openEntry(target.id); return; }
+    if (o) { if (tab() !== 'history' && !o.closest('#modalHost') && o.closest('.ac-md__detail')) { const target = entry(o.dataset.open); if (target.postedOn) { AC.setMonth(monthOf(target.date)); pendingOpen = target.id; go('history'); return; } } openEntry(o.dataset.open); }
+  });
+  document.addEventListener('change', e => {
+    const p = e.target.closest('[data-pick]');
+    if (p) { S.picked[p.dataset.pick] = p.checked; render(); return; }
+    if (e.target.id === 'pickAll') { (tab() === 'failed' ? failedList() : toPost()).filter(x => x.state !== 'posting' && !unfixed(x)).forEach(x => { S.picked[x.id] = e.target.checked; }); render(); }
+  });
+  let pendingOpen = null;
+  window.addEventListener('hashchange', () => { onEscape = null; AC.closePanel(); render(); if (pendingOpen) { const id = pendingOpen; pendingOpen = null; focusKey('open:' + id); openEntry(id); return; } if (document.activeElement === document.body) focusKey('tab:' + tab()); });
+  AC.rowClick('tr[data-hist]', row => { const b = row.querySelector('[data-open]'); if (b) b.focus(); openEntry(row.dataset.hist); });
+  /* Up and down arrows move through the review list. */
+  document.addEventListener('keydown', e => {
+    const cur = e.target.closest && e.target.closest('[data-sel]');
+    if (!cur || (e.key !== 'ArrowDown' && e.key !== 'ArrowUp')) return;
+    e.preventDefault();
+    const list = reviewList(), i = list.findIndex(x => x.id === cur.dataset.sel), to = list[i + (e.key === 'ArrowDown' ? 1 : -1)];
+    if (to) select(to.id);
+  });
+
+  AC.start({ current:'journal', render:() => (tab() === 'history' ? historyView() : reviewView()), after:() => {
+    const h2 = document.getElementById('postTitle');
+    if (h2) { h2.tabIndex = -1; h2.dataset.key = 'postTitle'; }
+    const all = document.getElementById('pickAll');
+    if (all) {
+      const list = reviewList();
+      const busy = list.filter(x => x.state === 'posting' || (S.run && S.run.has(x.id))).length;
+      const can = list.filter(x => x.state !== 'posting' && !(S.run && S.run.has(x.id)) && !waitingFor(x).length && !unfixed(x));
+      const n = busy + can.filter(x => S.picked[x.id]).length, of = busy + can.length;
+      all.checked = n > 0 && n === of; all.indeterminate = n > 0 && n < of;
+    }
+  } });
+  document.querySelectorAll('.pm-rail__item[title="Accounting"]').forEach(b => { b.onclick = () => go('post'); });
+
+  S.entries.forEach(e => { const t = totals(e); if (t.dr !== t.cr) console.warn('Out of balance', e.id, t); });
+})();
+</script>
+</body>
+</html>
