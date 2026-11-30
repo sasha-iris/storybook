@@ -124,7 +124,6 @@ svg.i { width:16px; height:16px; flex-shrink:0; }
 .cadd--stop { display:inline-flex; align-items:center; gap:4px; background:#FFF; color:var(--ink); border:1px solid var(--card-line); }
 .cadd--stop:hover { background:var(--soft-1); }
 .cadd--stop svg.i { width:16px; height:16px; }
-.listening { align-self:center; font:400 12px/16px Inter, sans-serif; color:var(--danger); white-space:nowrap; }
 .menu__sub { margin-left:auto; display:flex; }
 .menu__sub svg.i, .menu__back svg.i { width:16px; height:16px; }
 .menu__back { display:flex; }
@@ -183,12 +182,10 @@ mark.hl { background:transparent; color:inherit; font-weight:600; }
 .step__check { color:var(--ink-2); padding-top:5px; display:flex; }
 .step__check svg.i { width:14px; height:14px; }
 
-.kpis { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; margin:4px 0 16px; }
-.kpi--lead { grid-column:1 / -1; }
-.kpi { border:.5px solid var(--card-line); border-radius:8px; padding:12px 14px; min-width:0; }
+.lead-num { margin:4px 0 16px; }
 .kpi__label { font:400 12px/16px Inter, sans-serif; color:var(--ink-2); }
 .kpi__value { font-size:20px; line-height:28px; font-weight:600; color:var(--ink-strong); margin-top:4px; font-variant-numeric:tabular-nums; }
-.kpi--lead .kpi__value { font-size:24px; line-height:32px; }
+.lead-num .kpi__value { font-size:24px; line-height:32px; }
 .kpi__note { font:400 12px/16px Inter, sans-serif; color:var(--muted); margin-top:2px; }
 
 .out { border:.5px solid var(--card-line); border-radius:8px; margin:8px 0 16px; scroll-margin-top:16px; transition:box-shadow .3s; }
@@ -339,7 +336,8 @@ table.t { width:100%; border-collapse:collapse; font-variant-numeric:tabular-num
 .menu button svg.i { color:rgba(25,25,25,.56); }
 .menu .danger svg.i { color:var(--danger); }
 .menu button:hover, .menu button:focus-visible { background:var(--hover); outline:none; }
-.menu button[aria-checked="true"]::after { content:"✓"; margin-left:auto; color:var(--primary); }
+.menu .menu__check { margin-left:auto; display:flex; color:var(--primary); }
+.menu .menu__check svg.i { color:var(--primary); }
 .menu .danger { color:var(--danger); }
 .menu hr { border:0; border-top:1px solid var(--divider); margin:4px 0; }
 .menu.attachpop { width:480px; max-width:calc(100vw - 16px); padding:0; border:1px solid var(--card-line); border-radius:12px; box-shadow:0 3px 5px -1px rgba(0,0,0,.2), 0 5px 8px rgba(0,0,0,.14), 0 1px 14px rgba(0,0,0,.12); }
@@ -387,11 +385,8 @@ table.t { width:100%; border-collapse:collapse; font-variant-numeric:tabular-num
 .t-wrap:focus { outline:none; }
 .t-wrap:focus-visible { outline:2px solid var(--primary); outline-offset:-2px; }
 .dialog--table { width:min(760px, 100%); }
-@container (max-width: 400px) { .kpis { grid-template-columns:1fr; } }
 @container (max-width: 520px) {
-  .kpi { padding:10px 12px; }
-  .kpi__value { font-size:18px; line-height:26px; }
-  .kpi--lead .kpi__value { font-size:22px; line-height:30px; }
+  .lead-num .kpi__value { font-size:22px; line-height:30px; }
 }
 @media (max-width: 1180px) {
   .main { position:relative; }
@@ -401,7 +396,6 @@ table.t { width:100%; border-collapse:collapse; font-variant-numeric:tabular-num
   .panel-scrim { display:block !important; position:fixed; inset:0; z-index:19; background:rgba(0,0,0,.5); border:0; }
 }
 @container (max-width: 600px) {
-  .kpi { padding:10px 12px; }
   .t th, .t td, .t th[scope="row"] { padding-left:10px; padding-right:10px; }
 }
 
@@ -480,13 +474,10 @@ table.t { width:100%; border-collapse:collapse; font-variant-numeric:tabular-num
 .dialog--full .dlg-head { border-bottom:.5px solid var(--card-line); }
 .dialog--full .dlg-body { padding:20px 20px 16px; }
 .scrim { background:rgba(0,0,0,.5); }
-.kpi { padding:12px 16px; }
-.kpi--lead { border:0; padding:0 0 4px; }
 .head .btn[aria-pressed="true"] { background:transparent; color:var(--ink-2); }
 .head .btn[aria-pressed="true"] .count { background:var(--selected); color:var(--ink-2); }
 .head .btn[aria-pressed="true"]:hover { background:var(--hover); }
 .steps__toggle { font-size:13px; line-height:20.8px; padding:6px 8px 6px 0; border-radius:4px; }
-.step { grid-template-columns:16px minmax(0, auto) 14px; justify-content:start; }
 .step__sub { color:var(--ink-2); }
 .menu button:focus-visible { background:var(--card-line); color:var(--ink); outline:2px solid var(--primary); outline-offset:-2px; }
 .menu button.danger:focus-visible { color:var(--danger); }
@@ -790,7 +781,7 @@ function renderCol() {
   if (!vis.length && !q) {
     list = arch.length ? '' : '<div class="col__empty">No sessions yet.</div>';
   } else if (!vis.length) {
-    list = '<div class="col__empty">No sessions match <b>“' + esc(q) + '”</b>.<br><button type="button" class="linkbtn" data-act="clearq">Clear search</button></div>';
+    list = '<div class="col__empty">No sessions match <b>' + esc(q) + '</b><br><button type="button" class="linkbtn" data-act="clearq">Clear search</button></div>';
   } else {
     var loose = vis.filter(function (s) { return s.folder == null || q; });
     var pinned = q ? [] : vis.filter(function (s) { return s.pinned; });
@@ -972,12 +963,7 @@ function answer() {
     '<p class="a__lead">I\'ll pull net sales by month for the last three full months plus November to date, split by sales channel, and a weekly view to show the shape within the period.</p>' +
     steps +
     '<p>Net sales over the last three months have been strong but very uneven, and almost all of the swings come from SPS Commerce retail orders. Since August, net sales went up sharply in September, fell back in October, and November to date is already the highest month of the period. Shopify DTC is the one channel that grew steadily.</p>' +
-    '<div class="kpis" role="list" aria-label="Net sales">' +
-      '<div class="kpi kpi--lead" role="listitem"><div class="kpi__label">Net sales, Aug 1 to Nov 24, 2026</div><div class="kpi__value">$20,196,337</div><div class="kpi__note">Up about 31% on the same window last year ($15.5M)</div></div>' +
-      '<div class="kpi" role="listitem"><div class="kpi__label">September 2026</div><div class="kpi__value">$6,493,792</div><div class="kpi__note">About 3.3x August</div></div>' +
-      '<div class="kpi" role="listitem"><div class="kpi__label">October 2026</div><div class="kpi__value">$4,492,886</div><div class="kpi__note">Down 31% on September</div></div>' +
-      '<div class="kpi" role="listitem"><div class="kpi__label">Nov 1 to Nov 24, 2026</div><div class="kpi__value">$7,235,966</div><div class="kpi__note">Up 61% on all of October</div></div>' +
-    '</div>' +
+    '<div class="lead-num"><div class="kpi__label">Net sales, Aug 1 to Nov 24, 2026</div><div class="kpi__value">$20,196,337</div><div class="kpi__note">Up about 31% on the same window last year ($15.5M)</div></div>' +
     out(OUTPUTS[0], monthTable()) +
     '<h2 class="a__h">What drove the trend</h2><ul>' +
       '<li><strong>SPS Commerce sets the shape.</strong> It was 87% of September and about 82% of November to date. When its orders arrive, the total jumps: September was up about 3.3x on August, October was down 31%, and November to date is up 61% on all of October.</li>' +
@@ -1001,7 +987,7 @@ function bubble(m, style) {
 function messages(s) {
   return s.msgs.map(function (m, i) {
     return bubble(m, s.orig || i ? 'gap' : '') +
-      (m.queued ? '<div class="q__note">Fin will answer next<button type="button" class="linkbtn" data-act="unqueue" data-i="' + i + '">Edit</button></div>' : '') +
+      (m.queued ? '<div class="q__note">Queued<button type="button" class="linkbtn" data-act="unqueue" data-i="' + i + '">Edit</button></div>' : '') +
       (m.extras || []).map(function (x) { return bubble(x, 'extra') + (m.working ? '<div class="q__note">Added to the current answer</div>' : ''); }).join('') +
       (m.working ? '<div class="steps"><div class="steps__toggle working-line"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Working for <span class="js-elapsed" data-t="' + m.started + '">' + elapsed(m.started) + '</span></span></div></div>'
         : (m.stopped ? '<div class="working">Stopped after ' + m.stoppedAfter + '</div>' : ''));
@@ -1029,7 +1015,6 @@ function composer(placeholder) {
     (S.files.length ? '<div class="chips">' + S.files.map(function (f, i) { return '<span class="chip">' + ic.file + '<span class="chip__name" title="' + esc(f) + '">' + esc(f) + '</span><button type="button" data-act="unfile" data-i="' + i + '" aria-label="Remove ' + esc(f) + '">' + ic.x + '</button></span>'; }).join('') + '</div>' : '') +
     '<div class="composer__row"><button type="button" class="cbtn" data-act="attach" aria-haspopup="dialog" aria-expanded="false" aria-label="Attach">' + ic.plus + '</button>' +
     '<label class="sr-only" for="ask">Message Fin</label><textarea id="ask" rows="1" placeholder="' + placeholder + '">' + esc(S.draft) + '</textarea>' +
-    (S.mic ? '<span class="listening" aria-hidden="true">Listening…</span>' : '') +
     '<button type="button" class="cbtn' + (S.mic ? ' cbtn--on' : '') + '" data-act="mic" aria-pressed="' + S.mic + '" aria-label="' + (S.mic ? 'Stop dictation' : 'Dictate') + '">' + ic.mic + '</button>' +
     (w ? '<button type="button" class="cadd cadd--stop" data-act="stop">' + ic.stop + 'Stop</button><button type="button" class="cadd" data-act="addto"' + (S.draft.trim() ? '' : ' disabled') + '>Add to this</button>' : '') +
     '<button type="button" class="cbtn cbtn--send" data-act="send" aria-label="' + (w ? 'Send next' : 'Send') + '"' + (S.draft.trim() || S.files.length ? '' : ' aria-disabled="true"') + '>' + ic.up + '</button></div></div></div>';
@@ -1063,12 +1048,12 @@ function panel() {
 function board() {
   var vis = visible();
   var fq = S.q.trim();
-  return '<div class="pane"><div class="board-head"><h1>Sessions board</h1>' + (fq ? '<span class="board-head__filter">' + vis.length + (vis.length === 1 ? ' result' : ' results') + ' for <b>“' + esc(fq) + '”</b><button type="button" class="linkbtn" data-act="clearq">Clear search</button></span>' : '') + '</div><div class="board">' +
+  return '<div class="pane"><div class="board-head"><h1>Sessions board</h1>' + (fq && vis.length ? '<span class="board-head__filter">' + vis.length + (vis.length === 1 ? ' result' : ' results') + ' for <b>' + esc(fq) + '</b><button type="button" class="linkbtn" data-act="clearq">Clear search</button></span>' : '') + '</div><div class="board">' +
     LANES.map(function (l) {
       var here = vis.filter(function (s) { return s.lane === l; });
       var lid = 'lane-' + l.replace(/ /g, '');
       return '<section class="lane" data-lane="' + l + '" aria-labelledby="' + lid + '"><h2 class="lane__head" id="' + lid + '" style="margin:0">' + l + ' <span>' + here.length + '</span></h2>' +
-        (here.length ? here.map(card).join('') : '<div class="lane__empty">No sessions</div>') + '</section>';
+        (here.length ? here.map(card).join('') : (S.q.trim() ? '<div class="lane__empty" aria-hidden="true"></div>' : '<div class="lane__empty">No sessions</div>')) + '</section>';
     }).join('') + '</div></div>';
 }
 function card(s) {
@@ -1164,7 +1149,7 @@ function send() {
   if (!(S.draft.trim() || S.files.length)) return;
   var msg = { text: S.draft.trim(), files: S.files.slice(), time: now(), working: true, started: Date.now() };
   var s = cur();
-  if (s && isWorking(s)) { msg.working = false; msg.queued = true; s.msgs.push(msg); S.draft = ''; S.files = []; renderMain({ bottom: true }); $('#ask').focus(); announce('Queued. Fin will answer next.'); return; }
+  if (s && isWorking(s)) { msg.working = false; msg.queued = true; s.msgs.push(msg); S.draft = ''; S.files = []; renderMain({ bottom: true }); $('#ask').focus(); announce('Queued'); return; }
   if (!s) {
     s = { id: 's' + Date.now(), title: msg.text || msg.files[0], age: 'Just now', asked: msg.time, msgs: [], lane: 'Working', priority: null };
     SESS.unshift(s);
@@ -1176,7 +1161,7 @@ function send() {
   S.draft = ''; S.files = []; S.mic = false;
   renderCol(); renderMain({ bottom: true });
   $('#ask').focus();
-  announce('Sent. Fin is working on it.');
+  announce('Sent');
 }
 
 /* ---------- Menus ---------- */
@@ -1195,7 +1180,7 @@ function menu(trigger, items, align, back, focusText) {
   el.innerHTML = items.map(function (it, i) {
     if (it === '-') return '<hr role="separator">';
     if (it.label) return '<div class="menu__label" role="presentation">' + esc(it.label) + '</div>';
-    return '<button type="button" role="' + (it.checked != null ? 'menuitemradio' : 'menuitem') + '"' + (it.checked != null ? ' aria-checked="' + it.checked + '"' : '') + (it.danger ? ' class="danger"' : '') + (it.sub ? ' aria-haspopup="menu"' : '') + (it.cls ? ' class="' + it.cls + '"' : '') + (it.aria ? ' aria-label="' + esc(it.aria) + '"' : '') + ' data-i="' + i + '">' + (it.icon || '') + esc(it.text) + (it.sub ? '<span class="menu__sub" aria-hidden="true">' + ic.chev + '</span>' : '') + '</button>';
+    return '<button type="button" role="' + (it.checked != null ? 'menuitemradio' : 'menuitem') + '"' + (it.checked != null ? ' aria-checked="' + it.checked + '"' : '') + (it.danger ? ' class="danger"' : '') + (it.sub ? ' aria-haspopup="menu"' : '') + (it.cls ? ' class="' + it.cls + '"' : '') + (it.aria ? ' aria-label="' + esc(it.aria) + '"' : '') + ' data-i="' + i + '">' + (it.icon || '') + esc(it.text) + (it.checked ? '<span class="menu__check">' + ic.check + '</span>' : '') + (it.sub ? '<span class="menu__sub" aria-hidden="true">' + ic.chev + '</span>' : '') + '</button>';
   }).join('');
   el.setAttribute('aria-label', (items[0] && (items[0].label || items[0].menuLabel)) || trigger.getAttribute('aria-label') || trigger.textContent.trim());
   trigger.setAttribute('aria-expanded', 'true');
@@ -1318,8 +1303,8 @@ function fullScreen(id) {
   dialog('<div class="dlg-head"><h2 id="dlg-t">' + name + '</h2><button type="button" class="btn btn--sm" data-x="copy">' + ic.copy + 'Copy</button><button type="button" class="btn btn--sm" data-x="csv">' + ic.down + 'Export CSV</button><button type="button" class="btn btn--icon" data-x="close" aria-label="Close">' + ic.x + '</button></div><div class="dlg-body"' + (chart ? '' : ' style="display:block;overflow:auto"') + '>' + (chart ? '<div class="chart" data-chart></div>' : monthTable()) + '</div>', 'dialog--full' + (chart ? '' : ' dialog--table'), function (sc, close) {
     var c = $('[data-chart]', sc); if (c) { bindChart(c); ro.observe(c); }
     $('[data-x="close"]', sc).onclick = function () { if (c) ro.unobserve(c); close(); };
-    $('[data-x="copy"]', sc).onclick = function () { copyText(csv(chart ? 'weekly' : 'months').replace(/,/g, '\t'), name + ' copied'); };
-    $('[data-x="csv"]', sc).onclick = function () { download(chart ? 'weekly-net-sales.csv' : 'net-sales-by-month-and-channel.csv', csv(chart ? 'weekly' : 'months')); toast(name + ' exported'); };
+    $('[data-x="copy"]', sc).onclick = function () { copyText(csv(chart ? 'weekly' : 'months').replace(/,/g, '\t'), chart ? 'Data copied' : 'Table copied'); };
+    $('[data-x="csv"]', sc).onclick = function () { download(chart ? 'weekly-net-sales.csv' : 'net-sales-by-month-and-channel.csv', csv(chart ? 'weekly' : 'months')); };
     (c || $('[data-x="csv"]', sc)).focus();
   });
 }
@@ -1356,7 +1341,6 @@ function transcript() {
   if (s.orig) out += '**You** · ' + s.asked + '\n\n' + s.title + '\n\n**Fin**\n\n' + answerText() + '\n\n';
   s.msgs.forEach(function (m) { [m].concat(m.extras || []).forEach(function (x) { out += '**You** · ' + x.time + '\n\n' + x.text + (x.files.length ? '\n\nAttached: ' + x.files.join(', ') : '') + '\n\n'; }); out += (m.stopped ? '_Stopped_\n\n' : ''); });
   download('session-transcript.md', out.trim() + '\n', 'text/markdown');
-  toast('Transcript exported');
 }
 
 /* ---------- Board behaviour ---------- */
@@ -1404,10 +1388,10 @@ document.addEventListener('click', function (e) {
     case 'clearq': S.q = ''; renderCol(); if (S.view === 'board') renderMain(); $('#q').focus(); break;
     case 'thought': S.thoughtOpen = !S.thoughtOpen; renderMain(); $('[data-act="thought"]').focus({ preventScroll: true }); break;
     case 'viewdata': S.viewData = !S.viewData; renderMain(); $('[data-act="viewdata"]').focus({ preventScroll: true }); if (S.viewData) { var oc = $('#out-weekly'), sc2 = $('#scroll'); var r1 = oc.getBoundingClientRect(), r2 = sc2.getBoundingClientRect(); if (r1.bottom > r2.bottom) sc2.scrollTop += Math.min(r1.bottom - r2.bottom + 16, r1.top - r2.top - 16); } break;
-    case 'fb': S.feedback = S.feedback === b.dataset.v ? null : b.dataset.v; renderMain(); $('[data-act="fb"][data-v="' + b.dataset.v + '"]').focus({ preventScroll: true }); if (S.feedback) toast('Thanks for the feedback'); break;
+    case 'fb': S.feedback = S.feedback === b.dataset.v ? null : b.dataset.v; renderMain(); $('[data-act="fb"][data-v="' + b.dataset.v + '"]').focus({ preventScroll: true }); if (S.feedback) toast('Feedback sent'); break;
     case 'copy-answer': copyText(answerText(), 'Answer copied'); break;
-    case 'copy-out': copyText(csv(id).replace(/,/g, '\t'), (id === 'weekly' ? 'Weekly net sales' : 'By month and channel') + ' copied'); break;
-    case 'csv': download(id === 'weekly' ? 'weekly-net-sales.csv' : 'net-sales-by-month-and-channel.csv', csv(id)); toast((id === 'weekly' ? 'Weekly net sales' : 'By month and channel') + ' exported'); break;
+    case 'copy-out': copyText(csv(id).replace(/,/g, '\t'), id === 'weekly' ? 'Data copied' : 'Table copied'); break;
+    case 'csv': download(id === 'weekly' ? 'weekly-net-sales.csv' : 'net-sales-by-month-and-channel.csv', csv(id)); break;
     case 'full': fullScreen(id); break;
     case 'outputs': S.outputsOpen = !S.outputsOpen; if (!S.outputsOpen) S.outputSel = null; renderMain();
       if (S.outputsOpen && narrowMQ.matches) { var ff = $('.panel button:not(.panel__close)') || $('.panel__close'); if (ff) ff.focus(); } else $('.head [data-act="outputs"]').focus({ preventScroll: true });
@@ -1421,7 +1405,7 @@ document.addEventListener('click', function (e) {
     case 'unfile': S.files.splice(+b.dataset.i, 1); renderMain(); $('#ask').focus(); break;
     case 'mic': S.draft = $('#ask').value; S.mic = !S.mic; renderMain(); $('[data-act="mic"]').focus(); announce(S.mic ? 'Listening' : 'Stopped listening'); break;
     case 'send': if (b.getAttribute('aria-disabled') === 'true') { $('#ask').focus(); break; } send(); break;
-    case 'stop': if (s) { var hadQ = s.msgs.some(function (m) { return m.queued; }); stopRun(s); renderCol(); renderMain(); $('#ask').focus({ preventScroll: true }); announce(hadQ ? 'Stopped. Your queued question is back in the message box.' : 'Stopped'); } break;
+    case 'stop': if (s) { var hadQ = s.msgs.some(function (m) { return m.queued; }); stopRun(s); renderCol(); renderMain(); $('#ask').focus({ preventScroll: true }); announce(hadQ ? 'Stopped. Queued question moved to the message box.' : 'Stopped'); } break;
     case 'unqueue': if (s) { var qm = s.msgs[+b.dataset.i]; s.msgs.splice(+b.dataset.i, 1); S.draft = [qm.text, S.draft.trim()].filter(Boolean).join('\n'); S.files = qm.files.concat(S.files); renderMain(); var ta2 = $('#ask'); ta2.focus(); ta2.setSelectionRange(ta2.value.length, ta2.value.length); announce('Moved back to the message box'); } break;
     case 'addto': if (s && S.draft.trim()) { var wm = s.msgs.filter(function (m) { return m.working; })[0]; if (!wm) break; (wm.extras = wm.extras || []).push({ text: S.draft.trim(), files: S.files.slice(), time: now() }); S.draft = ''; S.files = []; renderMain({ bottom: true }); $('#ask').focus(); announce('Added to the current answer'); } break;
     case 'rowmore': rowMenu(b, byId(id)); break;
