@@ -342,6 +342,17 @@ table.t { width:100%; border-collapse:collapse; font-variant-numeric:tabular-num
 .menu button[aria-checked="true"]::after { content:"✓"; margin-left:auto; color:var(--primary); }
 .menu .danger { color:var(--danger); }
 .menu hr { border:0; border-top:1px solid var(--divider); margin:4px 0; }
+.menu.attachpop { width:480px; max-width:calc(100vw - 16px); padding:0; border:1px solid var(--card-line); border-radius:12px; box-shadow:0 3px 5px -1px rgba(0,0,0,.2), 0 5px 8px rgba(0,0,0,.14), 0 1px 14px rgba(0,0,0,.12); }
+.attachpop__head { display:flex; align-items:center; gap:8px; padding:8px 12px; border-bottom:1px solid var(--divider); }
+.attachpop__label { flex-shrink:0; font:500 14px/22px Inter, sans-serif; color:var(--ink-strong); }
+.attachpop__head input { flex:1; min-width:0; border:0; outline:0; background:transparent; padding:4px 0 5px; font:400 14px/20px Inter, sans-serif; color:var(--ink-strong); }
+.attachpop__head input::placeholder { color:var(--muted); }
+.attachpop__head:focus-within { box-shadow:inset 0 -2px 0 var(--primary); }
+.attachpop__list { list-style:none; margin:0; padding:4px; }
+.attachpop__list [role="option"] { display:flex; align-items:center; gap:10px; padding:6px 8px; border-radius:8px; font:500 14px/21px Inter, sans-serif; color:var(--ink-strong); cursor:pointer; }
+.attachpop__list [role="option"] svg.i { color:rgba(25,25,25,.56); }
+.attachpop__list [role="option"]:hover, .attachpop__list .is-active { background:var(--hover); }
+.attachpop__empty { padding:6px 8px; font:400 14px/21px Inter, sans-serif; color:var(--muted); }
 .menu__label { padding:4px 16px 2px; font:400 11px/16px Inter, sans-serif; color:var(--muted); }
 .scrim { position:fixed; inset:0; z-index:60; background:rgba(17,25,40,.4); display:grid; place-items:center; padding:24px; }
 .dialog { background:#FFF; border-radius:12px; box-shadow:var(--shadow-pop); width:420px; max-width:100%; padding:20px; }
@@ -671,7 +682,7 @@ function rowsHtml(list, copy) {
     var dup = copy === 'folder' && s.pinned && !S.q.trim();
     var curRow = S.screen === 'session' && S.cur === s.id && S.view === 'list' && !dup;
     var w = isWorking(s);
-    return '<div class="rowwrap' + (curRow ? ' is-current' : '') + '"><button type="button" class="row" data-act="open" data-id="' + s.id + '"' + (curRow ? ' aria-current="true"' : '') + '>' +
+    return '<div class="rowwrap' + (curRow ? ' is-current' : '') + '"><button type="button" class="row" data-act="open" data-id="' + s.id + '" title="' + esc(s.title) + '"' + (curRow ? ' aria-current="true"' : '') + '>' +
       (w ? '<span class="row__spin" aria-hidden="true"></span>' : '') +
       '<span class="row__title">' + (dup ? '<span class="row__pin" aria-label="Pinned">' + ic.pin + '</span>' : '') + hl(s.title) + '</span><span class="row__meta">' + (w ? 'Working' : (S.q.trim() && s.folder != null ? esc(S.folders[s.folder].name) + ' · ' : '') + s.age) + '</span></button>' +
       '<button type="button" class="row__more" data-act="rowmore" data-id="' + s.id + '" aria-haspopup="menu" aria-expanded="false" aria-label="Actions for ' + esc(s.title) + (dup ? ', in folder' : '') + '">' + ic.moreH + '</button></div>';
@@ -715,8 +726,10 @@ function rowMenu(trigger, s, focusText) {
     { text: 'Open in new tab', icon: ic.openNew, run: function () { window.open(sessionUrl(s.id), '_blank'); } },
     { text: s.pinned ? 'Unpin' : 'Pin', icon: ic.pin, run: function () { togglePin(s); focusFirst('[data-act="rowmore"][data-id="' + s.id + '"]', '[data-act="pinned"]'); } },
     { text: 'Move to folder', icon: ic.moveFolder, sub: true, run: function () { folderMenu(trigger, s); } },
-    { text: 'Copy link', icon: ic.link, run: function () { copyText(location.origin + sessionUrl(s.id), 'Link copied'); } },
-    { text: 'Archive', icon: ic.archive, run: function () { archiveSession(s); } }
+    { text: 'Copy link', icon: ic.link, run: function () { copyText(location.origin + sessionUrl(s.id), 'Link copied', 'Couldn\'t copy the link. Open the session and copy it from the address bar.'); } },
+    { text: 'Archive', icon: ic.archive, run: function () { archiveSession(s); } },
+    '-',
+    { text: 'Delete session', icon: ic.trash, danger: true, run: function () { confirmDelete(s, trigger); } }
   ], 'left', null, focusText);
 }
 function folderMenu(trigger, s, back) {
@@ -806,11 +819,11 @@ function renderCol() {
       var moved = null;
       var ren = S.folders[i].renaming, home = S.folders[i].home;
       if (ren != null) { S.folders[i].editing = false; S.folders[i].renaming = null; if (keep && v) S.folders[i].name = v; }
-      else if (!keep || !v) S.folders.splice(i, 1); else { S.folders[i].name = v; S.folders[i].editing = false; if (S.folders[i].pendingFor) { moved = S.folders[i].pendingFor; byId(moved).folder = i; S.folders[i].pendingFor = null; } }
+      else if (!keep || !v) S.folders.splice(i, 1); else { S.folders[i].name = v; S.folders[i].editing = false; if (S.folders[i].pendingFor) { moved = S.folders[i].pendingFor; var prevF = byId(moved).folder; byId(moved).folder = i; S.folders[i].pendingFor = null; } }
       var next = refocus ? null : document.activeElement;
       renderCol();
       if (ren != null) { if (refocus) focusFirst('[data-act="ftoggle"][data-i="' + i + '"]'); }
-      else if (moved) { toast('Moved to ' + v); if (refocus) focusFirst(home, '[data-act="rowmore"][data-id="' + moved + '"]', '[data-act="folder"]'); }
+      else if (moved) { toast('Moved to ' + v, function () { byId(moved).folder = prevF; renderCol(); focusFirst('[data-act="rowmore"][data-id="' + moved + '"]', '[data-act="folder"]'); announce('Moved back'); }); if (refocus) focusFirst(home, '[data-act="rowmore"][data-id="' + moved + '"]', '[data-act="folder"]'); }
       else if (refocus) focusFirst(home, '[data-act="folder"]');
       else if (next && next.id === 'q') $('#q').focus();
     };
@@ -933,7 +946,11 @@ var STEPS = [
   { icon: 'sparkle', title: 'Building a chart', sub: 'Net sales' },
   { icon: 'sparkle', title: 'Building a chart', sub: 'Net sales' }
 ];
+function uniqSteps(steps) {
+  return steps.filter(function (s, i) { var p = steps[i - 1]; return !p || p.title !== s.title || p.sub !== s.sub; });
+}
 function stepsList(steps, running) {
+  steps = uniqSteps(steps);
   return '<ol class="steps__list" id="steps">' + steps.map(function (s, i) {
     var live = running && i === steps.length - 1;
     return '<li class="step"><span class="step__icon">' + ic[s.icon] + '</span><span class="step__body"><span class="step__title">' + esc(s.title) + '</span>' +
@@ -942,7 +959,7 @@ function stepsList(steps, running) {
   }).join('') + '</ol>';
 }
 function answer() {
-  var steps = '<div class="steps"><button type="button" class="steps__toggle" data-act="thought" aria-expanded="' + S.thoughtOpen + '" aria-controls="steps">' + ic.chev + 'Thought for 43s · 4 steps</button>' +
+  var steps = '<div class="steps"><button type="button" class="steps__toggle" data-act="thought" aria-expanded="' + S.thoughtOpen + '" aria-controls="steps">' + ic.chev + 'Thought for 43s · ' + uniqSteps(STEPS).length + ' steps</button>' +
     (S.thoughtOpen ? stepsList(STEPS, false) : '<ol class="steps__list" id="steps" hidden></ol>') + '</div>';
   var out = function (o, body, foot) {
     return '<section class="out" id="out-' + o.id + '" tabindex="-1" aria-labelledby="t-' + o.id + '"><div class="out__head"><h2 class="out__title" id="t-' + o.id + '" style="margin:0">' + esc(o.name) + (o.id === 'months' ? ' (all channels, USD)' : '') + '</h2>' + (foot || '') +
@@ -1010,7 +1027,7 @@ function composer(placeholder) {
   if (w) placeholder = 'Ask a follow-up — Fin will answer next';
   return '<div class="composer-wrap"><div class="composer">' +
     (S.files.length ? '<div class="chips">' + S.files.map(function (f, i) { return '<span class="chip">' + ic.file + '<span class="chip__name" title="' + esc(f) + '">' + esc(f) + '</span><button type="button" data-act="unfile" data-i="' + i + '" aria-label="Remove ' + esc(f) + '">' + ic.x + '</button></span>'; }).join('') + '</div>' : '') +
-    '<div class="composer__row"><button type="button" class="cbtn" data-act="attach" aria-haspopup="menu" aria-expanded="false" aria-label="Add files">' + ic.plus + '</button>' +
+    '<div class="composer__row"><button type="button" class="cbtn" data-act="attach" aria-haspopup="dialog" aria-expanded="false" aria-label="Attach">' + ic.plus + '</button>' +
     '<label class="sr-only" for="ask">Message Fin</label><textarea id="ask" rows="1" placeholder="' + placeholder + '">' + esc(S.draft) + '</textarea>' +
     (S.mic ? '<span class="listening" aria-hidden="true">Listening…</span>' : '') +
     '<button type="button" class="cbtn' + (S.mic ? ' cbtn--on' : '') + '" data-act="mic" aria-pressed="' + S.mic + '" aria-label="' + (S.mic ? 'Stop dictation' : 'Dictate') + '">' + ic.mic + '</button>' +
@@ -1204,6 +1221,48 @@ function menu(trigger, items, align, back, focusText) {
   setTimeout(function () { document.addEventListener('mousedown', outside, true); });
 }
 
+function attachPop(trigger) {
+  closeMenu(false);
+  var opts = [{ text: 'Upload files', icon: ic.file, run: function () { $('#filepick').click(); } }];
+  var el = document.createElement('div'); el.className = 'menu attachpop'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-labelledby', 'ap-l');
+  el.innerHTML = '<div class="attachpop__head"><span class="attachpop__label" id="ap-l">Add to this message</span>' +
+    '<input id="ap-q" type="text" role="combobox" aria-expanded="true" aria-controls="ap-list" aria-autocomplete="list" aria-label="Search sources" placeholder="Search" autocomplete="off" spellcheck="false"></div>' +
+    '<ul class="attachpop__list" id="ap-list" role="listbox" aria-labelledby="ap-l"></ul>';
+  trigger.setAttribute('aria-expanded', 'true');
+  document.body.appendChild(el);
+  var q = $('#ap-q', el), list = $('#ap-list', el), shown = [], act = 0;
+  var draw = function () {
+    var f = fold(q.value.trim());
+    shown = opts.filter(function (o) { return !f || fold(o.text).indexOf(f) > -1; });
+    act = Math.min(act, Math.max(0, shown.length - 1));
+    list.innerHTML = shown.length ? shown.map(function (o, i) {
+      return '<li role="option" id="ap-o' + i + '" data-i="' + i + '" aria-selected="' + (i === act) + '"' + (i === act ? ' class="is-active"' : '') + '>' + o.icon + esc(o.text) + '</li>';
+    }).join('') : '<li class="attachpop__empty" role="presentation">No matching sources</li>';
+    if (!shown.length && q.value.trim()) announce('No matching sources');
+    if (shown.length) q.setAttribute('aria-activedescendant', 'ap-o' + act); else q.removeAttribute('aria-activedescendant');
+  };
+  var pick = function (i) { var o = shown[i]; if (!o) return; closeMenu(true); o.run(); };
+  draw();
+  var box = trigger.closest('.composer') || trigger, r = box.getBoundingClientRect();
+  el.style.width = Math.min(480, r.width) + 'px';
+  var left = Math.max(8, Math.min(r.left, innerWidth - el.offsetWidth - 8));
+  var top = r.top - el.offsetHeight - 8; if (top < 8) top = r.bottom + 8;
+  el.style.left = left + 'px'; el.style.top = top + 'px';
+  openMenu = { el: el, trigger: trigger };
+  q.addEventListener('input', function () { act = 0; draw(); });
+  q.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowDown' && shown.length) { e.preventDefault(); act = (act + 1) % shown.length; draw(); }
+    else if (e.key === 'ArrowUp' && shown.length) { e.preventDefault(); act = (act - 1 + shown.length) % shown.length; draw(); }
+    else if (e.key === 'Enter') { e.preventDefault(); pick(act); }
+    else if (e.key === 'Escape') { e.preventDefault(); closeMenu(true); }
+    else if (e.key === 'Tab') { e.preventDefault(); closeMenu(false); if (e.shiftKey) trigger.focus(); else $('#ask').focus(); }
+  });
+  list.addEventListener('mousedown', function (e) { e.preventDefault(); });
+  list.addEventListener('click', function (e) { var li = e.target.closest('[role="option"]'); if (li) pick(+li.dataset.i); });
+  q.focus();
+  setTimeout(function () { document.addEventListener('mousedown', outside, true); });
+}
+
 /* ---------- Dialogs and toast ---------- */
 var openDialogClose = null;
 function dialog(html, cls, onOpen) {
@@ -1250,8 +1309,8 @@ function toast(text, undo, error) {
   t.addEventListener('mouseleave', resume); t.addEventListener('focusout', resume);
   arm();
 }
-function copyText(text, msg) {
-  (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () { toast(msg); }, function () { toast('Couldn\'t copy. Select the text and copy it with your keyboard.', null, true); });
+function copyText(text, msg, fail) {
+  (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(function () { toast(msg); }, function () { toast(fail || 'Couldn\'t copy. Select the text and copy it with your keyboard.', null, true); });
 }
 function fullScreen(id) {
   var chart = id !== 'months';
@@ -1268,12 +1327,15 @@ function confirmDelete(target, from) {
   var s = target || cur(); var n = outs(s).length;
   var body = s.orig ? 'The question, Fin\'s answer and its ' + n + ' outputs will be removed.' : 'This question and anything Fin has done on it will be removed.';
   dialog('<h2 id="dlg-t">Delete this session?</h2><div id="dlg-d"><p class="dlg-name">' + esc(s.title) + '</p><p>' + body + '</p></div><div class="dialog__foot"><button type="button" class="btn btn--outline" data-x="c">Cancel</button><button type="button" class="btn btn--danger" data-x="d">Delete session</button></div>', '', function (sc, close) {
-    $('[data-x="c"]', sc).onclick = close;
+    $('[data-x="c"]', sc).onclick = function () { close(); };
     $('[data-x="d"]', sc).onclick = function () {
       var idx = SESS.indexOf(s);
       var wasCur = S.cur === s.id && S.screen === 'session';
-      close(true); if (wasCur) go('new'); SESS.splice(idx, 1); render(); if (wasCur) focusFirst('#ask', '[data-act="new"]'); else focusFirst('[data-act="archived"]', '[data-act="new"]');
-      toast('Session deleted', function () { SESS.splice(idx, 0, s); if (S.view === 'list' && wasCur) go('session', s.id); render(); if (wasCur) focusFirst('.head h1', '[data-card][data-id="' + s.id + '"] .card__title', '[data-act="new"]'); else focusFirst('.row[data-id="' + s.id + '"]', '[data-card][data-id="' + s.id + '"] .card__title', '[data-act="new"]'); });
+      var order = visible().map(function (x) { return x.id; }), pos = order.indexOf(s.id), nextId = pos > -1 ? (order[pos + 1] || order[pos - 1]) : null;
+      close(true); if (wasCur) go('new'); SESS.splice(idx, 1); render();
+      if (wasCur) focusFirst('#ask', '[data-act="new"]');
+      else focusFirst(nextId ? '.row[data-id="' + nextId + '"]' : null, nextId ? '[data-card][data-id="' + nextId + '"] .card__title' : null, '[data-act="archived"]', '[data-act="new"]');
+      toast('Session deleted', function () { SESS.splice(idx, 0, s); if (wasCur) go('session', s.id); render(); if (wasCur) focusFirst('.head h1', '[data-card][data-id="' + s.id + '"] .card__title', '[data-act="new"]'); else focusFirst('.row[data-id="' + s.id + '"]', '[data-card][data-id="' + s.id + '"] .card__title', '[data-act="new"]'); });
     };
     $('[data-x="c"]', sc).focus();
   });
@@ -1311,7 +1373,7 @@ function bindBoard() {
   });
 }
 function moveTo(id, lane) {
-  var s = byId(id); if (!s) return;
+  var s = byId(id); if (!s || lane === 'Working' || isWorking(s)) return;
   var changed = s.lane !== lane, prev = s.lane;
   s.lane = lane; renderMain();
   if (changed) toast('Moved to ' + lane, function () { s.lane = prev; renderMain(); focusFirst('[data-card][data-id="' + id + '"] [data-act="move"]'); announce('Moved back to ' + prev); });
@@ -1353,9 +1415,9 @@ document.addEventListener('click', function (e) {
     case 'osel': S.outputSel = id; renderMain(); $('.panel [data-act="oback"]').focus({ preventScroll: true }); break;
     case 'oback': var prev = S.outputSel; S.outputSel = null; renderMain(); $('.panel [data-act="osel"][data-id="' + prev + '"]').focus({ preventScroll: true }); break;
     case 'jump': if (window.matchMedia('(max-width: 1180px)').matches) { S.outputsOpen = false; S.outputSel = null; renderMain(); } var t = $('#out-' + id), sc3 = $('#scroll'); sc3.scrollTo({ top: sc3.scrollTop + t.getBoundingClientRect().top - sc3.getBoundingClientRect().top - 16, behavior: 'smooth' }); t.focus({ preventScroll: true }); t.classList.add('is-flash'); setTimeout(function () { t.classList.remove('is-flash'); }, 1400); break;
-    case 'copylink': copyText(location.origin + sessionUrl(S.cur), 'Link copied'); break;
+    case 'copylink': copyText(location.origin + sessionUrl(S.cur), 'Link copied', 'Couldn\'t copy the link. Copy it from the address bar.'); break;
     case 'more': headMenu(b, cur()); break;
-    case 'attach': menu(b, [{ text: 'Upload a file', icon: ic.file, run: function () { $('#filepick').click(); } }]); break;
+    case 'attach': if (openMenu && openMenu.trigger === b) { closeMenu(true); break; } attachPop(b); break;
     case 'unfile': S.files.splice(+b.dataset.i, 1); renderMain(); $('#ask').focus(); break;
     case 'mic': S.draft = $('#ask').value; S.mic = !S.mic; renderMain(); $('[data-act="mic"]').focus(); announce(S.mic ? 'Listening' : 'Stopped listening'); break;
     case 'send': if (b.getAttribute('aria-disabled') === 'true') { $('#ask').focus(); break; } send(); break;
