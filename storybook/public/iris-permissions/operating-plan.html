@@ -74,7 +74,7 @@ svg { flex-shrink:0; }
 
 /* Company outlook */
 .op-outcomes { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); border-top:1px solid var(--color-border-base); }
-.op-outcome { display:block; padding:16px 20px; border-right:1px solid var(--color-border-base); background:var(--color-bg-white); }
+.op-outcome { display:flex; flex-direction:column; padding:16px 20px; border-right:1px solid var(--color-border-base); background:var(--color-bg-white); }
 .op-outcome:last-child { border-right:0; }
 .op-outcome:hover { background:var(--color-bg-secondary); box-shadow:inset 0 -2px 0 var(--btn-primary-bg); }
 .op-outcome:active { background:var(--color-bg-tertiary); }
@@ -90,9 +90,9 @@ svg { flex-shrink:0; }
 
 /* Planning flow */
 .op-flow-canvas { padding:4px 20px 18px; overflow-x:auto; }
-.op-flow { display:grid; grid-template-columns:repeat(7, minmax(112px, 1fr)); gap:14px; min-width:868px; }
+.op-flow { display:grid; grid-template-columns:repeat(9, minmax(112px, 1fr)); gap:12px; min-width:1104px; }
 .op-step-wrap { position:relative; min-width:0; }
-.op-step-wrap:not(:last-child)::after { content:""; position:absolute; top:62px; right:-14px; width:14px; height:1px; background:var(--color-border-base); }
+.op-step-wrap:not(:last-child)::after { content:""; position:absolute; top:62px; right:-12px; width:12px; height:1px; background:var(--color-border-base); }
 .op-step { width:100%; height:100%; min-height:174px; display:flex; flex-direction:column; align-items:flex-start; padding:12px; border:1px solid var(--color-border-base); border-radius:var(--radius-lg); background:var(--color-bg-white); color:var(--color-text-heading); transition:border-color .2s, background .2s, box-shadow .2s; }
 .op-step--risk { border-color:color-mix(in srgb, var(--op-risk) 22%, var(--color-border-base)); background:color-mix(in srgb, var(--op-risk) 4%, var(--color-bg-white)); }
 .op-step--watch { border-color:color-mix(in srgb, var(--op-watch) 30%, var(--color-border-base)); }
@@ -103,18 +103,23 @@ svg { flex-shrink:0; }
 .op-num { display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; flex-shrink:0; border:1px solid var(--color-border-base); border-radius:50%; background:var(--color-bg-secondary); color:var(--color-text-body-subtle); font-size:11px; font-weight:var(--font-semibold); }
 .op-step--selected .op-num { border-color:var(--btn-primary-bg); background:var(--btn-primary-bg); color:var(--color-bg-white); }
 .op-step__phase { margin-bottom:2px; font-size:10px; line-height:1.4; font-weight:var(--font-medium); letter-spacing:.05em; text-transform:uppercase; color:var(--color-text-body-subtle); }
-.op-step strong { font-size:var(--text-sm); line-height:1.35; font-weight:var(--font-semibold); }
+.op-step strong { min-height:2lh; font-size:var(--text-sm); line-height:1.35; font-weight:var(--font-semibold); }
 .op-step__due { margin-top:auto; padding-top:9px; font-size:11px; line-height:16px; color:var(--color-text-body-subtle); }
-.op-step__status { margin-top:2px; font-size:11px; line-height:16px; font-weight:var(--font-medium); }
+/* Step KPIs: Company outlook tiles at step-card scale; two slots reserved so cards line up */
+.op-step__kpis { width:100%; display:flex; flex-direction:column; gap:8px; margin-top:10px; min-height:132px; }
+.op-step__kpi { display:flex; flex-direction:column; padding-top:8px; border-top:1px solid var(--color-border-base); }
+.op-step__kpi-label, .op-step__kpi-ctx { font-size:11px; line-height:16px; color:var(--color-text-body-subtle); }
+.op-step .op-step__kpi strong { font-size:var(--text-base); line-height:22px; font-weight:var(--font-bold); letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+.op-step__kpi-ctx span { font-weight:var(--font-semibold); }
 .op-step__action { display:flex; align-items:center; justify-content:space-between; gap:4px; width:100%; margin-top:12px; padding-top:10px; border-top:1px solid var(--color-border-base); color:var(--btn-primary-bg); font-size:var(--text-xs); font-weight:var(--font-semibold); }
 .op-step__action svg { width:16px; height:16px; transition:transform .2s; }
 .op-step__action span { white-space:nowrap; }
 .op-step--selected .op-step__action svg { transform:rotate(180deg); }
-.op-loop-note { min-width:868px; display:flex; justify-content:space-between; gap:16px; margin-top:14px; padding-top:10px; border-top:1px dashed var(--color-border-base); font-size:11px; color:var(--color-text-body-subtle); }
+.op-loop-note { min-width:1104px; display:flex; justify-content:space-between; gap:16px; margin-top:14px; padding-top:10px; border-top:1px dashed var(--color-border-base); font-size:11px; color:var(--color-text-body-subtle); }
 
 /* Step panel: plan list + plan detail */
-.op-stage-panel { position:relative; border-top:1px solid var(--btn-primary-bg); border-bottom:1px solid var(--color-border-base); background:var(--color-bg-secondary); scroll-margin-top:16px; }
-.op-stage-panel::before { content:""; position:absolute; top:-8px; left:var(--op-caret-x, 50%); width:14px; height:14px; margin-left:-7px; background:var(--color-bg-secondary); border-top:1px solid var(--btn-primary-bg); border-left:1px solid var(--btn-primary-bg); transform:rotate(45deg); }
+.op-stage-panel { position:relative; border-top:1px solid var(--color-border-base); border-bottom:1px solid var(--color-border-base); background:var(--color-bg-secondary); scroll-margin-top:16px; }
+.op-stage-panel::before { content:""; position:absolute; top:-8px; left:var(--op-caret-x, 50%); width:14px; height:14px; margin-left:-7px; background:var(--color-bg-secondary); border-top:1px solid var(--color-border-base); border-left:1px solid var(--color-border-base); transform:rotate(45deg); }
 .op-flow-canvas--note { padding-top:0; }
 .op-flow-canvas--note .op-loop-note { margin-top:0; border-top:0; padding-top:12px; }
 .op-stage-panel__header { display:flex; align-items:flex-start; justify-content:space-between; gap:20px; padding:16px 20px; }
@@ -143,9 +148,13 @@ svg { flex-shrink:0; }
 .op-plan-row__kpi .op-inline-action, .op-plan-row__kpi .btn-link { margin-top:6px; }
 .op-plan-row__chev { color:var(--btn-primary-bg); display:flex; }
 .op-plan-row__chev svg { width:16px; height:16px; }
-.op-ready { display:grid; grid-template-columns:minmax(70px, 130px) auto; align-items:center; gap:8px; max-width:230px; margin-top:9px; font-size:10px; color:var(--color-text-body-subtle); white-space:nowrap; }
+.op-plan-row__ghost { visibility:hidden; }
+.op-loop-note > span { display:inline-flex; align-items:center; gap:6px; }
+.op-loop-note svg { width:12px; height:12px; }
+.op-flow-head { flex-wrap:wrap; }
+.op-flow-tools { display:flex; align-items:center; justify-content:flex-end; flex-wrap:wrap; gap:16px; }
 
-/* Plan detail (inline and in the drawer) */
+/* Plan detail */
 .op-plan-detail { min-width:0; padding:18px 20px; background:var(--color-bg-white); }
 .op-plan-detail__header { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; margin-bottom:14px; }
 .op-plan-detail__title { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
@@ -159,18 +168,23 @@ svg { flex-shrink:0; }
 .op-section h4, .op-next-step h4 { margin-bottom:8px; font-size:var(--text-xs); font-weight:var(--font-semibold); }
 .op-section__heading { display:flex; justify-content:space-between; margin-bottom:7px; font-size:var(--text-xs); font-weight:var(--font-semibold); }
 .op-section__heading h4 { margin:0; }
+.op-section__heading .dropdown-menu { font-weight:var(--font-normal); }
+.op-kpi-trigger { display:inline-flex; align-items:center; gap:2px; }
+.op-kpi-trigger svg { width:14px; height:14px; }
+.iris-control:has(input:focus-visible) .iris-checkbox { outline:2px solid var(--btn-primary-bg); outline-offset:2px; }
 .op-check-list { margin-top:10px; border:1px solid var(--color-border-base); border-radius:var(--radius-md); overflow:hidden; }
 .op-check { display:grid; grid-template-columns:minmax(0, 1fr) auto minmax(0, 1fr); align-items:center; gap:10px; padding:8px 10px; border-bottom:1px solid var(--color-border-base); font-size:11px; }
 .op-check:last-child { border-bottom:0; }
 .op-check__label { display:flex; align-items:center; gap:6px; }
 .op-check__label .indicator-dot { width:7px; height:7px; border:0; flex-shrink:0; }
 .op-check > span:last-child { text-align:right; color:var(--color-text-body-subtle); overflow-wrap:anywhere; }
-.op-metric-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:8px; }
+.op-metric-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:8px; }
 .op-metric { display:flex; flex-direction:column; padding:10px; border:1px solid var(--color-border-base); border-radius:var(--radius-md); background:var(--color-bg-secondary); min-width:0; }
 .op-metric__label { font-size:10px; color:var(--color-text-body-subtle); }
-.op-metric__value { margin-top:3px; height:31px; display:flex; align-items:center; font-size:var(--text-base); font-weight:var(--font-semibold); font-variant-numeric:tabular-nums; }
+.op-metric__value { margin-top:2px; display:flex; align-items:center; font-size:var(--text-base); font-weight:var(--font-semibold); font-variant-numeric:tabular-nums; }
 .op-metric__input.form-input { margin-top:3px; max-width:180px; background:var(--color-bg-white); font-weight:var(--font-semibold); font-variant-numeric:tabular-nums; }
-.op-metric__msg { margin-top:2px; min-height:36px; font-size:10px; color:var(--color-text-body-subtle); }
+.op-metric__msg { margin-top:2px; font-size:10px; color:var(--color-text-body-subtle); }
+.op-metric--edit .op-metric__msg { min-height:36px; }
 .op-metric__msg.form-feedback-error { margin-top:2px; font-size:var(--text-xs); }
 .op-next-step { display:flex; align-items:flex-start; gap:10px; margin-top:16px; padding:12px; border-radius:var(--radius-md); background:var(--color-bg-secondary); }
 .op-next-step > svg { width:18px; height:18px; color:var(--btn-primary-bg); margin-top:1px; }
@@ -206,25 +220,64 @@ svg { flex-shrink:0; }
 .op-table-wrap { overflow-x:auto; border-top:1px solid var(--color-border-base); }
 .op-table { width:100%; border-collapse:collapse; table-layout:fixed; }
 .op-table th.iris-th { padding:8px 16px; background:var(--color-bg-secondary); border-bottom:1px solid var(--color-border-base); }
-.op-table col.c-plan { width:30%; } .op-table col.c-status { width:22%; } .op-table col.c-kpi { width:15%; } .op-table col.c-ready { width:20%; } .op-table col.c-due { width:13%; }
+.op-table col.c-plan { width:30%; } .op-table col.c-status { width:20%; } .op-table col.c-kpi { width:28%; } .op-table col.c-due { width:22%; }
 .op-table td { padding:12px 16px; border-bottom:1px solid var(--color-border-base); vertical-align:middle; }
 .op-table tbody tr:last-child td { border-bottom:0; }
 .op-table__grp th { padding:10px 16px; text-align:left; font-size:11px; font-weight:var(--font-normal); color:var(--color-text-body-subtle); background:var(--color-bg-secondary); border-bottom:1px solid var(--color-border-base); }
 .op-table__row { cursor:pointer; }
 .op-table__row:hover td { background:var(--color-bg-secondary); }
 .op-table__row:active td { background:var(--color-bg-tertiary); }
-.op-table .op-ready { margin-top:0; }
+.op-kpi-cell > div + div { margin-top:6px; }
 .op-kpi-cell strong { display:block; font-weight:var(--font-semibold); font-variant-numeric:tabular-nums; }
 .op-kpi-cell span, .op-due { font-size:var(--text-xs); color:var(--color-text-body-subtle); }
 .op-rowbtn { color:var(--color-text-heading); }
 .op-rowbtn:hover strong { color:var(--btn-primary-bg); }
 
-/* Drawer, dialog, toasts */
-.op-drawer { width:min(600px, 100vw); }
-.op-drawer .iris-drawer__inner { padding:20px 0 24px; }
-.op-drawer .iris-drawer__header { padding:0 20px; margin-bottom:4px; }
-.op-drawer .iris-drawer__title { font-size:var(--text-xs); font-weight:var(--font-medium); }
-.op-drawer .op-plan-detail { padding-top:8px; }
+/* Calendar view: weeks from Monday, cycle columns, the next decision review coloured by plan health */
+.op-table.op-cal { min-width:1000px; }
+.op-cal col.c-cplan { width:290px; }
+.op-cal .op-kpi-trigger, .op-cal .op-rowbtn strong { white-space:nowrap; }
+.op-cal .op-kpi-trigger { color:var(--color-text-body-subtle); }
+.op-cal .op-kpi-trigger:hover, .op-cal .op-kpi-trigger[aria-expanded="true"] { color:var(--btn-primary-bg); }
+.op-cal th.iris-th.op-cal__cell, .op-cal td.op-cal__cell { padding-left:6px; padding-right:6px; text-align:center; vertical-align:middle; }
+.op-cal .op-cal__now { background:var(--color-bg-secondary); }
+.op-cal .op-cal__start { border-left:1px solid var(--color-border-base); }
+.op-cal th.op-cal__cycle { text-align:left; white-space:normal; }
+.op-cal__sub { display:block; margin-top:2px; color:var(--btn-primary-bg); }
+.op-cal th:first-child, .op-cal td:first-child { position:sticky; left:0; z-index:2; background:var(--color-bg-white); border-right:1px solid var(--color-border-base); }
+.op-cal thead th:first-child { background:var(--color-bg-secondary); }
+.op-cal__plan { display:flex; align-items:center; gap:6px; }
+.op-cal__plan .dropdown, .op-cal__fixed { margin-left:auto; }
+.op-cal__fixed { font-size:var(--text-xs); color:var(--color-text-body-subtle); }
+.op-cal__wait { display:block; margin-top:2px; font-size:11px; font-weight:var(--font-medium); color:var(--color-text-heading); }
+.op-cal__flag, .op-chain__flag { display:flex; align-items:center; gap:4px; margin-top:2px; font-size:11px; font-weight:var(--font-medium); color:var(--op-risk); }
+.op-cal__flag svg, .op-chain__flag svg { width:12px; height:12px; flex-shrink:0; }
+.op-cal .dropdown-menu { max-height:none; }
+.op-cal__in { position:relative; display:flex; flex-direction:column; align-items:center; gap:4px; }
+.op-cal__dots { display:inline-flex; align-items:center; gap:4px; }
+/* Decision order: Iris dots stepper; the current step in brand purple, upcoming steps grey */
+.op-chain { padding:4px 20px 20px; overflow-x:auto; }
+.op-chain__head { display:flex; align-items:baseline; gap:8px; margin-bottom:14px; }
+.op-chain__head h3 { font-size:var(--text-sm); font-weight:var(--font-semibold); }
+.op-chain__head span { font-size:var(--text-xs); color:var(--color-text-body-subtle); }
+.op-chain .stepper-item { flex:0 0 128px; }
+.op-chain .stepper-line { min-width:8px; }
+.op-chain .stepper-dot { background:var(--color-bg-white); border:1px solid var(--color-border-base); }
+.op-chain .stepper-dot::after { background:var(--color-bg-gray); }
+.op-chain .stepper-item.active .stepper-dot { border-color:var(--btn-primary-bg); }
+.op-chain .stepper-item.active .stepper-dot::after { background:var(--btn-primary-bg); }
+.op-chain .stepper-label { font-size:var(--text-sm); color:var(--color-text-heading); }
+.op-chain .stepper-item.active .stepper-label { color:var(--btn-primary-bg); }
+.op-chain__date { margin-top:2px; font-size:var(--text-xs); color:var(--color-text-body-subtle); }
+.op-chain__plans { display:flex; flex-direction:column; align-items:center; gap:3px; margin-top:8px; }
+.op-chain__plan { display:inline-flex; align-items:center; gap:6px; font-size:var(--text-xs); color:var(--color-text-body); }
+.op-chain__plan .indicator-dot { width:7px; height:7px; border:0; }
+.op-chain__flag { justify-content:center; text-align:center; margin-top:6px; }
+.op-chain__wait { margin-top:6px; font-size:11px; font-weight:var(--font-medium); color:var(--color-text-heading); text-align:center; }
+.op-cal .dropdown-menu { min-width:140px; }
+.op-cal .op-cal__up { top:auto; bottom:calc(100% + 4px); margin-top:0; }
+
+/* Dialog, toasts */
 .iris-drawer__close svg, .modal-close svg, .toast-close svg { width:18px; height:18px; display:block; }
 .op-toasts { position:fixed; left:112px; bottom:16px; z-index:300; align-items:flex-start; }
 .toast-icon svg { width:12px; height:12px; }
@@ -232,12 +285,6 @@ svg { flex-shrink:0; }
 
 @media (max-width: 1180px) {
   .op-flow-canvas { padding:4px 12px 16px; }
-  .op-flow { grid-template-columns:repeat(7, minmax(0, 1fr)); gap:6px; min-width:0; }
-  .op-step-wrap:not(:last-child)::after { right:-6px; width:6px; }
-  .op-step { padding:12px 8px; }
-  .op-step__action { gap:2px; }
-  .op-step__action svg { width:14px; height:14px; }
-  .op-loop-note { min-width:0; }
   .op-stage-panel__content { grid-template-columns:minmax(0, 1fr); }
   .op-plan-list { border-right:0; border-bottom:1px solid var(--color-border-base); }
   .op-bottom-grid { grid-template-columns:minmax(0, 1fr); }
@@ -248,9 +295,6 @@ svg { flex-shrink:0; }
   .op-toasts { left:84px; right:16px; }
   .op-outcomes { grid-template-columns:minmax(0, 1fr); }
   .op-outcome { border-right:0; border-bottom:1px solid var(--color-border-base); }
-  .op-flow { grid-template-columns:repeat(7, minmax(112px, 1fr)); gap:14px; min-width:868px; }
-  .op-step-wrap:not(:last-child)::after { right:-14px; width:14px; }
-  .op-loop-note { min-width:868px; }
   .op-stage-panel__text, .op-stage-panel .op-next-step--head { margin-left:0; }
   .op-table { min-width:760px; }
 }
@@ -261,7 +305,6 @@ svg { flex-shrink:0; }
   <nav class="rail" aria-label="Main navigation" id="rail"></nav>
   <main class="main" id="main" tabindex="-1"><div id="view"></div></main>
 </div>
-<div id="drawerHost"></div>
 <div id="toastHost" class="toast-stack op-toasts" role="status" aria-live="polite"></div>
 <script>
 /* Rail icon paths read from dashboard.irisfinance.co. */
@@ -292,107 +335,151 @@ ICONS['Planning'] = ['0 0 20 20', 'M5.75 2a.75.75 0 0 1 .75.75V4h7V2.75a.75.75 0
 'use strict';
 
 /* ---------- Data, copied from Theo's Operating plan prototype ---------- */
-var CYCLE = { year: 'FY2026', name: 'November cycle', week: 'Week 4 of 4', today: 25, review: 30, reviewLabel: 'Monday, Nov 30', next: 'Dec 1' };
+var CYCLE = { year: 'FY2026', name: 'November cycle', week: 'Week 4 of 4', today: new Date(2026, 10, 25), reviewLabel: 'Monday, Nov 30', reviewShort: 'Mon, Nov 30' };
+var AP = 6, VAR = 8;
 
 var STEPS = [
-  { n: 1, area: 'Strategy', name: 'Goals', owner: 'Executive team', due: 3, state: 'done', text: 'Company targets are set, but EBITDA and cash no longer meet the budget.' },
-  { n: 2, area: 'Feasibility', name: 'Top-down model', owner: 'Sales & Marketing', due: 12, state: 'done', text: 'Both commercial plans are approved and ready to flow into operations.' },
-  { n: 3, area: 'Operations', name: 'S&OP', owner: 'Demand planning', due: 19, state: 'late', late: 6, text: 'Operations is the current bottleneck. Inventory is off target and all three plans are still open.' },
-  { n: 4, area: 'Finance', name: 'Financial + cash', owner: 'Finance', due: 24, state: 'late', late: 1, text: 'The forecast reflects operational risk. Both plans need completion before the approval review.' },
-  { n: 5, area: 'Decide', name: 'Approve', owner: 'Executive team', due: 30, state: 'upcoming', text: 'Two of seven plans are approved. The remaining five must be ready for the review.' },
-  { n: 6, area: 'Run', name: 'Monitor actuals', owner: 'Finance', state: 'continuous', label: 'Live', text: 'Actuals are flowing into Iris and can be compared with the operating plan.' },
-  { n: 7, area: 'Run', name: 'Evaluate variance', owner: 'Finance & FP&A', state: 'continuous', label: '4 callouts', text: 'Four variance callouts need review before the next monthly reforecast.' }
+  { n: 1, area: 'Strategy', name: 'Goals', owner: 'Executive team', text: 'Company targets are set, but EBITDA and cash no longer meet the budget.' },
+  { n: 2, area: 'Feasibility', name: 'Top-down model', owner: 'Sales & Marketing' },
+  { n: 3, area: 'Feasibility', name: 'Sales forecast', owner: 'Sales' },
+  { n: 4, area: 'Operations', name: 'S&OP', owner: 'Demand planning' },
+  { n: 5, area: 'Finance', name: 'Financial + cash', owner: 'Finance' },
+  { n: 6, area: 'Decide', name: 'Approve', owner: 'Executive team' },
+  { n: 7, area: 'Run', name: 'Monitor actuals', owner: 'Finance', text: 'Actuals are flowing into Iris and can be compared with the operating plan.' },
+  { n: 8, area: 'Run', name: 'Evaluate variance', owner: 'Finance & FP&A' },
+  { n: 9, area: 'Run', name: 'Report', owner: 'Finance & FP&A' }
 ];
 
+/* KPI tones: a forecast at or above its target is on target. */
+function ge(a, b) { return F[a].v >= F[b].v ? 'good' : 'risk'; }
+function met() { return OUTLOOK.filter(function (k) { return F[k.f].v >= F[k.b].v; }).length; }
+function G() { return 'good'; }
+function growth() { return dlt('fin.rev', 'budget.rev', '+4.1%'); }
+function growthTone() { return ge('fin.rev', 'budget.rev'); }
+/* Sales forecast, derived only: weekly sales = full-year revenue forecast / 52. */
+function weeklySales() { return '$' + (F['fin.rev'].v / 52).toFixed(2) + 'M'; }
+var OUT_KEYS = ['budget.rev', 'budget.ebitda', 'budget.cash', 'fin.rev', 'fin.ebitda', 'cash.ye'];
+function missed() { return OUTLOOK.filter(function (k) { return F[k.f].v < F[k.b].v; }).map(function (k) { return k.label === 'Year-end cash' ? 'year-end cash' : k.label === 'Revenue' ? 'revenue' : k.label; }); }
+
 var PLANS = [
-  { id: 'budget', step: 1, name: 'FY2026 budget', scope: 'Company targets', owner: 'Executive team', updated: 'Updated Nov 3', health: 'risk', ready: 100,
-    metric: ['2 at risk', 'Company targets'], m: function () { return OUTLOOK.filter(function (k) { return F[k.f].v < F[k.b].v; }).length + ' at risk'; }, sign: 'Approved',
+  { id: 'budget', step: 1, name: 'FY2026 budget', scope: 'Company targets', owner: 'Executive team', updated: 'Updated Nov 3', cad: 'Quarterly', ready: 100, sign: 'Approved',
     attention: function () {
-      if (!anyDirty(['budget.rev', 'budget.ebitda', 'budget.cash', 'fin.rev', 'fin.ebitda', 'cash.ye'])) return 'Revenue is ahead of budget, but the current operating plan does not convert that growth into the EBITDA and cash targets.';
-      var miss = OUTLOOK.filter(function (k) { return F[k.f].v < F[k.b].v; }).map(function (k) { return k.label === 'Year-end cash' ? 'year-end cash' : k.label === 'Revenue' ? 'revenue' : k.label; });
+      if (!anyDirty(OUT_KEYS)) return 'Revenue is ahead of budget, but the current operating plan does not convert that growth into the EBITDA and cash targets.';
+      var miss = missed();
       return miss.length ? 'The forecast misses the ' + listJoin(miss) + ' ' + (miss.length === 1 ? 'target' : 'targets') + '.' : '';
     },
     next: function () {
-      if (!anyDirty(['budget.rev', 'budget.ebitda', 'budget.cash', 'fin.rev', 'fin.ebitda', 'cash.ye'])) return 'Keep the revenue goal unchanged. Review margin and working-capital assumptions before resetting any company targets.';
-      return OUTLOOK.some(function (k) { return F[k.f].v < F[k.b].v; }) ? 'Review margin and working-capital assumptions before resetting any company targets.' : 'No action needed.';
+      if (!anyDirty(OUT_KEYS)) return 'Keep the revenue goal unchanged. Review margin and working-capital assumptions before resetting any company targets.';
+      return missed().length ? 'Review margin and working-capital assumptions before resetting any company targets.' : 'No action needed.';
     },
     checks: [['Coverage', 'Complete', 'Required forecast coverage'], ['Inputs', 'All set', 'Planning assumptions'], ['Sign-off', 'Approved', 'Required plan approvals']],
-    nums: [{ l: 'Revenue target', k: 'budget.rev', n: function () { return 'Forecast ' + fmt('fin.rev') + ', ' + dlt('fin.rev', 'budget.rev', '+4.1%'); } }, { l: 'EBITDA target', k: 'budget.ebitda', n: function () { return 'Forecast ' + fmt('fin.ebitda') + ', ' + dlt('fin.ebitda', 'budget.ebitda', '−12.2%'); } }, { l: 'Year-end cash target', k: 'budget.cash', n: function () { return 'Forecast ' + fmt('cash.ye') + ', ' + dlt('cash.ye', 'budget.cash', '−41.7%'); } }],
+    kp: [0],
+    nums: [{ l: 'Targets met', c: function () { return met() + ' of ' + OUTLOOK.length; }, n: 'Company targets', tone: function () { return met() < OUTLOOK.length ? 'risk' : 'good'; } },
+      { l: 'Revenue target', k: 'budget.rev', n: function () { return 'Forecast ' + fmt('fin.rev') + ', ' + growth(); }, d: growth, dl: 'forecast', tone: growthTone },
+      { l: 'EBITDA target', k: 'budget.ebitda', n: function () { return 'Forecast ' + fmt('fin.ebitda') + ', ' + dlt('fin.ebitda', 'budget.ebitda', '−12.2%'); }, d: function () { return dlt('fin.ebitda', 'budget.ebitda', '−12.2%'); }, dl: 'forecast', tone: function () { return ge('fin.ebitda', 'budget.ebitda'); } },
+      { l: 'Year-end cash target', k: 'budget.cash', n: function () { return 'Forecast ' + fmt('cash.ye') + ', ' + dlt('cash.ye', 'budget.cash', '−41.7%'); }, d: function () { return dlt('cash.ye', 'budget.cash', '−41.7%'); }, dl: 'forecast', tone: function () { return ge('cash.ye', 'budget.cash'); } }],
     uses: [], feeds: ['commercial', 'marketing', 'financial', 'cash'] },
-  { id: 'commercial', step: 2, name: 'Commercial plan', scope: '2,000-store launch', sc: function () { return fmt('com.stores') + '-store launch'; }, owner: 'Sales', updated: 'Updated 8 days ago', health: 'good', ready: 100,
-    metric: ['+27.0%', 'Active stores'], sign: 'Approved', approval: true,
+  { id: 'commercial', step: 2, name: 'Commercial plan', scope: '2,000-store launch', sc: function () { return fmt('com.stores') + '-store launch'; }, owner: 'Sales', updated: 'Updated 8 days ago', cad: 'Quarterly', ready: 100,
+    sign: 'Approved', approval: true, attention: function () { return ''; },
     next: 'No action needed. Monitor store activation as the launch moves into demand planning.',
     checks: [['Coverage', 'Complete', 'Required forecast coverage'], ['Inputs', 'All set', 'Planning assumptions'], ['Sign-off', 'Approved', 'Required plan approvals']],
-    nums: [{ l: 'Launch scope', k: 'com.stores', n: 'Stores' }, { l: 'Active stores', t: '+27.0%', n: 'vs budget' }],
+    kp: [1],
+    nums: [{ l: 'Launch scope', k: 'com.stores', n: 'Stores' }, { l: 'Active stores', t: '+27.0%', n: 'vs budget', dl: 'vs budget', tone: G }],
     uses: ['budget'], feeds: ['demand'] },
-  { id: 'marketing', step: 2, name: 'Marketing plan', scope: 'Launch support', owner: 'Marketing', updated: 'Updated 7 days ago', health: 'watch', ready: 100,
-    metric: ['+6.1%', 'Marketing spend'], m: function () { return fmt('mkt.spend'); }, sign: 'Approved', approval: true,
-    attention: function () { if (!dirty('mkt.spend')) return 'Launch support is 6.1% above the marketing budget.'; var x = F['mkt.spend'].v; if (x <= 0) return ''; return 'Launch support is ' + Math.abs(x).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '% ' + (x >= 0 ? 'above' : 'below') + ' the marketing budget.'; },
+  { id: 'marketing', step: 2, name: 'Marketing plan', scope: 'Launch support', owner: 'Marketing', updated: 'Updated 7 days ago', cad: 'Quarterly', ready: 100,
+    sign: 'Approved', approval: true,
+    attention: function () { if (!dirty('mkt.spend')) return 'Launch support is 6.1% above the marketing budget.'; var x = F['mkt.spend'].v; if (x <= 0) return ''; return 'Launch support is ' + Math.abs(x).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '% above the marketing budget.'; },
     next: function () { return 'Confirm that the incremental spend is tied to the ' + fmt('com.stores') + '-store launch and hold the current approved cap.'; },
     checks: [['Coverage', 'Complete', 'Required forecast coverage'], ['Inputs', 'All set', 'Planning assumptions'], ['Sign-off', 'Approved', 'Required plan approvals']],
-    nums: [{ l: 'Spend vs budget', k: 'mkt.spend', n: 'Launch support' }],
+    kp: [0],
+    nums: [{ l: 'Marketing spend', k: 'mkt.spend', n: 'Launch support', dl: 'vs budget', tone: function () { return F['mkt.spend'].v > 0 ? 'watch' : 'good'; } }],
     uses: ['budget'], feeds: ['demand', 'financial'] },
-  { id: 'demand', step: 3, name: 'Demand plan', scope: 'Launch upside', owner: 'Demand planning', updated: 'Updated 6 days ago', health: 'good', ready: 74,
-    metric: ['+5.6%', 'Unit demand'], m: function () { return dirty('dem.fy') ? pctTxt(demPct()) : '+5.6%'; }, sign: 'Waiting on Finance', approval: true, stage: 'In review',
-    attention: function () { if (!dirty('dem.fy')) return 'The demand outlook is healthy, but 28 SKU × channel forecasts and two assumptions are still missing. Finance sign-off is also pending.'; var x = demPct(); return 'Full-year demand is ' + (Math.abs(x) < 0.05 ? 'on budget' : Math.abs(x).toFixed(1) + '% ' + (x > 0 ? 'above' : 'below') + ' budget') + '. 28 SKU × channel forecasts and two assumptions are still missing.'; },
+  { id: 'sales', step: 3, name: 'Sales forecast', scope: 'Weekly sales', owner: 'Sales', cad: 'Weekly',
+    attention: function () { if (F['fin.rev'].v >= F['budget.rev'].v) return ''; return 'The revenue forecast is ' + gapOf('fin.rev', 'budget.rev') + '.'; },
+    checks: [],
+    kp: [1, 2],
+    nums: [{ l: 'Revenue forecast', c: function () { return fmt('fin.rev'); }, n: 'From the Financial plan', d: growth, dl: 'vs budget', tone: growthTone },
+      { l: 'Growth rate', c: growth, n: 'Revenue vs budget', dl: 'vs budget', tone: growthTone },
+      { l: 'Weekly sales', c: weeklySales, n: 'Revenue ÷ 52' }],
+    uses: ['commercial', 'marketing'], feeds: ['demand', 'financial'] },
+  { id: 'demand', step: 4, name: 'Demand plan', scope: 'Launch upside', owner: 'Demand planning', updated: 'Updated 6 days ago', cad: 'Weekly', ready: 74,
+    sign: 'Waiting on Finance', approval: true, stage: 'In review',
+    attention: function () { var x = demPct(); if (x >= 0) return ''; return 'Full-year demand is ' + Math.abs(x).toFixed(1) + '% below budget.'; },
     next: 'Complete the 28 missing forecasts and close the two open assumptions, then request Finance sign-off.',
     checks: [['Coverage', '212 of 240', '28 forecasts missing'], ['Inputs', '10 of 12', '2 assumptions open'], ['Sign-off', '1 of 2', 'Waiting on Finance']],
-    nums: [{ l: 'Full-year demand', k: 'dem.fy', n: function () { return dirty('dem.fy') ? pctTxt(demPct()) + ' vs budget · was 12.67M' : '+5.6% vs budget'; } }, { l: 'Year to date', t: '+3.0%', n: 'vs budget' }, { l: 'Rest of year', t: '+17.9%', n: 'Launch-driven' }, { l: 'Retail sell-through', t: '5.86M', n: '+6.2% vs budget' }],
+    kp: [0],
+    nums: [{ l: 'Full-year demand', k: 'dem.fy', n: function () { return dirty('dem.fy') ? pctTxt(demPct()) + ' vs budget · was 12.67M' : '+5.6% vs budget'; }, d: function () { return dirty('dem.fy') ? pctTxt(demPct()) : '+5.6%'; }, dl: 'vs budget', tone: function () { return demPct() < 0 ? 'risk' : 'good'; } },
+      { l: 'Year to date', t: '+3.0%', n: 'vs budget', dl: 'vs budget', tone: G }, { l: 'Rest of year', t: '+17.9%', n: 'Launch-driven', dl: 'vs budget', tone: G }, { l: 'Retail sell-through', t: '5.86M', n: '+6.2% vs budget', d: '+6.2%', dl: 'vs budget', tone: G }],
     uses: ['commercial', 'marketing'], feeds: ['supply', 'inventory'] },
-  { id: 'supply', step: 3, name: 'Supply plan', scope: 'Current capacity', owner: 'Operations', updated: 'Updated 3 days ago', health: 'good', ready: 68,
-    metric: ['+2.3%', 'Units produced'], m: function () { return fmt('sup.units'); }, sign: 'Pending', approval: true, stage: 'In progress',
-    attention: function () { var x = F['sup.units'].v; return 'Production is ' + (x === 0 ? 'on' : (dirty('sup.units') ? Math.abs(x).toFixed(1) + '% ' : '') + (x > 0 ? 'above' : 'below')) + ' budget, but the plan is only 68% complete and does not yet cover the full launch-upside scenario.'; },
+  { id: 'supply', step: 4, name: 'Supply plan', scope: 'Current capacity', owner: 'Operations', updated: 'Updated 3 days ago', cad: 'Weekly', ready: 68,
+    sign: 'Pending', approval: true, stage: 'In progress',
+    attention: function () { var x = F['sup.units'].v; if (x >= 0) return ''; return 'Units produced are ' + Math.abs(x).toFixed(1) + '% below budget.'; },
     next: 'Validate remaining capacity against the latest demand plan and confirm the unresolved production inputs.',
     checks: [['Coverage', '68%', 'Required forecast coverage'], ['Inputs', 'In progress', 'Planning assumptions'], ['Sign-off', 'Pending', 'Required plan approvals']],
-    nums: [{ l: 'Units produced vs budget', k: 'sup.units', n: 'Current capacity' }],
+    kp: [0],
+    nums: [{ l: 'Units produced', k: 'sup.units', n: 'vs budget', dl: 'vs budget', tone: function () { return F['sup.units'].v < 0 ? 'watch' : 'good'; } }],
     uses: ['demand'], feeds: ['inventory', 'financial'] },
-  { id: 'inventory', step: 3, name: 'Inventory plan', scope: '10-week cover', sc: function () { return fmt('inv.target') + '-week cover'; }, owner: 'Logistics', updated: 'Updated 2 days ago', health: 'risk', ready: 49,
-    metric: ['−27.5%', 'Weeks of cover'], m: function () { return dlt('inv.cover', 'inv.target', '−27.5%'); }, sign: 'Pending', approval: true, stage: 'In progress',
-    attention: function () { if (!dirty('inv.cover') && !dirty('inv.target')) return 'Projected cover is 27.5% below the 10-week target while launch demand is increasing. This is the earliest operational risk in the plan.'; var x = (F['inv.cover'].v - F['inv.target'].v) / F['inv.target'].v * 100; if (x >= 0) return ''; return 'Projected cover is ' + Math.abs(x).toFixed(1) + '% ' + (x < 0 ? 'below' : 'above') + ' the ' + fmt('inv.target') + '-week target' + (x < 0 ? ' while launch demand is increasing. This is the earliest operational risk in the plan.' : '.'); },
+  { id: 'inventory', step: 4, name: 'Inventory plan', scope: '10-week cover', sc: function () { return fmt('inv.target') + '-week cover'; }, owner: 'Logistics', updated: 'Updated 2 days ago', cad: 'Weekly', ready: 49,
+    sign: 'Pending', approval: true, stage: 'In progress',
+    attention: function () { if (!dirty('inv.cover') && !dirty('inv.target')) return 'Projected cover is 27.5% below the 10-week target while launch demand is increasing. This is the earliest operational risk in the plan.'; var x = (F['inv.cover'].v - F['inv.target'].v) / F['inv.target'].v * 100; if (x >= 0) return ''; return 'Projected cover is ' + Math.abs(x).toFixed(1) + '% below the ' + fmt('inv.target') + '-week target while launch demand is increasing. This is the earliest operational risk in the plan.'; },
     next: 'Review the reorder queue, prioritize launch SKUs below safety stock, and confirm expedited receipts before approval.',
     checks: [['Coverage', 'Partial', 'Launch SKUs still open'], ['Receipts', 'Unconfirmed', 'Expedites need review'], ['Sign-off', 'Pending', 'Logistics approval']],
-    nums: [{ l: 'Projected cover', k: 'inv.cover', n: 'Weeks' }, { l: 'Target cover', k: 'inv.target', n: 'Weeks' }, { l: 'Variance', c: function () { return dlt('inv.cover', 'inv.target', '−27.5%'); }, n: 'vs target' }],
+    kp: [0],
+    nums: [{ l: 'Projected cover', tl: 'Weeks of cover', k: 'inv.cover', n: 'Weeks', d: function () { return dlt('inv.cover', 'inv.target', '−27.5%'); }, dl: 'vs target', tone: function () { return ge('inv.cover', 'inv.target'); } },
+      { l: 'Target cover', k: 'inv.target', n: 'Weeks' },
+      { l: 'Variance', c: function () { return dlt('inv.cover', 'inv.target', '−27.5%'); }, n: 'vs target', dl: 'vs target', tone: function () { return ge('inv.cover', 'inv.target'); } }],
     uses: ['demand', 'supply'], feeds: ['financial', 'cash'] },
-  { id: 'financial', step: 4, name: 'Financial plan', scope: '10+2 forecast', owner: 'Finance', updated: 'Updated 1 day ago', health: 'risk', ready: 71,
-    metric: ['−12.2%', 'EBITDA'], m: function () { return dlt('fin.ebitda', 'budget.ebitda', '−12.2%'); }, sign: 'Pending', approval: true, stage: 'In progress',
-    attention: function () { if (!dirty('fin.rev') && !dirty('fin.ebitda') && !dirty('budget.rev') && !dirty('budget.ebitda')) return 'Revenue is $2.0M ahead, but EBITDA is $0.59M below budget. Higher launch spend and incomplete operational assumptions are pressuring margin.'; if (F['fin.rev'].v >= F['budget.rev'].v && F['fin.ebitda'].v >= F['budget.ebitda'].v) return ''; return 'Revenue is ' + gap('fin.rev', 'budget.rev') + ' and EBITDA is ' + gapOf('fin.ebitda', 'budget.ebitda') + '.'; },
+  { id: 'financial', step: 5, name: 'Financial plan', scope: '10+2 forecast', owner: 'Finance', updated: 'Updated 1 day ago', cad: 'Monthly', ready: 71,
+    sign: 'Pending', approval: true, stage: 'In progress',
+    attention: function () { if (F['fin.rev'].v >= F['budget.rev'].v && F['fin.ebitda'].v >= F['budget.ebitda'].v) return ''; if (!anyDirty(['fin.rev', 'fin.ebitda', 'budget.rev', 'budget.ebitda'])) return 'Revenue is $2.0M ahead, but EBITDA is $0.59M below budget.'; return 'Revenue is ' + gap('fin.rev', 'budget.rev') + ' and EBITDA is ' + gapOf('fin.ebitda', 'budget.ebitda') + '.'; },
     next: 'Finish the forecast after S&OP inputs are complete, then isolate launch spend and margin bridges in Plan vs Actual.',
     checks: [['Coverage', '71%', 'Required forecast coverage'], ['Inputs', 'In progress', 'Planning assumptions'], ['Sign-off', 'Pending', 'Required plan approvals']],
-    nums: [{ l: 'Revenue', k: 'fin.rev', n: function () { return dlt('fin.rev', 'budget.rev', '+4.1%') + ' vs ' + fmt('budget.rev') + ' budget'; } }, { l: 'EBITDA', k: 'fin.ebitda', n: function () { var g = gap('fin.ebitda', 'budget.ebitda', '$0.59M short'); return (g === 'on budget' ? 'On' : g + ' of') + ' ' + fmt('budget.ebitda') + ' budget'; } }],
-    uses: ['marketing', 'supply', 'inventory'], feeds: ['cash'] },
-  { id: 'cash', step: 4, name: 'Cash plan', scope: 'Base case', owner: 'Treasury', updated: 'Updated 1 day ago', health: 'risk', ready: 40,
-    metric: ['−41.7%', 'Cash balance'], m: function () { return dlt('cash.ye', 'budget.cash', '−41.7%'); }, sign: 'Pending', approval: true, stage: 'In progress',
-    attention: function () { if (!dirty('cash.ye') && !dirty('budget.cash')) return 'Year-end cash is $1.50M below budget. The cash plan is only 40% complete and still depends on open inventory and financial assumptions.'; if (F['cash.ye'].v >= F['budget.cash'].v) return ''; return 'Year-end cash is ' + gapOf('cash.ye', 'budget.cash') + '. The cash plan is only 40% complete and still depends on open inventory and financial assumptions.'; },
+    kp: [1],
+    nums: [{ l: 'Revenue', k: 'fin.rev', n: function () { return growth() + ' vs ' + fmt('budget.rev') + ' budget'; }, d: growth, dl: 'vs budget', tone: growthTone },
+      { l: 'EBITDA', k: 'fin.ebitda', n: function () { var g = gap('fin.ebitda', 'budget.ebitda', '$0.59M short'); return (g === 'on budget' ? 'On' : g + ' of') + ' ' + fmt('budget.ebitda') + ' budget'; }, d: function () { return dlt('fin.ebitda', 'budget.ebitda', '−12.2%'); }, dl: 'vs budget', tone: function () { return ge('fin.ebitda', 'budget.ebitda'); } }],
+    uses: ['marketing', 'supply', 'inventory'], feeds: ['cash', 'sales'] },
+  { id: 'cash', step: 5, name: 'Cash plan', scope: 'Base case', owner: 'Treasury', updated: 'Updated 1 day ago', cad: 'Weekly', ready: 40,
+    sign: 'Pending', approval: true, stage: 'In progress',
+    attention: function () { if (F['cash.ye'].v >= F['budget.cash'].v) return ''; if (!anyDirty(['cash.ye', 'budget.cash'])) return 'Year-end cash is $1.50M below budget.'; return 'Year-end cash is ' + gapOf('cash.ye', 'budget.cash') + '.'; },
     next: 'Confirm inventory payment timing and receivable collections, then rerun the base case before the approval meeting.',
     checks: [['Coverage', '40%', 'Required forecast coverage'], ['Inputs', 'In progress', 'Planning assumptions'], ['Sign-off', 'Pending', 'Required plan approvals']],
-    nums: [{ l: 'Year-end cash', k: 'cash.ye', n: function () { return fmt('budget.cash') + ' budget'; } }, { l: 'Gap to budget', c: function () { return gap('cash.ye', 'budget.cash', '$1.50M short'); }, n: function () { return dlt('cash.ye', 'budget.cash', '−41.7%'); } }],
+    kp: [0],
+    nums: [{ l: 'Year-end cash', k: 'cash.ye', n: function () { return fmt('budget.cash') + ' budget'; }, d: function () { return dlt('cash.ye', 'budget.cash', '−41.7%'); }, dl: 'vs budget', tone: function () { return ge('cash.ye', 'budget.cash'); } },
+      { l: 'Gap to budget', c: function () { return gap('cash.ye', 'budget.cash', '$1.50M short'); }, n: function () { return dlt('cash.ye', 'budget.cash', '−41.7%'); }, tone: function () { return ge('cash.ye', 'budget.cash'); } }],
     uses: ['inventory', 'financial'], feeds: [] },
-  { id: 'actuals', step: 6, name: 'P&L actuals', scope: 'Live performance', owner: 'Finance', updated: 'Live', health: 'good', ready: 100,
-    metric: ['Live', 'Actuals'], sign: 'Approved',
+  { id: 'actuals', step: 7, name: 'P&L actuals', scope: 'Live performance', owner: 'Finance', updated: 'Live', cad: 'Weekly', ready: 100, sign: 'Approved',
     next: 'Use Plan vs Actual to investigate deviations as they emerge during the month.',
     checks: [['Coverage', 'Complete', 'Required forecast coverage'], ['Inputs', 'All set', 'Planning assumptions'], ['Sign-off', 'Approved', 'Required plan approvals']],
+    kp: [0, 1],
     nums: [{ l: 'Actuals', t: '10 months', n: 'FY2026' }, { l: 'Forecast', t: '2 months', n: 'Remaining' }, { l: 'Data status', t: 'Live', n: 'Connected' }],
     uses: [], feeds: ['variance'] },
-  { id: 'variance', step: 7, name: 'Variance report', scope: 'November callouts', owner: 'Finance & FP&A', updated: 'Updated today', health: 'watch', ready: 100,
-    metric: ['4 open', 'Variance review'], m: function () { return callouts().length + ' open'; }, sign: 'Not needed',
-    attention: function () { var c = callouts(); if (!anyDirty(CALLOUT_KEYS)) return 'Four callouts span marketing spend, inventory cover, EBITDA, and year-end cash.'; if (!c.length) return 'No callouts are open.'; return ['One callout covers', 'Two callouts span', 'Three callouts span', 'Four callouts span'][c.length - 1] + ' ' + listJoin(c.map(function (x) { return x[1]; })) + '.'; },
+  { id: 'variance', step: 8, name: 'Variance report', scope: 'November callouts', owner: 'Finance & FP&A', updated: 'Updated today', cad: 'Monthly', ready: 100, sign: 'Not needed',
+    attention: function () { var c = callouts(); if (!anyDirty(CALLOUT_KEYS)) return 'Four callouts span marketing spend, inventory cover, EBITDA, and year-end cash.'; if (!c.length) return ''; return ['One callout covers', 'Two callouts span', 'Three callouts span', 'Four callouts span'][c.length - 1] + ' ' + listJoin(c.map(function (x) { return x[1]; })) + '.'; },
     checksFn: function () { var c = callouts(), n = function (a) { var k = c.filter(function (x) { return x[0] === a; }).length; return k ? k + (k === 1 ? ' callout' : ' callouts') : 'None'; }; return [['Commercial', n('Commercial'), 'Marketing spend'], ['Operations', n('Operations'), 'Weeks of cover'], ['Finance', n('Finance'), 'EBITDA and cash']]; },
     next: function () { return callouts().length ? 'Review the callouts and reforecast from the top-down model. Reset goals only if a variance breaks the company targets.' : 'No action needed.'; },
     checks: [['Commercial', '1 callout', 'Marketing spend'], ['Operations', '1 callout', 'Weeks of cover'], ['Finance', '2 callouts', 'EBITDA and cash']],
-    nums: [{ l: 'Open callouts', c: function () { return String(callouts().length); }, n: 'Need review' }, { l: 'Next cycle', t: 'Dec 1', n: 'Monthly reforecast' }, { l: 'Return to', t: 'Step 2', n: 'Top-down model' }],
-    uses: ['actuals'], feeds: ['commercial', 'marketing'] }
+    kp: [0],
+    nums: [{ l: 'Open callouts', c: function () { return String(callouts().length); }, n: 'Need review', tone: function () { return callouts().length ? 'watch' : 'good'; } },
+      { l: 'Next reforecast', c: function () { return dTxt(nextOf(byId('commercial'))); }, n: 'Top-down model review' },
+      { l: 'Return to', t: 'Step 2', n: 'Top-down model' }],
+    uses: ['actuals'], feeds: ['commercial', 'marketing'] },
+  { id: 'report', step: 9, name: 'Board report', scope: 'Variance analysis', owner: 'Finance & FP&A', cad: 'Monthly',
+    attention: function () { var miss = missed(); return miss.length ? 'The forecast misses the ' + listJoin(miss) + ' ' + (miss.length === 1 ? 'target' : 'targets') + '.' : ''; },
+    next: function () { var n = callouts().length; return n ? 'Include the ' + NUMW[n].toLowerCase() + ' variance ' + (n === 1 ? 'callout' : 'callouts') + ' in the board report.' : ''; },
+    checks: [],
+    kp: [1, 2],
+    nums: [{ l: 'Revenue', c: growth, n: 'vs budget', dl: 'vs budget', tone: growthTone },
+      { l: 'EBITDA', c: function () { return dlt('fin.ebitda', 'budget.ebitda', '−12.2%'); }, n: 'vs budget', dl: 'vs budget', tone: function () { return ge('fin.ebitda', 'budget.ebitda'); } },
+      { l: 'Year-end cash', c: function () { return dlt('cash.ye', 'budget.cash', '−41.7%'); }, n: 'vs budget', dl: 'vs budget', tone: function () { return ge('cash.ye', 'budget.cash'); } },
+      { l: 'Callouts', c: function () { return String(callouts().length); }, n: 'Variance analysis', tone: function () { return callouts().length ? 'watch' : 'good'; } }],
+    uses: ['variance', 'financial', 'cash'], feeds: ['budget'] }
 ];
 PLANS.forEach(function (p) {
   p.uses.forEach(function (u) { var q = byIdRaw(u); if (q.feeds.indexOf(p.id) < 0) q.feeds.push(p.id); });
   p.feeds.forEach(function (f) { var q = byIdRaw(f); if (q.uses.indexOf(p.id) < 0) q.uses.push(p.id); });
 });
 function byIdRaw(id) { return PLANS.filter(function (q) { return q.id === id; })[0]; }
-Object.defineProperty(STEPS[6], 'label', { get: function () { var n = callouts().length; return n + (n === 1 ? ' callout' : ' callouts'); } });
-var APPROVAL = {
-  attention: 'Five plans are not approved, led by three late S&OP plans and two open Finance plans.',
-  next: 'Clear the S&OP bottleneck first, then complete Finance and Cash before the November 30 review.',
-  order: ['inventory', 'demand', 'supply', 'financial', 'cash']
-};
+var APPROVAL = { order: ['inventory', 'demand', 'supply', 'financial', 'cash'] };
 var OUTLOOK = [
   { label: 'Revenue', f: 'fin.rev', b: 'budget.rev', delta: '+4.1%', gap: '$2.0M ahead', plan: 'financial' },
   { label: 'EBITDA', f: 'fin.ebitda', b: 'budget.ebitda', delta: '−12.2%', gap: '$0.59M short', plan: 'financial' },
@@ -407,8 +494,49 @@ var F = {
 };
 var ORIG = {}; Object.keys(F).forEach(function (k) { ORIG[k] = F[k].v; });
 
+/* ---------- Review cadence ---------- */
+var CADS = ['Daily', 'Weekly', 'Biweekly', 'Monthly', 'Quarterly'];
+var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+var CAL_WEEKS = 8, WEEK0 = new Date(2026, 10, 23);
+function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
+function dTxt(d) { return MON[d.getMonth()] + ' ' + d.getDate(); }
+function same(a, b) { return a.getTime() === b.getTime(); }
+var CAL_END = addDays(WEEK0, CAL_WEEKS * 7), FIRST_REVIEW = new Date(2026, 11, 1);
+function firstTue(y, m) { var d = new Date(y, m, 1); while (d.getDay() !== 2) d.setDate(d.getDate() + 1); return d; }
+/* Monthly cycle (our proposal, S&OP order): week 1 demand, week 2 supply, week 3 financial + cash, sign-off on the Monday after week 4.
+   The November sign-off is Theo's Mon, Nov 30, so the December cycle starts that week. */
+var CYCLE_W1 = new Date(2026, 11, 1), CYCLE_DAYS = 28;
+var ROLE = { sales: 0, demand: 0, supply: 1, inventory: 1, financial: 2, cash: 2 };
+var CYCLES = [['November cycle', new Date(2026, 10, 2)], ['December cycle', new Date(2026, 10, 30)], ['January cycle', new Date(2026, 11, 28)]];
+function cycleDates(role) { var out = [], d; for (var k = 0; (d = addDays(CYCLE_W1, k * CYCLE_DAYS + role * 7)) < CAL_END; k++) out.push(d); return out; }
+function signOffs() { var out = [], d; for (var k = 0; (d = addDays(CYCLE_W1, k * CYCLE_DAYS - 1)) < CAL_END; k++) out.push(d); return out; }
+/* A decision review: every monthly or quarterly review, or the plan's week in the cycle. Other reviews are routine. */
+function roleOf(p) { return S.week[p.id] != null ? S.week[p.id] : ROLE[p.id]; }
+/* The cycle week a plan is decided in; quarterly plans are decided on the quarter, not in a cycle week. */
+function weekOf(p) { var r = roleOf(p); return r == null || cadOf(p) === 'Quarterly' ? null : r; }
+function isKey(p, d) { var r = roleOf(p); return ['Monthly', 'Quarterly'].indexOf(cadOf(p)) >= 0 || (r != null && cycleDates(r).some(function (c) { return same(c, d); })); }
+/* Review dates after today: weekdays, Tuesdays from Dec 1, the plan's cycle week, or the first Tuesday of the month or quarter. */
+function reviews(cad, p) {
+  var out = [], d, m, r = p ? roleOf(p) : null;
+  if (cad === 'Daily') { for (d = addDays(CYCLE.today, 1); d < CAL_END; d = addDays(d, 1)) if (d.getDay() % 6) out.push(d); }
+  else if (cad === 'Weekly' || cad === 'Biweekly') { for (d = cad === 'Weekly' || r == null ? FIRST_REVIEW : addDays(CYCLE_W1, r * 7); d < CAL_END; d = addDays(d, cad === 'Weekly' ? 7 : 14)) out.push(d); }
+  else if (cad === 'Monthly') out = cycleDates(r != null ? r : 0);
+  else for (m = cad === 'Monthly' ? 11 : 12; ; m += cad === 'Monthly' ? 1 : 3) { d = firstTue(2026, m); out.push(d); if (d >= CAL_END) break; }
+  return out;
+}
+function cadOf(p) { return S.cad[p.id] || p.cad; }
+function nextOf(p) { return reviews(cadOf(p), p)[0]; }
+function cadLine(p) { return 'Reviewed ' + cadOf(p).toLowerCase() + ' · next ' + dTxt(nextOf(p)); }
+function stepCad(st) {
+  if (st.n === AP) return 'Reviewed monthly · next ' + dTxt(signOffs()[0]);
+  var ps = stepPlans(st.n); if (!ps.length) return '';
+  var c = ps.map(cadOf).sort(function (a, b) { return CADS.indexOf(a) - CADS.indexOf(b); })[0];
+  var nx = ps.map(nextOf).sort(function (a, b) { return a - b; })[0];
+  return 'Reviewed ' + c.toLowerCase() + ' · next ' + dTxt(nx);
+}
+
 /* ---------- State ---------- */
-var S = { edit: null, draft: {}, errors: {}, requested: {}, changed: {}, saved: {} };
+var S = { week: {}, edit: null, draft: {}, errors: {}, requested: {}, changed: {}, saved: {}, cad: {}, kpi: {}, view: 'flow', menu: null };
 
 /* ---------- Numbers ---------- */
 function fmtV(k, v) {
@@ -449,6 +577,7 @@ function checkNum(k, s) {
   if (v < r[0] || v > r[1]) return { err: 'Enter a number from ' + fmtV(k, r[0]) + ' to ' + fmtV(k, r[1]) };
   return { v: v };
 }
+function val(x) { return typeof x === 'function' ? x() : x; }
 function noteOf(n) { if (typeof n.n === 'function') return n.n(); return n.k && dirty(n.k) ? n.n + ' · was ' + fmtV(n.k, ORIG[n.k]) : n.n; }
 function valOf(n) { return n.k ? fmt(n.k) : (n.c ? n.c() : n.t); }
 /* Demand budget implied by Theo's 12.67M at +5.6%. */
@@ -463,19 +592,30 @@ function callouts() {
   return c;
 }
 function anyDirty(ks) { return ks.some(dirty); }
-function healthOf(p) {
-  var below = function (a, b) { return F[a].v < F[b].v; };
-  switch (p.id) {
-    case 'budget': return anyDirty(['budget.rev', 'budget.ebitda', 'budget.cash', 'fin.rev', 'fin.ebitda', 'cash.ye']) ? (OUTLOOK.some(function (k) { return below(k.f, k.b); }) ? 'risk' : 'good') : p.health;
-    case 'financial': return anyDirty(['fin.rev', 'fin.ebitda', 'budget.rev', 'budget.ebitda']) ? (below('fin.ebitda', 'budget.ebitda') || below('fin.rev', 'budget.rev') ? 'risk' : 'good') : p.health;
-    case 'cash': return anyDirty(['cash.ye', 'budget.cash']) ? (below('cash.ye', 'budget.cash') ? 'risk' : 'good') : p.health;
-    case 'inventory': return anyDirty(['inv.cover', 'inv.target']) ? (below('inv.cover', 'inv.target') ? 'risk' : 'good') : p.health;
-    case 'variance': return anyDirty(CALLOUT_KEYS) ? (callouts().length ? 'watch' : 'good') : p.health;
-    case 'marketing': return dirty('mkt.spend') ? (F['mkt.spend'].v > 0 ? 'watch' : 'good') : p.health;
-    case 'demand': return dirty('dem.fy') ? (demPct() < 0 ? 'risk' : 'good') : p.health;
-    case 'supply': return dirty('sup.units') ? (F['sup.units'].v < 0 ? 'watch' : 'good') : p.health;
-  }
-  return p.health;
+/* ---------- KPIs ---------- */
+function tone(n) { return n.tone ? n.tone() : ''; }
+var RANK = { risk: 0, watch: 1 };
+function worse(a, b) { return (RANK[a] != null ? RANK[a] : 2) <= (RANK[b] != null ? RANK[b] : 2) ? a : b; }
+/* Plan health is the worst of its KPIs against target. */
+function healthOf(p) { return p.nums.reduce(function (w, n) { var t = tone(n); return t ? worse(t, w) : w; }, 'good'); }
+function hasTargets(p) { return p.nums.some(function (n) { return n.tone; }); }
+function selOf(p) { return S.kpi[p.id] || p.kp; }
+function kpis(p) { return selOf(p).map(function (i) { return p.nums[i]; }); }
+function byTone(a) { return a.map(function (n, i) { return [n, i]; }).sort(function (x, y) { var r = function (n) { var t = tone(n); return RANK[t] != null ? RANK[t] : 2; }; return r(x[0]) - r(y[0]) || x[1] - y[1]; }).map(function (x) { return x[0]; }); }
+function worstKpi(p) { return byTone(p.nums.filter(function (n) { return n.tone; }))[0] || kpis(p)[0]; }
+function kName(n) { return n.tl || n.l; }
+/* Value with its target delta, as in the Company outlook tiles. */
+function kValHtml(n) { var t = tone(n), d = n.d ? val(n.d) : ''; return d ? esc(valOf(n)) + ' <span class="op-tone--' + t + '">' + esc(d) + '</span>' : '<span' + (t ? ' class="op-tone--' + t + '"' : '') + '>' + esc(valOf(n)) + '</span>'; }
+function kpiShort(n) { var d = n.d ? val(n.d) : ''; return kName(n) + ' ' + valOf(n) + (d ? ', ' + d : '') + (n.dl && (d || n.dl !== 'forecast') ? ' ' + n.dl : ''); }
+function kpiTile(n) {
+  var t = tone(n), d = n.d ? val(n.d) : '';
+  return '<span class="op-step__kpi"><span class="op-step__kpi-label">' + esc(kName(n)) + '</span><strong' + (t && !d ? ' class="op-tone--' + t + '"' : '') + '>' + esc(valOf(n)) + '</strong>' +
+    '<span class="op-step__kpi-ctx">' + (d ? '<span class="op-tone--' + t + '">' + esc(d) + '</span> ' : '') + esc(n.dl || '') + (d || n.dl ? '' : '&nbsp;') + '</span></span>';
+}
+function stepKpis(st) {
+  if (st.n === AP) return [{ l: 'Approved', c: function () { return approvedCount() + ' of ' + reviewTotal(); }, dl: 'Plans in review', tone: function () { return approvedCount() === reviewTotal() ? 'good' : 'watch'; } }];
+  var all = []; stepPlans(st.n).forEach(function (p) { all = all.concat(kpis(p)); });
+  return all.length > 2 ? byTone(all).slice(0, 2) : all;
 }
 function listJoin(a) { return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
 function editable(p) { return p.nums.some(function (n) { return n.k; }); }
@@ -487,10 +627,8 @@ function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&
 function byId(id) { return PLANS.filter(function (p) { return p.id === id; })[0]; }
 function step(n) { return STEPS[n - 1]; }
 function stepPlans(n) { return PLANS.filter(function (p) { return p.step === n; }); }
-function lateTxt(n) { return n + (n === 1 ? ' day late' : ' days late'); }
 var HEALTH = { good: 'On track', watch: 'Watch', risk: 'At risk' };
 var BADGE = { good: 'badge-green', watch: 'badge-yellow', risk: 'badge-red' };
-var BAR = { good: 'progress-bar-green', watch: 'progress-bar-yellow', risk: 'progress-bar-red' };
 var DOT = { good: 'indicator-dot-green', watch: 'indicator-dot-yellow', risk: 'indicator-dot-red' };
 var ALERT = { good: 'alert-success', watch: 'alert-warning', risk: 'alert-danger' };
 function svg(d, evenodd) { return '<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path' + (evenodd ? ' fill-rule="evenodd" clip-rule="evenodd"' : '') + ' d="' + d + '"/></svg>'; }
@@ -520,99 +658,66 @@ function signOf(p) {
   if (S.saved[p.id] && p.sign === 'Approved') return { text: 'Reopened' };
   return { text: p.sign };
 }
-function reopened(p) { return p.approval && S.saved[p.id] && p.sign === 'Approved' && signOf(p).text !== 'Approved'; }
+/* Pills carry the stage only; their colour is KPI health. */
 function statusText(p) {
   if (!p.approval) return HEALTH[healthOf(p)];
-  var sg = signOf(p).text, st = step(p.step);
+  var sg = signOf(p).text;
   if (sg === 'Approved') return 'Approved';
-  var t = sg === 'Requested' ? 'Sign-off requested' : sg === 'Reopened' ? 'Reopened' : (p.stage || sg);
-  return st.state === 'late' && !reopened(p) ? t + ' · ' + st.late + 'd late' : t;
+  return sg === 'Requested' ? 'Sign-off requested' : sg === 'Reopened' ? 'Reopened' : (p.stage || sg);
 }
 function statusPill(p) { return pill(healthOf(p), statusText(p)); }
-/* One due date per step everywhere: a reopened plan moves its step to the review date. */
-function stepDue(st) { if (!st.due) return st.n === 7 ? 'Monthly · next ' + CYCLE.next : 'Continuous'; return 'Nov ' + (stepPlans(st.n).some(reopened) ? CYCLE.review : st.due); }
-function stepDueTxt(st) { return st.due ? 'Due ' + stepDue(st) : stepDue(st); }
-function dueOf(p) { return reopened(p) ? 'Nov ' + CYCLE.review : stepDue(step(p.step)); }
-/* Key number tone follows the number itself, not the whole plan. */
-function kpiTone(p) {
-  if (p.id === 'financial') return F['fin.ebitda'].v >= F['budget.ebitda'].v ? 'good' : 'risk';
-  return healthOf(p);
-}
-function kpiVal(p) { return p.m ? p.m() : p.metric[0]; }
 function scopeOf(p) { return p.sc ? p.sc() : p.scope; }
-function readiness(p) { return '<div class="op-ready"><div class="progress progress-sm" aria-hidden="true"><div class="progress-bar ' + BAR[healthOf(p)] + '" style="width:' + p.ready + '%"></div></div><span>' + p.ready + '% ready</span></div>'; }
 function srcNames(id) { return Object.keys(S.changed[id] || {}).map(function (s) { return byId(s).name; }); }
 function changedTag(p) { var n = srcNames(p.id); return n.length ? '<span class="badge badge-indigo" title="Input changed: ' + esc(listJoin(n)) + '">Input changed</span>' : ''; }
 function cloneChanged() { var o = {}; Object.keys(S.changed).forEach(function (k) { o[k] = Object.assign({}, S.changed[k]); }); return o; }
 function canRequest(sg) { return sg.text === 'Pending' || sg.text === 'Reopened'; }
 function reviewTotal() { return PLANS.filter(function (p) { return p.approval; }).length; }
 function approvedCount() { return PLANS.filter(function (p) { return p.approval && signOf(p).text === 'Approved'; }).length; }
-function missingList(p) {
-  if (signOf(p).text === 'Approved') return S.changed[p.id] ? ['Check new inputs'] : [];
-  var m = p.checks.filter(function (c) { return c[0] !== 'Sign-off' && ['Complete', 'All set', 'Approved'].indexOf(c[1]) < 0; })
-    .map(function (c) { return /^(Required|Planning)/.test(c[2]) ? c[0] + ': ' + c[1].toLowerCase() : c[2]; });
-  if (S.saved[p.id] && !m.length) m.push('New numbers to sign off');
-  return m;
-}
-function stillNeeded(p) {
-  var m = missingList(p), sg = signOf(p).text;
-  if (m.length) return m.join(' · ');
-  return sg === 'Approved' ? '' : sg === 'Requested' ? 'Sign-off requested' : 'Ready for sign-off';
-}
 function openPlans() {
   var ids = APPROVAL.order.concat(PLANS.filter(function (p) { return p.approval && APPROVAL.order.indexOf(p.id) < 0; }).map(function (p) { return p.id; }));
   return ids.map(byId).filter(function (p) { return signOf(p).text !== 'Approved'; });
 }
+function offPlans() { var r = PLANS.filter(function (p) { return healthOf(p) === 'risk'; }); return r.concat(PLANS.filter(function (p) { return healthOf(p) === 'watch'; })); }
 function stepHealth(st) {
-  if (st.n === 5) return approvedCount() === reviewTotal() ? 'good' : 'watch';
-  var ps = stepPlans(st.n);
-  if (ps.length && ps.every(function (p) { return p.approval && signOf(p).text === 'Approved'; })) return 'good';
-  var w = 'good';
-  ps.forEach(function (p) { var h = healthOf(p); if (h === 'risk') w = 'risk'; else if (h === 'watch' && w !== 'risk') w = 'watch'; });
-  return w;
+  if (st.n === AP) return approvedCount() === reviewTotal() ? 'good' : 'watch';
+  return stepPlans(st.n).reduce(function (w, p) { return worse(healthOf(p), w); }, 'good');
 }
 function stepStatus(st) {
-  if (st.n === 1) { var m = byId('budget').m(); return m === '0 at risk' ? HEALTH.good : m; }
-  if (st.state === 'done') { var r = stepPlans(st.n).filter(reopened).length; return r ? r + ' reopened' : 'Done'; }
-  if (st.state === 'late') return lateTxt(st.late);
-  if (st.state === 'continuous') return st.label;
-  var d = st.due - CYCLE.today; return d > 0 ? 'In ' + d + (d === 1 ? ' day' : ' days') : 'Today';
+  if (st.n === AP) return approvedCount() + ' of ' + reviewTotal() + ' approved';
+  if (st.n === 1) { var m = OUTLOOK.length - met(); return m ? m + ' off target' : 'On target'; }
+  if (st.n === 7) return 'Live';
+  if (st.n === VAR) { var c = callouts().length; return c + (c === 1 ? ' callout' : ' callouts'); }
+  var ps = stepPlans(st.n), r = ps.filter(function (p) { return healthOf(p) === 'risk'; }).length, w = ps.filter(function (p) { return healthOf(p) === 'watch'; }).length;
+  return r ? r + ' off target' : w ? w + ' to watch' : 'On target';
 }
 var NUMW = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
-/* Step panel sentence: Theo's text while its facts hold, else one built only from current state. */
+function names(a) { return listJoin(a.map(function (p) { return p.name; })); }
+/* Step panel sentence: built only from KPIs against target. */
 function stepText(st) {
-  var ps = stepPlans(st.n), names = function (a) { return listJoin(a.map(function (p) { return p.name; })); }, isAre = function (a) { return a.length === 1 ? ' is' : ' are'; };
-  var risk = ps.filter(function (p) { return healthOf(p) === 'risk'; });
-  switch (st.n) {
-    case 1:
-      if (!anyDirty(['budget.rev', 'budget.ebitda', 'budget.cash', 'fin.rev', 'fin.ebitda', 'cash.ye'])) return st.text;
-      var miss = OUTLOOK.filter(function (k) { return F[k.f].v < F[k.b].v; }).map(function (k) { return k.label === 'Revenue' ? 'revenue' : k.label === 'Year-end cash' ? 'year-end cash' : k.label; });
-      return miss.length ? 'Company targets are set, but the forecast misses the ' + listJoin(miss) + (miss.length === 1 ? ' target.' : ' targets.') : 'Company targets are set and the forecast meets them.';
-    case 2:
-      var ok = ps.filter(function (p) { return signOf(p).text === 'Approved'; }), rp = ps.filter(reopened);
-      if (ok.length === ps.length) return st.text;
-      return NUMW[ok.length] + ' of ' + ps.length + ' plans ' + (ok.length === 1 ? 'is' : 'are') + ' approved.' + (rp.length ? ' ' + names(rp) + isAre(rp) + ' reopened for sign-off.' : '');
-    case 3:
-      if (!anyDirty(['dem.fy', 'sup.units', 'inv.cover', 'inv.target'])) return st.text;
-      var open = ps.filter(function (p) { return signOf(p).text !== 'Approved'; }).length;
-      return 'Operations is the current bottleneck.' + (risk.length ? ' ' + names(risk) + isAre(risk) + ' off target.' : '') + ' ' + (open === ps.length ? 'All three plans are still open.' : NUMW[open] + ' of ' + ps.length + ' plans ' + (open === 1 ? 'is' : 'are') + ' still open.');
-    case 4:
-      if (!anyDirty(['fin.rev', 'fin.ebitda', 'cash.ye', 'budget.rev', 'budget.ebitda', 'budget.cash', 'inv.cover', 'inv.target'])) return st.text;
-      return (risk.length ? names(risk) + isAre(risk) + ' at risk. ' : '') + 'Both plans need completion before the approval review.';
-    case 7:
-      if (!anyDirty(CALLOUT_KEYS)) return st.text;
-      var n = callouts().length;
-      return n ? NUMW[n] + ' variance ' + (n === 1 ? 'callout needs' : 'callouts need') + ' review before the next monthly reforecast.' : 'No variance callouts are open.';
+  var ps = stepPlans(st.n);
+  if (st.n === 1) {
+    if (!anyDirty(OUT_KEYS)) return st.text;
+    var miss = missed();
+    return miss.length ? 'Company targets are set, but the forecast misses the ' + listJoin(miss) + (miss.length === 1 ? ' target.' : ' targets.') : 'Company targets are set and the forecast meets them.';
   }
-  return st.text;
+  if (st.n === 7) return st.text;
+  if (st.n === VAR) { var n = callouts().length; return n ? NUMW[n] + ' variance ' + (n === 1 ? 'callout needs' : 'callouts need') + ' review before the reforecast on ' + dTxt(nextOf(byId('commercial'))) + '.' : 'No variance callouts are open.'; }
+  var off = ps.filter(function (p) { return healthOf(p) !== 'good'; });
+  if (!off.length) return ps.length === 1 ? 'All KPIs are on target.' : 'All ' + NUMW[ps.length].toLowerCase() + ' plans are on target.';
+  return off.map(function (p) { return p.name + ': ' + kpiShort(worstKpi(p)) + '.'; }).join(' ');
+}
+function approvalAttention() {
+  var n = approvedCount(), t = reviewTotal();
+  if (n === t) return 'All ' + t + ' plans are approved.';
+  var off = openPlans().filter(function (p) { return healthOf(p) === 'risk'; });
+  return NUMW[t - n] + (t - n === 1 ? ' plan is' : ' plans are') + ' not approved' + (off.length ? ', and ' + names(off) + (off.length === 1 ? ' is' : ' are') + ' off target.' : '.');
 }
 function approvalNext() {
-  var o = openPlans(), ids = o.map(function (p) { return p.id; }).join();
-  if (ids === APPROVAL.order.join() && !Object.keys(S.requested).length) return APPROVAL.next;
-  return 'Get sign-off on ' + listJoin(o.map(function (p) { return p.name; })) + ' before the November 30 review.';
+  var o = openPlans(), off = o.filter(function (p) { return healthOf(p) === 'risk'; });
+  return off.length ? 'Bring ' + names(off) + ' back to target before the November 30 review.' : 'Get sign-off on ' + names(o) + ' before the November 30 review.';
 }
 function defaultSel(n) {
-  if (n === 5) { var o = openPlans(); return (o[0] || byId(APPROVAL.order[0])).id; }
+  if (n === AP) { var o = openPlans(); return (o[0] || byId(APPROVAL.order[0])).id; }
   var ps = stepPlans(n), r = ps.filter(function (p) { return healthOf(p) === 'risk'; });
   return (r[0] || ps[0]).id;
 }
@@ -630,10 +735,10 @@ function renderRail() {
 
 /* ---------- Overview ---------- */
 function header() {
-  var open = reviewTotal() - approvedCount();
+  var r = PLANS.filter(function (p) { return healthOf(p) === 'risk'; }).length, w = PLANS.filter(function (p) { return healthOf(p) === 'watch'; }).length;
   return '<div class="op-head"><nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Planning</li><li class="breadcrumb-sep" aria-hidden="true">' + ic.chevR + '</li><li class="breadcrumb-item active" aria-current="page">' + CYCLE.name + '</li></ol></nav>' +
-    '<header class="op-header"><h1 tabindex="-1">Operating plan</h1><div class="op-header__meta"><span class="badge badge-purple">' + CYCLE.year + '</span><span class="op-cycle-meta">' + CYCLE.week + ' · Review Nov ' + CYCLE.review + '</span>' +
-    (open ? pill('watch', open + (open === 1 ? ' plan needs' : ' plans need') + ' attention') : pill('good', 'All plans approved')) + '</div></header></div>';
+    '<header class="op-header"><h1 tabindex="-1">Operating plan</h1><div class="op-header__meta"><span class="badge badge-purple">' + CYCLE.year + '</span><span class="op-cycle-meta">' + CYCLE.week + '</span>' +
+    (r ? pill('risk', r + (r === 1 ? ' plan' : ' plans') + ' off target') : w ? pill('watch', w + (w === 1 ? ' plan' : ' plans') + ' to watch') : pill('good', 'All plans on target')) + '</div></header></div>';
 }
 function outlook() {
   return '<section class="card" aria-labelledby="out-t"><div class="card-header"><div><h2 class="card-header-title" id="out-t">Company outlook</h2><div class="card-header-sub">Full-year forecast vs FY2026 budget</div></div><span class="op-note">10 months actual · 2 months forecast</span></div>' +
@@ -642,65 +747,146 @@ function outlook() {
       return '<button type="button" class="op-outcome" data-act="drawer" data-plan="' + p.id + '" data-focus="out-' + k.f + '"><span class="op-outcome__label"><span>' + k.label + '</span><span class="op-ico op-ico--' + h + '">' + ic[h] + '<span class="sr">' + (h === 'good' ? 'Ahead of budget' : 'Below budget') + '</span></span></span>' +
         '<span class="op-outcome__value"><strong>' + fmt(k.f) + '</strong><span class="op-tone--' + h + '">' + dlt(k.f, k.b, k.delta) + '</span></span>' +
         '<span class="op-outcome__context"><span>vs ' + fmt(k.b) + ' budget</span><span>' + gap(k.f, k.b, k.gap) + '</span></span>' +
-        '<span class="op-outcome__source"><span>' + esc(p.name) + ' · ' + p.ready + '% complete</span><span class="op-inline-action">View forecast' + ic.arrow + '</span></span></button>';
+        '<span class="op-outcome__source"><span>' + esc(p.name) + ' · ' + esc(cadLine(p)) + '</span><span class="op-inline-action">View forecast' + ic.arrow + '</span></span></button>';
     }).join('') + '</div></section>';
 }
 function flow() {
+  var cal = S.view === 'calendar';
+  var toggle = '<div class="btn-group btn-group--sm" role="group" aria-label="View">' + [['flow', 'Flow'], ['calendar', 'Calendar']].map(function (v) {
+    var on = S.view === v[0];
+    return '<button type="button" class="btn' + (on ? ' active' : '') + '" data-act="view" data-view="' + v[0] + '" data-focus="view-' + v[0] + '" aria-pressed="' + on + '">' + v[1] + '</button>';
+  }).join('') + '</div>';
+  var legend = '<span class="op-legend"><span class="indicator-dot indicator-dot-green" aria-hidden="true"></span>' + HEALTH.good + '<span class="indicator-dot indicator-dot-yellow" aria-hidden="true"></span>' + HEALTH.watch + '<span class="indicator-dot indicator-dot-red" aria-hidden="true"></span>' + HEALTH.risk + (cal ? '<span class="indicator-dot indicator-dot-gray" aria-hidden="true"></span>Routine review' : '') + '</span>';
+  var head = '<div class="card-header op-flow-head"><div><h2 class="card-header-title" id="flow-t">Planning flow</h2><div class="card-header-sub">Today, ' + dTxt(CYCLE.today) + '</div></div><div class="op-flow-tools">' + legend + toggle + '</div></div>';
+  if (cal) return '<section class="card" aria-labelledby="flow-t">' + head + calendar() + '</section>';
   var cards = STEPS.map(function (st) {
     var h = stepHealth(st), open = S.step === st.n;
     return '<div class="op-step-wrap"><button type="button" class="op-step op-step--' + h + (open ? ' op-step--selected' : '') + '" data-act="step" data-step="' + st.n + '" data-focus="step-' + st.n + '" aria-expanded="' + open + '"' + (open ? ' aria-controls="stage-panel"' : '') + '>' +
       '<span class="op-step__top"><span class="op-num">' + st.n + '</span><span class="op-ico op-ico--' + h + '">' + ic[h] + '<span class="sr">' + HEALTH[h] + '</span></span></span>' +
       '<span class="op-step__phase">' + esc(st.area) + '</span><strong>' + esc(st.name) + '</strong>' +
-      '<span class="op-step__due">' + esc(stepDueTxt(st)) + '</span><span class="op-step__status op-tone--' + h + '">' + esc(stepStatus(st)) + '</span>' +
+      '<span class="op-step__kpis">' + stepKpis(st).map(kpiTile).join('') + '</span>' +
+      '<span class="op-step__due">' + esc(stepCad(st)) + '</span>' +
       '<span class="op-step__action"><span>' + (open ? 'Close plans' : h === 'risk' ? 'Review plans' : 'View plans') + '</span>' + ic.chevD + '</span></button></div>';
   }).join('');
-  return '<section class="card" aria-labelledby="flow-t"><div class="card-header"><div><h2 class="card-header-title" id="flow-t">Planning flow</h2><div class="card-header-sub">Today, Nov ' + CYCLE.today + '</div></div>' +
-    '<span class="op-legend"><span class="indicator-dot indicator-dot-green" aria-hidden="true"></span>' + HEALTH.good + '<span class="indicator-dot indicator-dot-yellow" aria-hidden="true"></span>' + HEALTH.watch + '<span class="indicator-dot indicator-dot-red" aria-hidden="true"></span>' + HEALTH.risk + '</span></div>' +
+  return '<section class="card" aria-labelledby="flow-t">' + head +
     '<div class="op-flow-canvas"><div class="op-flow">' + cards + '</div></div>' +
-    (S.step ? stagePanel() : '') + '<div class="op-flow-canvas op-flow-canvas--note"><div class="op-loop-note"><span>Reforecast monthly from Feasibility</span><span>Reset goals only when a variance breaks them</span></div></div></section>';
+    (S.step ? stagePanel() : '') + '<div class="op-flow-canvas op-flow-canvas--note"><div class="op-loop-note"><span>Evaluate variance' + ic.arrow + 'Reforecast in Top-down model</span><span>Report' + ic.arrow + 'Goals</span></div></div></section>';
 }
-function approvalAttention() {
-  var n = approvedCount(), t = reviewTotal();
-  if (n === t) return 'All ' + t + ' plans are approved.';
-  return n === 2 && !Object.keys(S.requested).length ? APPROVAL.attention : (t - n) + (t - n === 1 ? ' plan is' : ' plans are') + ' not approved yet.';
+/* Calendar: the December cycle as a chain, then weeks from this Monday with steps as rows.
+   Health sits on the step and plan labels; review dates stay neutral. */
+var WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+function weekTxt(w) { var e = addDays(w, 6); return dTxt(w) + '–' + (e.getMonth() === w.getMonth() ? e.getDate() : dTxt(e)); }
+function waitsOn(p) { return p.uses.map(byId).filter(function (q) { return q.step > 1 && q.step < p.step && healthOf(q) === 'risk'; }); }
+function cadPicker(p, up) {
+  var open = S.menu === 'cad:' + p.id, c = cadOf(p), r = weekOf(p);
+  var item = function (act, val, on, txt) { return '<button type="button" class="dropdown-item' + (on ? ' active' : '') + '" aria-pressed="' + on + '" data-act="' + act + '" data-plan="' + p.id + '" data-val="' + val + '"><span class="dropdown-item__text">' + txt + '</span></button>'; };
+  var menu = '<div class="dropdown-header">Review</div>' + CADS.map(function (x) { return item('cad-set', x, x === c, x); }).join('') +
+    (r != null ? '<div class="dropdown-divider"></div><div class="dropdown-header">Decision week</div>' + [0, 1, 2].map(function (i) { return item('week-set', i, i === r, 'Week ' + (i + 1) + ' · ' + dTxt(cycleDates(i)[0])); }).join('') : '');
+  var label = c + (r != null ? ' · week ' + (r + 1) : '');
+  return '<div class="dropdown"><button type="button" class="btn-link btn-xs op-kpi-trigger" data-act="cad-menu" data-plan="' + p.id + '" data-focus="cadm-' + p.id + '" aria-expanded="' + open + '" aria-controls="cadm-' + p.id + '" aria-label="Review schedule for ' + esc(p.name) + ': ' + label + '">' + label + ic.chevD + '</button>' +
+    (open ? '<div class="dropdown-menu dropdown-menu--absolute dropdown-menu--right' + (up ? ' op-cal__up' : '') + '" id="cadm-' + p.id + '" role="group" aria-label="Review schedule for ' + esc(p.name) + '">' + menu + '</div>' : '') + '</div>';
+}
+/* A plan decided in an earlier cycle week than one of its inputs. */
+function decidedBefore(p) { var r = weekOf(p); if (r == null) return []; return p.uses.map(byId).filter(function (q) { var rq = weekOf(q); return q.step > 1 && q.step <= p.step && rq != null && rq > r; }); }
+function flags(p, cls) {
+  var b = decidedBefore(p), w = waitsOn(p).filter(function (q) { return b.indexOf(q) < 0; });
+  return (b.length ? '<span class="' + cls + '__flag">' + ic.risk + 'Decided before ' + esc(names(b)) + '</span>' : '') + (w.length ? '<span class="' + (cls === 'op-cal' ? 'op-cal__wait' : 'op-chain__wait') + '">Waits on ' + esc(names(w)) + '</span>' : '');
+}
+function uniq(ds) { var seen = {}; return ds.filter(function (d) { var t = d.getTime(); if (seen[t]) return false; seen[t] = 1; return true; }).sort(function (a, b) { return a - b; }); }
+/* marks: [{d: date, key: decision review?}] */
+function calCells(weeks, starts, marks) {
+  var keys = uniq(marks.filter(function (m) { return m.key; }).map(function (m) { return m.d; }));
+  var rest = uniq(marks.filter(function (m) { return !m.key && !keys.some(function (k) { return same(k, m.d); }); }).map(function (m) { return m.d; }));
+  return weeks.map(function (w, i) {
+    var e = addDays(w, 7), inW = function (d) { return d >= w && d < e; }, k = keys.filter(inW), r = rest.filter(inW);
+    return '<td class="op-cal__cell' + (i === 0 ? ' op-cal__now' : '') + (starts[i] ? ' op-cal__start' : '') + '">' + (k.length || r.length ? '<div class="op-cal__in">' +
+      k.map(function (d) { return '<span class="badge badge-sm badge-gray">' + dTxt(d) + '<span class="sr">, decision review</span></span>'; }).join('') +
+      (r.length ? '<span class="op-cal__dots">' + r.map(function () { return '<span class="indicator-dot indicator-dot-gray" aria-hidden="true"></span>'; }).join('') + '<span class="sr">Routine review' + (r.length > 1 ? 's' : '') + ' ' + r.map(dTxt).join(', ') + '</span></span>' : '') +
+      '</div>' : '') + '</td>';
+  }).join('');
+}
+function planMarks(p) { var ds = reviews(cadOf(p), p); return ds.map(function (d) { return { d: d, key: isKey(p, d) }; }); }
+/* One line per conflict, one shared "Waits on" line per step. */
+function chainFlags(ps) {
+  var conf = ps.filter(function (p) { return decidedBefore(p).length; }).map(function (p) { return '<span class="op-chain__flag">' + ic.risk + esc(p.name) + ' before ' + esc(names(decidedBefore(p))) + '</span>'; }).join('');
+  var w = []; ps.forEach(function (p) { waitsOn(p).forEach(function (q) { if (w.indexOf(q) < 0 && ps.indexOf(q) < 0 && decidedBefore(p).indexOf(q) < 0) w.push(q); }); });
+  return conf + (w.length ? '<span class="op-chain__wait">Waits on ' + esc(names(w)) + '</span>' : '');
+}
+function chain() {
+  var so = signOffs(), WEEK_NAMES = ['Demand review', 'Supply review', 'Financial review'];
+  var dotP = function (p) { var h = healthOf(p); return '<span class="op-chain__plan"><span class="indicator-dot ' + DOT[h] + '" aria-hidden="true"></span>' + esc(p.name) + '<span class="sr">, ' + HEALTH[h] + '</span></span>'; };
+  var steps = [{ name: 'Sign-off', d: so[0], now: true, body: '<span class="op-chain__plan">' + approvedCount() + ' of ' + reviewTotal() + ' approved</span>' }].concat([0, 1, 2].map(function (i) {
+    var ps = PLANS.filter(function (p) { return weekOf(p) === i; });
+    return { name: WEEK_NAMES[i], d: cycleDates(i)[0], body: ps.length ? ps.map(dotP).join('') : '<span class="op-chain__plan">No plans</span>', extra: chainFlags(ps) };
+  }), [{ name: 'Sign-off', d: so[1], body: '<span class="op-chain__plan">' + reviewTotal() + ' plans to approve</span>' }]);
+  var items = steps.map(function (c, i) {
+    return '<div class="stepper-item' + (c.now ? ' active' : '') + '"' + (c.now ? ' aria-current="step"' : '') + '><span class="stepper-dot" aria-hidden="true"></span><span class="stepper-label">' + c.name + '</span><span class="op-chain__date">' + WD[c.d.getDay()] + ', ' + dTxt(c.d) + '</span>' +
+      '<span class="op-chain__plans">' + c.body + '</span>' + (c.extra || '') + '</div>' + (i < steps.length - 1 ? '<div class="stepper-line" aria-hidden="true"></div>' : '');
+  }).join('');
+  return '<div class="op-chain" role="group" aria-labelledby="chain-t"><div class="op-chain__head"><h3 id="chain-t">Decision order</h3><span>' + dTxt(so[0]) + ' to ' + dTxt(so[1]) + '</span></div><div class="stepper stepper--dots">' + items + '</div></div>';
+}
+function calendar() {
+  var weeks = []; for (var i = 0; i < CAL_WEEKS; i++) weeks.push(addDays(WEEK0, i * 7));
+  var starts = weeks.map(function (w, i) { return i > 0 && CYCLES.some(function (c) { return same(c[1], w); }); });
+  var cyc = CYCLES.map(function (c, i) {
+    var end = i + 1 < CYCLES.length ? CYCLES[i + 1][1] : CAL_END, n = weeks.filter(function (w) { return w >= c[1] && w < end; }).length, first = weeks.findIndex(function (w) { return w >= c[1]; });
+    return n ? '<th class="iris-th op-cal__cycle' + (starts[first] ? ' op-cal__start' : '') + '" scope="colgroup" colspan="' + n + '">' + c[0] + '</th>' : '';
+  }).join('');
+  var row = 0;
+  var body = STEPS.map(function (st) {
+    if (st.n === AP) {
+      var h = stepHealth(st); row++;
+      return '<tr><td><div class="op-cal__plan"><span class="op-ico op-ico--' + h + '">' + ic[h] + '<span class="sr">' + HEALTH[h] + '</span></span><button type="button" class="op-rowbtn" data-act="open-approval" data-focus="cal-approval"><strong>Operating plan sign-off</strong></button><span class="op-cal__fixed">Monthly</span></div>' +
+        '<span class="op-plan-row__sub">' + st.n + ' · ' + esc(st.name) + ' · Executive team</span></td>' + calCells(weeks, starts, signOffs().map(function (d) { return { d: d, key: true }; })) + '</tr>';
+    }
+    return stepPlans(st.n).map(function (p) {
+      var ph = healthOf(p), up = ++row > 7;
+      return '<tr data-plan="' + p.id + '"><td><div class="op-cal__plan"><span class="op-ico op-ico--' + ph + '">' + ic[ph] + '<span class="sr">' + HEALTH[ph] + '</span></span><button type="button" class="op-rowbtn" data-act="drawer" data-plan="' + p.id + '" data-focus="cal-' + p.id + '"><strong>' + esc(p.name) + '</strong></button>' + cadPicker(p, up) + '</div>' +
+        '<span class="op-plan-row__sub">' + st.n + ' · ' + esc(st.name) + ' · ' + esc(p.owner) + '</span>' + flags(p, 'op-cal') + '</td>' + calCells(weeks, starts, planMarks(p)) + '</tr>';
+    }).join('');
+  }).join('');
+  return chain() + '<div class="op-table-wrap"><table class="op-table op-cal"><colgroup><col class="c-cplan">' + weeks.map(function () { return '<col class="c-wk">'; }).join('') + '</colgroup>' +
+    '<thead><tr><th class="iris-th" scope="col" rowspan="2">Plan</th>' + cyc + '</tr><tr>' +
+    weeks.map(function (w, i) { return '<th class="iris-th op-cal__cell' + (i === 0 ? ' op-cal__now' : '') + (starts[i] ? ' op-cal__start' : '') + '" scope="col">' + weekTxt(w) + (i === 0 ? '<span class="op-cal__sub">This week</span>' : '') + '</th>'; }).join('') +
+    '</tr></thead><tbody>' + body + '</tbody></table></div>';
 }
 function stagePanel() {
-  var st = step(S.step), h = stepHealth(st), ap = st.n === 5, p = byId(S.sel);
-  var list = ap ? [2, 3, 4].map(function (g) {
+  var st = step(S.step), h = stepHealth(st), ap = st.n === AP, p = byId(S.sel);
+  var list = ap ? [2, 4, 5].map(function (g) {
     var gs = step(g), ps = stepPlans(g).filter(function (q) { return q.approval; });
     var ok = ps.filter(function (q) { return signOf(q).text === 'Approved'; }).length;
-    return '<div class="op-plan-list__meta"><span>' + gs.n + '. ' + esc(gs.name) + ' · ' + ok + ' of ' + ps.length + ' approved</span><span>' + stepDueTxt(gs) + (gs.state === 'late' && !ps.some(reopened) ? ' · ' + lateTxt(gs.late) : '') + '</span></div>' + ps.map(function (q) { return planRow(q, true); }).join('');
-  }).join('') : '<div class="op-plan-list__meta"><span>' + stepPlans(st.n).length + (stepPlans(st.n).length === 1 ? ' plan' : ' plans') + '</span><span>' + esc(st.owner) + ' · ' + esc(stepDueTxt(st)) + '</span></div>' + stepPlans(st.n).map(function (q) { return planRow(q, false); }).join('');
+    return '<div class="op-plan-list__meta"><span>' + gs.n + '. ' + esc(gs.name) + ' · ' + ok + ' of ' + ps.length + ' approved</span><span>' + esc(stepCad(gs)) + '</span></div>' + ps.map(function (q) { return planRow(q, true); }).join('');
+  }).join('') : '<div class="op-plan-list__meta"><span>' + stepPlans(st.n).length + (stepPlans(st.n).length === 1 ? ' plan' : ' plans') + '</span><span>' + esc(st.owner) + ' · ' + esc(stepCad(st)) + '</span></div>' + stepPlans(st.n).map(function (q) { return planRow(q, false); }).join('');
   return '<div class="op-stage-panel" id="stage-panel" role="region" aria-labelledby="stage-t"><div class="op-stage-panel__header"><div><div class="op-stage-panel__title"><span class="op-num">' + st.n + '</span><h3 id="stage-t" tabindex="-1">' + esc(st.name) + '</h3>' +
-    (ap ? pill(h, approvedCount() + ' of ' + reviewTotal() + ' approved') : pill(h, stepStatus(st))) + '</div>' +
+    pill(h, stepStatus(st)) + '</div>' +
     '<p class="op-stage-panel__text">' + esc(ap ? approvalAttention() : stepText(st)) + '</p>' +
     (ap && approvedCount() < reviewTotal() ? '<div class="op-next-step op-next-step--head">' + ic.flag + '<div><h4>Recommended next step</h4><p>' + esc(approvalNext()) + '</p></div></div>' : '') + '</div>' +
     '<button type="button" class="iris-drawer__close" data-act="close-step" aria-label="Close ' + esc(st.name) + '">' + ic.x + '</button></div>' +
-    '<div class="op-stage-panel__content"><div class="op-plan-list">' + list + '</div><div class="op-plan-detail" data-detail="' + (p ? p.id : '') + '" data-ctx="i">' + (p ? detail(p, 'i') : '') + '</div></div></div>';
+    '<div class="op-stage-panel__content"><div class="op-plan-list">' + list + '</div><div class="op-plan-detail" data-detail="' + (p ? p.id : '') + '">' + (p ? detail(p) : '') + '</div></div></div>';
 }
 function planRow(p, ap) {
-  var h = healthOf(p), sel = S.sel === p.id, sg = signOf(p);
+  var sel = S.sel === p.id, sg = signOf(p), k = kpis(p)[0];
   var right = ap ? '<strong>' + esc(sg.text) + '</strong><span>Sign-off</span>'
-    : '<strong class="op-tone--' + kpiTone(p) + '">' + esc(kpiVal(p)) + '</strong><span>' + esc(p.metric[1]) + '</span>';
+    : '<strong>' + kValHtml(k) + '</strong><span>' + esc(kName(k)) + '</span>';
   var act = ap && canRequest(sg) ? '<button type="button" class="btn-link btn-xs op-plan-row__req" data-act="request" data-plan="' + p.id + '" data-focus="req-' + p.id + '">Request sign-off</button>'
-    : '<span class="op-inline-action">' + (sel ? 'Viewing details' : 'Review plan') + '</span>';
-  var sub = ap ? esc(p.owner) + (stillNeeded(p) ? ' · ' + esc(stillNeeded(p)) : '') : esc(scopeOf(p)) + ' · ' + esc(p.owner);
+    : '<span class="op-inline-action' + (sel ? ' op-plan-row__ghost" aria-hidden="true' : '') + '">Review plan</span>';
+  var sub = ap ? esc(p.owner) + ' · ' + esc(kpiShort(worstKpi(p))) : esc(scopeOf(p)) + ' · ' + esc(p.owner);
   return '<div class="op-plan-row' + (sel ? ' op-plan-row--selected' : '') + '"><div class="op-plan-row__main"><div class="op-plan-row__title"><button type="button" class="op-plan-row__open" data-act="select" data-plan="' + p.id + '" data-focus="row-' + p.id + '"' + (sel ? ' aria-current="true"' : '') + '><strong>' + esc(p.name) + '</strong></button>' + statusPill(p) + changedTag(p) + '</div>' +
-    '<span class="op-plan-row__sub">' + sub + '</span>' + readiness(p) + '</div><div class="op-plan-row__kpi">' + right + act + '</div><span class="op-plan-row__chev" aria-hidden="true">' + (sel ? ic.chevD : ic.chevR) + '</span></div>';
+    '<span class="op-plan-row__sub">' + sub + '</span></div><div class="op-plan-row__kpi">' + right + act + '</div><span class="op-plan-row__chev' + (sel ? ' op-plan-row__ghost' : '') + '" aria-hidden="true">' + ic.chevR + '</span></div>';
 }
 function attentionCard() {
-  var open = openPlans(), shown = S.showAll ? open : open.slice(0, 3);
-  return '<section class="card op-attention" aria-labelledby="att-t"><div class="card-header"><h2 class="card-header-title" id="att-t">What to work on next</h2>' + (open.length ? '<span class="badge badge-yellow">' + open.length + ' open</span>' : '') + '</div>' +
+  var open = offPlans(), shown = S.showAll ? open : open.slice(0, 3);
+  return '<section class="card op-attention" aria-labelledby="att-t"><div class="card-header"><h2 class="card-header-title" id="att-t">What to work on next</h2>' + (open.length ? '<span class="badge badge-yellow">' + open.length + (open.length === 1 ? ' plan' : ' plans') + '</span>' : '') + '</div>' +
     (open.length ? '<div class="op-attention-list">' + shown.map(function (p) {
-      var h = healthOf(p) === 'risk' ? 'risk' : 'watch';
-      return '<button type="button" class="op-attention-row" data-act="drawer" data-plan="' + p.id + '" data-focus="att-' + p.id + '"><span class="op-attention-row__icon op-attention-row__icon--' + h + '">' + ic[h] + '<span class="sr">' + HEALTH[h] + '</span></span><span class="op-attention-row__copy"><strong>' + esc(p.name) + changedTag(p) + '</strong><span>' + esc(stillNeeded(p)) + ' · ' + p.ready + '% ready</span></span><span class="btn btn-outline-gray btn-sm" aria-hidden="true">Review plan' + ic.arrow + '</span></button>';
-    }).join('') + '</div>' : '<p class="op-empty">All ' + reviewTotal() + ' plans are approved.</p>') +
+      var h = healthOf(p);
+      return '<button type="button" class="op-attention-row" data-act="drawer" data-plan="' + p.id + '" data-focus="att-' + p.id + '"><span class="op-attention-row__icon op-attention-row__icon--' + h + '">' + ic[h] + '<span class="sr">' + HEALTH[h] + '</span></span><span class="op-attention-row__copy"><strong>' + esc(p.name) + changedTag(p) + '</strong><span>' + esc(kpiShort(worstKpi(p))) + ' · ' + esc(cadLine(p)) + '</span></span><span class="btn btn-outline-gray btn-sm" aria-hidden="true">Review plan' + ic.arrow + '</span></button>';
+    }).join('') + '</div>' : '<p class="op-empty">All plans are on target.</p>') +
     (open.length > 3 ? '<div class="card-footer"><button type="button" class="btn-link btn-xs" data-act="showall" data-focus="showall">' + (S.showAll ? 'Show fewer' : 'Show all ' + open.length) + '</button></div>' : '') + '</section>';
 }
 function nextDecision() {
   var n = approvedCount(), t = reviewTotal(), pct = Math.round(n / t * 100);
   return '<section class="card" aria-labelledby="nd-t"><div class="card-header"><h2 class="card-header-title" id="nd-t">Next decision</h2><span class="op-ico">' + ic.cal + '</span></div>' +
-    '<div class="op-review"><span class="badge ' + (n === t ? 'badge-green' : 'badge-yellow') + '">Approval review</span><strong class="op-review__date">' + CYCLE.reviewLabel + '</strong>' +
+    '<div class="op-review"><span class="badge ' + (n === t ? 'badge-green' : 'badge-yellow') + '">Sign-off</span><strong class="op-review__date">' + CYCLE.reviewLabel + '</strong>' +
     '<div class="op-review__progress"><span>' + n + ' of ' + t + ' plans approved</span><strong>' + pct + '%</strong></div><div class="progress progress-sm" aria-hidden="true"><div class="progress-bar progress-bar-purple" style="width:' + pct + '%"></div></div>' +
     '<button type="button" class="btn btn-outline-primary btn-sm" data-act="open-approval" data-focus="open-approval">Open approval step' + ic.arrow + '</button></div></section>';
 }
@@ -708,14 +894,13 @@ function planTable() {
   var body = STEPS.map(function (st) {
     var ps = stepPlans(st.n);
     if (!ps.length) return '';
-    return '<tr class="op-table__grp"><th colspan="5" scope="colgroup">' + st.n + '. ' + esc(st.area) + ' · ' + esc(st.name) + '</th></tr>' + ps.map(function (p) {
-      var h = healthOf(p);
+    return '<tr class="op-table__grp"><th colspan="4" scope="colgroup">' + st.n + '. ' + esc(st.area) + ' · ' + esc(st.name) + '</th></tr>' + ps.map(function (p) {
       return '<tr class="op-table__row" data-plan="' + p.id + '"><td><div class="op-plan-row__title"><button type="button" class="op-rowbtn" data-act="drawer" data-plan="' + p.id + '" data-focus="tbl-' + p.id + '"><strong>' + esc(p.name) + '</strong></button>' + changedTag(p) + '</div><span class="op-plan-row__sub">' + esc(scopeOf(p)) + ' · ' + esc(p.owner) + '</span></td>' +
-        '<td>' + statusPill(p) + '</td><td class="op-kpi-cell"><strong class="op-tone--' + kpiTone(p) + '">' + esc(kpiVal(p)) + '</strong><span>' + esc(p.metric[1]) + '</span></td><td>' + readiness(p) + '</td><td class="op-due">' + dueOf(p) + '</td></tr>';
+        '<td>' + statusPill(p) + '</td><td class="op-kpi-cell">' + kpis(p).map(function (k) { return '<div><strong>' + kValHtml(k) + '</strong><span>' + esc(kName(k)) + '</span></div>'; }).join('') + '</td><td class="op-due">' + esc(cadOf(p)) + ' · next ' + dTxt(nextOf(p)) + '</td></tr>';
     }).join('');
   }).join('');
-  return '<section class="card" aria-labelledby="tbl-t"><div class="card-header"><h2 class="card-header-title" id="tbl-t">Plans</h2></div><div class="op-table-wrap"><table class="op-table"><colgroup><col class="c-plan"><col class="c-status"><col class="c-kpi"><col class="c-ready"><col class="c-due"></colgroup>' +
-    '<thead><tr><th class="iris-th" scope="col">Plan</th><th class="iris-th" scope="col">Status</th><th class="iris-th" scope="col">Key number</th><th class="iris-th" scope="col">Readiness</th><th class="iris-th" scope="col">Due</th></tr></thead><tbody>' + body + '</tbody></table></div></section>';
+  return '<section class="card" aria-labelledby="tbl-t"><div class="card-header"><h2 class="card-header-title" id="tbl-t">Plans</h2></div><div class="op-table-wrap"><table class="op-table"><colgroup><col class="c-plan"><col class="c-status"><col class="c-kpi"><col class="c-due"></colgroup>' +
+    '<thead><tr><th class="iris-th" scope="col">Plan</th><th class="iris-th" scope="col">Status</th><th class="iris-th" scope="col">KPIs</th><th class="iris-th" scope="col">Review</th></tr></thead><tbody>' + body + '</tbody></table></div></section>';
 }
 
 /* ---------- Plan detail ---------- */
@@ -724,8 +909,19 @@ function checkTone(p, c, val) {
   if (c[0] === 'Sign-off') return 'watch';
   return healthOf(p) === 'risk' ? 'risk' : 'watch';
 }
-function detail(p, ctx) {
-  var h = healthOf(p), sg = signOf(p), editing = S.edit === p.id, draft = S.draft[p.id] || {};
+/* Team-chosen KPIs: one or two of the plan's own key numbers. */
+function kpiPicker(p) {
+  if (p.nums.length < 2) return '';
+  var sel = selOf(p), open = S.menu === p.id;
+  var items = p.nums.map(function (n, i) {
+    var on = sel.indexOf(i) >= 0, dis = on ? sel.length === 1 : sel.length >= 2;
+    return '<label class="iris-control' + (dis ? ' iris-control--disabled' : '') + '"><input type="checkbox" class="sr" data-kpi="' + i + '"' + (on ? ' checked' : '') + (dis ? ' disabled' : '') + '><span class="iris-control__check"><span class="iris-checkbox' + (on ? ' iris-checkbox--checked' : '') + (dis ? ' iris-checkbox--disabled' : '') + '" aria-hidden="true"></span></span><span class="iris-control__body"><span class="iris-control__label">' + esc(kName(n)) + '</span></span></label>';
+  }).join('');
+  return '<div class="dropdown"><button type="button" class="btn-link btn-xs op-kpi-trigger" data-act="kpi-menu" data-focus="kpim-' + p.id + '" aria-expanded="' + open + '" aria-controls="kpim-' + p.id + '">Choose KPIs' + ic.chevD + '</button>' +
+    (open ? '<div class="dropdown-menu dropdown-menu--checkbox dropdown-menu--absolute dropdown-menu--right" id="kpim-' + p.id + '" role="group" aria-label="KPIs for ' + esc(p.name) + '">' + items + '</div>' : '') + '</div>';
+}
+function detail(p) {
+  var ctx = 'i', h = healthOf(p), sg = signOf(p), editing = S.edit === p.id, draft = S.draft[p.id] || {}, sel = selOf(p);
   var nums = p.nums.map(function (n, i) {
     if (editing && n.k) {
       var v = draft[n.k] != null ? draft[n.k] : fmt(n.k), err = S.errors[n.k];
@@ -738,44 +934,34 @@ function detail(p, ctx) {
     ? '<button type="button" class="btn btn-outline-gray btn-sm" data-act="cancel">Cancel</button><button type="button" class="btn btn-primary btn-sm" data-act="save">Save changes</button>'
     : (editable(p) ? '<button type="button" class="btn btn-outline-gray btn-sm" data-act="edit">' + ic.edit + 'Edit plan</button>' : '') +
       (!p.approval || sg.text === 'Approved' ? '' : canRequest(sg) ? '<button type="button" class="btn btn-primary btn-sm" data-act="request">' + ic.send + 'Request sign-off</button>' : '<button type="button" class="btn btn-outline-gray btn-sm" aria-disabled="true">' + ic.check + esc(sg.text === 'Requested' ? 'Sign-off requested' : sg.text) + '</button>');
-  var attText = typeof p.attention === 'function' ? p.attention() : p.attention;
-  var att = attText ? [h, attText] : p.attention ? ['good', 'Nothing for now.'] : null;
+  var attText = p.attention ? p.attention() : '';
+  var att = hasTargets(p) ? [h, attText || 'All KPIs are on target.'] : null;
   var nextText = S.changed[p.id] ? 'Check the new numbers from ' + listJoin(srcNames(p.id)) + '.'
     : S.saved[p.id] && p.approval && canRequest(sg) && p.ready === 100 ? 'Get sign-off on the new numbers.'
-    : (typeof p.next === 'function' ? p.next() : p.next);
+    : val(p.next);
   var checks = (p.checksFn ? p.checksFn() : p.checks).filter(function (c) { return p.approval || c[0] !== 'Sign-off'; }).map(function (c) {
-    var val = c[0] === 'Sign-off' && sg.text !== p.sign ? sg.text : c[1];
-    return '<div class="op-check"><span class="op-check__label"><span class="indicator-dot ' + DOT[checkTone(p, c, val)] + '" aria-hidden="true"></span>' + esc(c[0]) + '</span><strong>' + esc(val) + '</strong><span>' + (/^(Required|Planning)/.test(c[2]) || c[2] === c[1] ? '' : esc(c[2])) + '</span></div>';
+    var v = c[0] === 'Sign-off' && sg.text !== p.sign ? sg.text : c[1];
+    return '<div class="op-check"><span class="op-check__label"><span class="indicator-dot ' + DOT[checkTone(p, c, v)] + '" aria-hidden="true"></span>' + esc(c[0]) + '</span><strong>' + esc(v) + '</strong><span>' + (/^(Required|Planning)/.test(c[2]) || c[2] === c[1] ? '' : esc(c[2])) + '</span></div>';
   }).join('');
-  var upd = p.updated === 'Live' && !S.saved[p.id] ? '' : ' · ' + (S.saved[p.id] ? 'Updated just now' : p.updated);
+  var upd = S.saved[p.id] ? ' · Updated just now' : p.updated && p.updated !== 'Live' ? ' · ' + p.updated : '';
+  var k = kpis(p)[0], kd = k.d ? val(k.d) : '', kt = tone(k);
   return '<div class="op-plan-detail__header"><div><div class="op-plan-detail__title"><h3 id="' + ctx + '-title" tabindex="-1">' + esc(p.name) + '</h3>' + pill(h, HEALTH[h]) + changedTag(p) + '</div>' +
-    '<div class="op-plan-detail__meta"><span>' + esc(scopeOf(p)) + ' · ' + esc(p.owner) + esc(upd) + '</span>' + (S.changed[p.id] ? '<button type="button" class="btn-link btn-xs" data-act="checked">Mark as checked</button>' : '') + '</div></div>' +
-    '<div class="op-plan-detail__kpi"><strong class="op-tone--' + kpiTone(p) + '">' + esc(kpiVal(p)) + '</strong><span>' + esc(p.metric[1]) + '</span></div></div>' +
-    (att ? '<div class="alert ' + ALERT[att[0]] + '"><span class="alert-icon">' + ic[att[0]] + '</span><div class="alert-body"><div class="alert-title">What needs attention</div><div>' + esc(att[1]) + '</div></div></div>' : '') +
+    '<div class="op-plan-detail__meta"><span>' + esc(scopeOf(p)) + ' · ' + esc(p.owner) + esc(upd) + ' · ' + esc(cadLine(p)) + '</span>' + (S.changed[p.id] ? '<button type="button" class="btn-link btn-xs" data-act="checked">Mark as checked</button>' : '') + '</div></div>' +
+    '<div class="op-plan-detail__kpi"><strong' + (kt ? ' class="op-tone--' + kt + '"' : '') + '>' + esc(kd || valOf(k)) + '</strong><span>' + esc(kName(k)) + '</span></div></div>' +
+    (att ? '<div class="alert ' + ALERT[att[0]] + '"><span class="alert-icon">' + ic[att[0]] + '</span><div class="alert-body"><div class="alert-title">KPIs vs target</div><div>' + esc(att[1]) + '</div></div></div>' : '') +
     (nextText ? '<div class="op-next-step">' + ic.flag + '<div><h4>Recommended next step</h4><p>' + esc(nextText) + '</p></div></div>' : '') +
-    '<div class="op-section"><div class="op-section__heading"><h4>' + (p.id === 'variance' ? 'Callouts' : 'Plan readiness') + '</h4>' + (p.id === 'variance' ? '' : '<span>' + p.ready + '%</span>') + '</div>' +
-    (p.id === 'variance' ? '' : '<div class="progress progress-sm" aria-hidden="true"><div class="progress-bar ' + BAR[h] + '" style="width:' + p.ready + '%"></div></div>') + '<div class="op-check-list">' + checks + '</div></div>' +
-    '<div class="op-section"><h4>Key numbers</h4><div class="op-metric-grid">' + nums + '</div></div>' +
+    '<div class="op-section"><div class="op-section__heading"><h4>Key numbers</h4>' + (editing ? '' : kpiPicker(p)) + '</div><div class="op-metric-grid">' + nums + '</div></div>' +
+    (checks ? '<div class="op-section"><div class="op-section__heading"><h4>' + (p.id === 'variance' ? 'Callouts' : 'Checks') + '</h4></div><div class="op-check-list">' + checks + '</div></div>' : '') +
     '<div class="op-plan-actions">' + actions + '</div>';
-}
-function drawer() {
-  if (!S.drawer) return '';
-  var p = byId(S.drawer), st = step(p.step);
-  return '<div class="iris-drawer-backdrop" data-act="close-drawer"></div><aside class="iris-drawer op-drawer" role="dialog" aria-modal="true" aria-labelledby="d-title"><div class="iris-drawer__inner"><div class="iris-drawer__header"><span class="iris-drawer__title">' + st.n + '. ' + esc(st.area) + ' · ' + esc(st.name) + '</span><button type="button" class="iris-drawer__close" data-act="close-drawer" aria-label="Close">' + ic.x + '</button></div>' +
-    '<div class="op-plan-detail" data-detail="' + p.id + '" data-ctx="d">' + detail(p, 'd') + '</div></div></aside>';
 }
 
 /* ---------- Render ---------- */
 function render() {
   $('#view').innerHTML = '<div class="op-page">' + header() + outlook() + flow() + '<div class="op-bottom-grid">' + attentionCard() + nextDecision() + '</div>' + planTable() + '</div>';
-  $('#drawerHost').innerHTML = drawer();
-  $('.app').inert = !!S.drawer;
-  document.title = (S.drawer ? byId(S.drawer).name + ' · ' : '') + 'Operating plan · Iris';
   placeCaret();
-  var hash = S.step === 5 ? '#approval' : S.step && S.sel ? '#plan/' + S.sel : '';
+  var hash = S.view === 'calendar' ? '#calendar' : S.step === AP ? '#approval' : S.step && S.sel ? '#plan/' + S.sel : '';
   if (location.hash !== hash) history.replaceState(null, '', hash || location.pathname + location.search);
 }
-function scope() { return S.drawer ? '#drawerHost ' : '#view '; }
 function rerender(focusSel, fallbackSel) {
   var top = $('#main').scrollTop; render(); $('#main').scrollTop = top;
   if (!focusSel) return;
@@ -791,33 +977,36 @@ function focusVisible(el) {
   var r = el.getBoundingClientRect(), m = $('#main').getBoundingClientRect();
   if (r.top < m.top || r.bottom > m.bottom) el.scrollIntoView({ block: 'center' });
 }
-/* After the step panel opens: bring the plan detail on screen, focus its title, keep the open step in the flow's view. */
 function placeCaret() {
   var panel = $('#stage-panel'), sel = $('.op-step--selected'); if (!panel || !sel) return;
   var a = sel.getBoundingClientRect(), b = panel.getBoundingClientRect();
   panel.style.setProperty('--op-caret-x', Math.round(a.left + a.width / 2 - b.left) + 'px');
 }
 window.addEventListener('resize', placeCaret);
+document.addEventListener('scroll', function (e) { if (e.target.classList && e.target.classList.contains('op-flow-canvas')) placeCaret(); }, true);
+/* After the step panel opens: bring the plan detail on screen, focus its title, keep the open step in the flow's view. */
 function revealPanel(toDetail) {
   var panel = $('#stage-panel'); if (!panel) return;
-  var wide = window.innerWidth > 1180, det = $('#view .op-plan-detail'), title = S.step === 5 ? $('#stage-t') : $('#i-title');
-  var flow = $('#view .op-flow-canvas');
-  if (toDetail && !wide && det) det.scrollIntoView({ block: 'start' }); else if (flow) flow.closest('section').scrollIntoView({ block: 'start' });
-  placeCaret();
-  if (title) title.focus({ preventScroll: true });
-  var cv = $('.op-flow-canvas'), sel = $('.op-step--selected');
+  var wide = window.innerWidth > 1180, det = $('#view .op-plan-detail'), title = S.step === AP ? $('#stage-t') : $('#i-title');
+  var cv = $('#view .op-flow-canvas'), sel = $('.op-step--selected');
   if (cv && sel && cv.scrollWidth > cv.clientWidth) {
     var a = sel.getBoundingClientRect(), c = cv.getBoundingClientRect();
     if (a.left < c.left || a.right > c.right) cv.scrollLeft += a.left - c.left - 16;
+    placeCaret();
   }
+  if (toDetail && !wide && det) det.scrollIntoView({ block: 'start' }); else if (cv) cv.closest('section').scrollIntoView({ block: 'start' });
+  placeCaret();
+  if (title) title.focus({ preventScroll: true });
 }
-/* Deep links: #plan/<id> opens that plan's step with the plan selected; #approval opens step 5. */
+/* Deep links: #plan/<id> opens that plan's step with the plan selected; #approval opens the approval step; #calendar opens the calendar. */
 function route() {
   var m = location.hash.match(/^#plan\/([a-z]+)$/), q = m && byId(m[1]);
-  if (q) { S.step = q.step; S.sel = q.id; }
-  else if (location.hash === '#approval') { S.step = 5; S.sel = defaultSel(5); }
+  S.back = null; S.origin = null; S.menu = null;
+  if (q) { S.view = 'flow'; S.step = q.step; S.sel = q.id; }
+  else if (location.hash === '#approval') { S.view = 'flow'; S.step = AP; S.sel = defaultSel(AP); }
+  else if (location.hash === '#calendar') { S.view = 'calendar'; S.step = null; S.sel = null; render(); var t = $('#flow-t'); if (t) t.closest('section').scrollIntoView({ block: 'start' }); return true; }
   else return false;
-  S.origin = null; render(); revealPanel(); return true;
+  render(); revealPanel(); return true;
 }
 
 /* ---------- Toast and dialog ---------- */
@@ -842,9 +1031,8 @@ function confirmDialog(title, body, okText, onOk, danger, onCancel) {
   sc.innerHTML = '<div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="dlg-t" aria-describedby="dlg-d"><div class="modal-header"><h2 class="modal-title" id="dlg-t">' + esc(title) + '</h2><button type="button" class="modal-close" data-x="c" aria-label="Close">' + ic.x + '</button></div>' +
     '<div class="modal-body"><p id="dlg-d">' + esc(body) + '</p></div><div class="modal-footer"><button type="button" class="btn btn-outline-gray btn-sm" data-x="k">Keep editing</button><button type="button" class="btn ' + (danger ? 'btn-red' : 'btn-primary') + ' btn-sm" data-x="ok">' + esc(okText) + '</button></div></div>';
   document.body.appendChild(sc);
-  var inertWas = { app: $('.app').inert };
-  $('.app').inert = true; $('#toastHost').inert = true; $('#drawerHost').inert = true;
-  var close = function (refocus) { sc.remove(); $('.app').inert = inertWas.app; $('#toastHost').inert = false; $('#drawerHost').inert = false; if (refocus && trg && document.body.contains(trg)) trg.focus(); };
+  $('.app').inert = true; $('#toastHost').inert = true;
+  var close = function (refocus) { sc.remove(); $('.app').inert = false; $('#toastHost').inert = false; if (refocus && trg && document.body.contains(trg)) trg.focus(); };
   $$('[data-x="c"], [data-x="k"]', sc).forEach(function (b) { b.onclick = function () { close(true); if (onCancel) onCancel(); }; });
   $('[data-x="ok"]', sc).onclick = function () { close(false); onOk(); };
   var downOnScrim = false, opened = Date.now();
@@ -888,50 +1076,70 @@ function save(p, sc) {
   delete S.requested[p.id];
   endEdit();
   rerender(sc + '[data-act="edit"]');
-  var names = feeds.map(function (id) { return byId(id).name; });
-  toast((names.length ? 'Saved. Input changed on ' + listJoin(names) + '.' : 'Saved.') + (reop ? ' ' + p.name + ' sign-off reopened.' : ''), function () {
+  var nm = feeds.map(function (id) { return byId(id).name; });
+  toast((nm.length ? 'Saved. Input changed on ' + listJoin(nm) + '.' : 'Saved.') + (reop ? ' ' + p.name + ' sign-off reopened.' : ''), function () {
     keys.forEach(function (k) { F[k].v = prev.vals[k]; });
     S.changed = prev.changed; S.requested = prev.requested;
     if (prev.saved) S.saved[p.id] = prev.saved; else delete S.saved[p.id];
-    rerender(scope() + '[data-detail="' + p.id + '"] [data-act="edit"]', '[data-focus="tbl-' + p.id + '"]');
+    rerender('#view [data-detail="' + p.id + '"] [data-act="edit"]', '[data-focus="tbl-' + p.id + '"]');
   });
 }
 /* Close returns focus and scroll to whatever opened the panel. */
 function closeStep() {
-  var n = S.step, o = S.origin; S.step = null; S.sel = null; S.origin = null;
+  var n = S.step, o = S.origin; if (S.back) S.view = 'calendar';
+  S.step = null; S.sel = null; S.origin = null; S.back = null; S.menu = null;
   rerender(); focusVisible((o && $('[data-focus="' + o + '"]')) || $('[data-focus="step-' + n + '"]'));
 }
-function closeDrawer() { var r = S.drawerReturn; S.drawer = null; rerender(r ? '[data-focus="' + r + '"]' : '#view h1'); }
+function setCad(id, v) {
+  var p = byId(id), was = S.cad[id], fs = '[data-focus="cadm-' + id + '"]';
+  S.menu = null; if (v === cadOf(p)) { rerender(fs); return; }
+  S.cad[id] = v; rerender(fs);
+  toast(p.name + ' reviewed ' + v.toLowerCase(), function () { if (was) S.cad[id] = was; else delete S.cad[id]; rerender(fs, '[data-focus="cal-' + id + '"]'); });
+}
+function setWeek(id, v) {
+  var p = byId(id), had = id in S.week, was = S.week[id], fs = '[data-focus="cadm-' + id + '"]';
+  S.menu = null; if (v === roleOf(p)) { rerender(fs); return; }
+  S.week[id] = v; rerender(fs);
+  toast(p.name + ' decided in week ' + (v + 1), function () { if (had) S.week[id] = was; else delete S.week[id]; rerender(fs, '[data-focus="cal-' + id + '"]'); });
+}
+function openPlan(id, origin) { var q = byId(id); S.back = S.view === 'calendar' ? 1 : null; S.view = 'flow'; S.step = q.step; S.sel = q.id; S.origin = origin; S.menu = null; rerender(); revealPanel(); }
 document.addEventListener('click', function (e) {
+  if (S.menu && !e.target.closest('.dropdown')) { S.menu = null; if (!e.target.closest('[data-act]')) { rerender(); return; } }
   var row = e.target.closest('tr.op-table__row');
   if (row && !e.target.closest('button')) { $('[data-act="drawer"]', row).click(); return; }
   var b = e.target.closest('[data-act]'); if (!b || b.getAttribute('aria-disabled') === 'true') return;
   if (e.detail && Date.now() < (S.lock || 0)) return;
   var act = b.dataset.act;
-  if (['save', 'edit', 'cancel', 'request', 'step', 'select', 'drawer', 'close-drawer', 'close-step', 'open-approval'].indexOf(act) >= 0) S.lock = Date.now() + 500;
+  if (['save', 'edit', 'cancel', 'request', 'step', 'select', 'drawer', 'close-step', 'open-approval', 'view'].indexOf(act) >= 0) S.lock = Date.now() + 500;
   var box = b.closest('[data-detail]'), p = box ? byId(box.dataset.detail) : null;
-  var sc = box ? (box.dataset.ctx === 'd' ? '#drawerHost ' : '#view ') + '[data-detail="' + p.id + '"] ' : '';
+  var sc = box ? '#view [data-detail="' + p.id + '"] ' : '';
   switch (act) {
+    case 'view':
+      var v = b.dataset.view; if (S.view === v) break;
+      guard(function () { S.view = v; S.step = null; S.sel = null; S.origin = null; S.back = null; S.menu = null; rerender('[data-focus="view-' + v + '"]'); });
+      break;
     case 'step':
       var n = +b.dataset.step;
       if (S.step === n) { guard(closeStep); break; }
-      guard(function () { S.step = n; S.sel = defaultSel(n); S.origin = 'step-' + n; rerender(); revealPanel(); });
+      guard(function () { S.step = n; S.sel = defaultSel(n); S.origin = 'step-' + n; S.back = null; S.menu = null; rerender(); revealPanel(); });
       break;
     case 'close-step': guard(closeStep); break;
     case 'select':
       if (S.sel === b.dataset.plan) break;
-      guard(function () { S.sel = b.dataset.plan; rerender(); revealPanel(true); });
+      guard(function () { S.sel = b.dataset.plan; S.menu = null; rerender(); revealPanel(true); });
       break;
-    case 'drawer':
-      guard(function () { var q = byId(b.dataset.plan); S.step = q.step; S.sel = q.id; S.origin = b.dataset.focus; rerender(); revealPanel(); });
-      break;
-    case 'close-drawer': guard(closeDrawer); break;
+    case 'drawer': guard(function () { openPlan(b.dataset.plan, b.dataset.focus); }); break;
     case 'open-approval':
-      guard(function () { S.step = 5; S.sel = defaultSel(5); S.origin = 'open-approval'; rerender(); revealPanel(); });
+      var fromCal = S.view === 'calendar', org = b.dataset.focus || 'open-approval';
+      guard(function () { S.back = fromCal ? 1 : null; S.view = 'flow'; S.step = AP; S.sel = defaultSel(AP); S.origin = org; rerender(); revealPanel(); });
       break;
     case 'showall': S.showAll = !S.showAll; rerender('[data-focus="showall"]'); break;
-    case 'edit': S.edit = p.id; S.draft[p.id] = {}; S.errors = {}; rerender(sc + '.op-metric__input'); var fi = $(sc + '.op-metric__input'); if (fi) fi.select(); break;
-    case 'checked': var was = cloneChanged(); delete S.changed[p.id]; rerender(sc + 'h3'); toast('Marked as checked', function () { S.changed = was; rerender(scope() + '[data-detail="' + p.id + '"] [data-act="checked"]', '[data-focus="tbl-' + p.id + '"]'); }); break;
+    case 'cad-menu': var ck = 'cad:' + b.dataset.plan; S.menu = S.menu === ck ? null : ck; rerender('[data-focus="cadm-' + b.dataset.plan + '"]'); break;
+    case 'cad-set': setCad(b.dataset.plan, b.dataset.val); break;
+    case 'week-set': setWeek(b.dataset.plan, +b.dataset.val); break;
+    case 'kpi-menu': S.menu = S.menu === p.id ? null : p.id; rerender(sc + '[data-act="kpi-menu"]'); break;
+    case 'edit': S.menu = null; S.edit = p.id; S.draft[p.id] = {}; S.errors = {}; rerender(sc + '.op-metric__input'); var fi = $(sc + '.op-metric__input'); if (fi) fi.select(); break;
+    case 'checked': var was = cloneChanged(); delete S.changed[p.id]; rerender(sc + 'h3'); toast('Marked as checked', function () { S.changed = was; rerender('#view [data-detail="' + p.id + '"] [data-act="checked"]', '[data-focus="tbl-' + p.id + '"]'); }); break;
     case 'cancel':
       var leave = function () { endEdit(); rerender(sc + '[data-act="edit"]'); };
       if (hasDraft(p)) confirmDialog('Discard your changes?', 'The numbers you typed will not be saved.', 'Discard', leave, true); else leave();
@@ -946,8 +1154,17 @@ document.addEventListener('click', function (e) {
       var wasReq = Object.assign({}, S.requested);
       S.requested[q.id] = true;
       rerender(b.dataset.plan ? '[data-focus="row-' + q.id + '"]' : sc + 'h3');
-      toast('Sign-off requested for ' + q.name, function () { S.requested = wasReq; rerender(b.dataset.plan ? '[data-focus="req-' + q.id + '"]' : scope() + '[data-detail="' + q.id + '"] [data-act="request"]', '[data-focus="tbl-' + q.id + '"]'); });
+      toast('Sign-off requested for ' + q.name, function () { S.requested = wasReq; rerender(b.dataset.plan ? '[data-focus="req-' + q.id + '"]' : '#view [data-detail="' + q.id + '"] [data-act="request"]', '[data-focus="tbl-' + q.id + '"]'); });
       break;
+  }
+});
+document.addEventListener('change', function (e) {
+  var t = e.target;
+  if (t.matches('input[data-kpi]')) {
+    var q = byId(t.closest('[data-detail]').dataset.detail), i = +t.dataset.kpi, sel = selOf(q).slice(), j = sel.indexOf(i);
+    if (j >= 0) { if (sel.length > 1) sel.splice(j, 1); } else if (sel.length < 2) sel.push(i);
+    S.kpi[q.id] = sel.sort(function (a, b) { return a - b; });
+    rerender('#view [data-detail="' + q.id + '"] input[data-kpi="' + i + '"]');
   }
 });
 document.addEventListener('input', function (e) {
@@ -973,25 +1190,19 @@ function preview(p, box) {
 }
 document.addEventListener('keydown', function (e) {
   if ($('.modal-backdrop')) return;
+  if (e.key === 'Escape' && S.menu) { var id = S.menu; S.menu = null; e.preventDefault(); rerender(id.indexOf('cad:') === 0 ? '[data-focus="cadm-' + id.slice(4) + '"]' : '#view [data-focus="kpim-' + id + '"]'); return; }
   if (e.target.matches('.op-metric__input')) {
     var box = e.target.closest('[data-detail]');
     if (e.key === 'Enter') { e.preventDefault(); $('[data-act="save"]', box).click(); }
     if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); $('[data-act="cancel"]', box).click(); }
     return;
   }
-  if (e.key === 'Escape') {
-    if (S.drawer) { e.preventDefault(); guard(closeDrawer); return; }
-    if (S.step && e.target.closest && e.target.closest('#stage-panel, .op-step')) { e.preventDefault(); guard(closeStep); }
-  }
-  if (e.key === 'Tab' && S.drawer) {
-    var f = $$('#drawerHost aside button:not([aria-disabled="true"]), #drawerHost aside input'), i = f.indexOf(document.activeElement);
-    if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
-  }
+  if (e.key === 'Escape' && S.step && e.target.closest && e.target.closest('#stage-panel, .op-step')) { e.preventDefault(); guard(closeStep); }
 });
 
 renderRail();
 if (!route()) render();
-window.addEventListener('hashchange', function () { guard(function () { if (!route()) { S.step = null; S.sel = null; rerender(); } }); });
+window.addEventListener('hashchange', function () { guard(function () { if (!route()) { S.view = 'flow'; S.step = null; S.sel = null; rerender(); } }); });
 })();
 </script>
 </body>
